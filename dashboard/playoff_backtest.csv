@@ -1,0 +1,13 @@
+model,when,trained_on,series_correct,series_logloss,champion_hits,seasons,avg_prob_on_champion,playoff_rank_corr,key
+Margin + record only,Playoff time,Playoff series,72.7,0.521,21.0,49,28.5,0.653,Margin + record only | Playoff time
+Linear playoff model,Playoff time,Playoff series,75.0,0.51,24.0,49,32.3,0.636,Linear playoff model | Playoff time
+Playoff network,Playoff time,Playoff series,74.0,0.514,23.0,49,30.0,0.628,Playoff network | Playoff time
+Playoff ensemble,Playoff time,Playoff series,74.8,0.51,24.0,49,31.2,0.635,Playoff ensemble | Playoff time
+Margin + record only,Preseason,Playoff series,70.5,0.57,17.0,49,18.1,0.545,Margin + record only | Preseason
+Linear playoff model,Preseason,Playoff series,70.2,0.559,22.0,49,27.9,0.543,Linear playoff model | Preseason
+Playoff network,Preseason,Playoff series,71.0,0.559,17.0,49,24.2,0.548,Playoff network | Preseason
+Playoff ensemble,Preseason,Playoff series,71.2,0.557,18.0,49,26.1,0.548,Playoff ensemble | Preseason
+Old: same-season network,Playoff time,Regular season,73.6,0.533,21.0,49,26.9,,Old: same-season network | Playoff time
+Old: regular-season margin,Playoff time,Regular season,72.7,0.532,22.0,49,27.5,,Old: regular-season margin | Playoff time
+Old: Network 4 forecast,Preseason,Regular season,71.3,0.563,18.0,49,20.0,,Old: Network 4 forecast | Preseason
+Better record always wins,Playoff time,—,73.3,,,49,,,Better record always wins | Playoff time

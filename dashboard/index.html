@@ -1,0 +1,733 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+  .nn { font-family: var(--font-anthropic-sans); color: var(--color-fg); display: flex; flex-direction: column; gap: var(--cds-gap-xl); max-width: 1100px; }
+  .nn h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .nn h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .nn p { margin: 0; line-height: 1.5; }
+  .nn-lede { font-size: var(--cds-font-size-body); max-width: 70ch; }
+  .nn-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .nn-num { font-variant-numeric: tabular-nums; font-weight: var(--cds-font-weight-medium); }
+  .nn-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-md); min-width: 0; }
+  .nn-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: var(--cds-gap-md); }
+  .nn-tile .nn-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2.4rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .nn-flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: var(--cds-gap-sm); }
+  .nn-step { flex: 1 1 150px; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md); background: var(--color-bg); }
+  .nn-step b { display: block; margin-bottom: 4px; }
+  .nn-step span { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); line-height: 1.4; display: block; }
+  .nn-arrow { align-self: center; color: var(--color-fg-muted); }
+  .nn-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; }
+  .nn-chart { position: relative; width: 100%; min-height: 320px; }
+  .nn-chart svg { display: block; width: 100%; overflow: visible; }
+  .nn-chart text, .nn-axis text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); }
+  .nn-axis path, .nn-axis line { stroke: var(--cds-chart-axis); }
+  .nn-grid line { stroke: var(--cds-chart-grid); }
+  .nn-grid path { display: none; }
+  .nn-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 6px 9px; font-size: var(--cds-font-size-caption); line-height: 1.4; white-space: nowrap; z-index: 5; }
+  .nn-tip .nn-tip-sub { color: var(--cds-text-secondary); }
+  .nn-bars { display: flex; flex-direction: column; gap: 10px; min-height: 120px; }
+  .nn-bar-label { font-size: var(--cds-font-size-caption); margin-bottom: 3px; display: flex; justify-content: space-between; gap: 8px; }
+  .nn-bar-track { height: 14px; border-radius: 3px; background: var(--cds-chart-grid); position: relative; overflow: hidden; }
+  .nn-bar-fill { height: 100%; border-radius: 3px; }
+  .nn-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .nn-key { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .nn-key-ring { background: transparent !important; border: 2px solid; width: 8px; height: 8px; }
+  .nn-dots { display: flex; flex-direction: column; gap: 3px; min-height: 600px; }
+  .nn-dotrow { display: grid; grid-template-columns: minmax(7em, 12em) 1fr 4.5em; align-items: center; gap: 8px; font-size: var(--cds-font-size-caption); position: relative; }
+  .nn-dotrow .nn-track { position: relative; height: 18px; border-left: 1px solid var(--cds-chart-axis); }
+  .nn-dotrow .nn-mid { position: absolute; top: 0; bottom: 0; border-left: 1px dashed var(--cds-chart-reference); }
+  .nn-dot { position: absolute; top: 4px; width: 10px; height: 10px; border-radius: 50%; margin-left: -5px; }
+  .nn-ring { position: absolute; top: 3px; width: 8px; height: 8px; border-radius: 50%; margin-left: -6px; border: 2px solid; background: transparent; }
+  .nn-dotrow .nn-v { text-align: right; font-variant-numeric: tabular-nums; }
+  .nn-tablewrap { overflow-x: auto; }
+  .nn table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .nn th, .nn td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); }
+  .nn th:first-child, .nn td:first-child { text-align: left; }
+  .nn th { font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); }
+  .nn-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--cds-gap-md); }
+  .nn details summary { cursor: pointer; font-weight: var(--cds-font-weight-medium); }
+  .nn details ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; line-height: 1.55; }
+  .nn-err { color: var(--color-bad); font-size: var(--cds-font-size-caption); }
+</style>
+
+<div class="nn">
+  <header id="top" style="display:flex;flex-direction:column;gap:var(--cds-gap-sm)">
+    <h1>Teams as sets of players: an NBA neural net, 1977–2027</h1>
+    <p class="nn-lede">Across every season from 1978 to 2026, reading only players' stats from the season before, the best network (Network 4: player stats + star ratings + roster-change ratings) missed team win totals by
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="network_comparison" data-field="mae_wins" data-where="net=4&amp;test=All seasons 1978-2026 (10-fold CV)&amp;inputs=Forecast (last season stats)" data-digits="2">—</span>
+      wins on average. The original Network 1 missed by
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="network_comparison" data-field="mae_wins" data-where="net=1&amp;test=All seasons 1978-2026 (10-fold CV)&amp;inputs=Forecast (last season stats)" data-digits="2">—</span>,
+      and simply carrying over last season's record missed by
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="model_comparison" data-field="mae_wins" data-where="view=Forecast (last season stats)&amp;model=Last season record (regressed)">—</span>
+      on 2019–26. Its 2026-27 title favourite is the
+      <span class="dash-skeleton" data-draw="cell" data-source="playoff_odds_2027" data-field="team_name" data-row="0" data-text="1">—</span>, at
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_odds_2027" data-field="title" data-row="0" data-digits="1">—</span>% (see <a href="#playoffs">Playoffs and Finals</a>).</p>
+  </header>
+
+  <section id="how" class="nn-card">
+    <h2>How the network sees a team</h2>
+    <p class="nn-muted">Each team-season is a list of its players (a list of lists), not a pile of random NBA players. The same weights read every player, players then look only at their own teammates, and the team is predicted as a whole.</p>
+    <div class="nn-flow">
+      <div class="nn-step"><b>1 · Roster</b><span>Every player who played for the team that season, up to 20, with his share of team minutes.</span></div>
+      <div class="nn-arrow">→</div>
+      <div class="nn-step"><b>2 · Player encoder</b><span>One shared network turns 40+ box-score and advanced stats (PER, TS%, USG%, WS/48, BPM, VORP…) into a player vector.</span></div>
+      <div class="nn-arrow">→</div>
+      <div class="nn-step"><b>3 · Teammate attention</b><span>Masked self-attention: each player is re-read in light of his own teammates only (fit, overlap, who is the first option).</span></div>
+      <div class="nn-arrow">→</div>
+      <div class="nn-step"><b>4 · Team pooling</b><span>Minutes-weighted sum plus a learned "who matters" pooling gives one team vector.</span></div>
+      <div class="nn-arrow">→</div>
+      <div class="nn-step"><b>5 · Prediction</b><span>Win % and average point margin for that roster.</span></div>
+    </div>
+    <p class="nn-muted">Two versions of the inputs: <b>same-season</b> stats (describes a season after the fact) and <b>forecast</b> stats, the players' previous two seasons, which is what you have for a brand-new team composition.</p>
+  </section>
+
+  <section id="headline" class="nn-tiles">
+    <div class="nn-card nn-tile">
+      <span class="nn-muted">Network 4 · average miss, every season 1978–2026</span>
+      <span class="nn-big dash-skeleton" data-draw="cell" data-source="network_comparison" data-field="mae_wins" data-where="net=4&amp;test=All seasons 1978-2026 (10-fold CV)&amp;inputs=Forecast (last season stats)" data-digits="2">—</span>
+      <span class="nn-muted">wins per 82 games, each season predicted by a model that never saw it</span>
+    </div>
+    <div class="nn-card nn-tile">
+      <span class="nn-muted">Network 1 · same test</span>
+      <span class="nn-big dash-skeleton" data-draw="cell" data-source="network_comparison" data-field="mae_wins" data-where="net=1&amp;test=All seasons 1978-2026 (10-fold CV)&amp;inputs=Forecast (last season stats)" data-digits="2">—</span>
+      <span class="nn-muted">player stats only, no star or roster-change ratings</span>
+    </div>
+    <div class="nn-card nn-tile">
+      <span class="nn-muted">Same-season model · average miss, 1977–2026</span>
+      <span class="nn-big dash-skeleton" data-draw="cell" data-source="cv_summary" data-field="mae_wins82" data-where="view=same" data-digits="2">—</span>
+      <span class="nn-muted">easier: stats like Win Shares already contain team results</span>
+    </div>
+    <div class="nn-card nn-tile">
+      <span class="nn-muted">Team-seasons modeled</span>
+      <span class="nn-big dash-skeleton" data-draw="cell" data-source="cv_summary" data-field="teams" data-where="view=same" data-digits="0">—</span>
+      <span class="nn-muted">every NBA team from 1976-77 to 2025-26</span>
+    </div>
+  </section>
+
+  <section id="models" class="nn-card">
+    <h2>Which model predicts best, on seasons it never trained on (2019–2026)</h2>
+    <p class="nn-muted">Average miss in wins per 82 games, forecast inputs. Trained on 1978–2014, tuned on 2015–18. Shorter bars are better.</p>
+    <div class="nn-bars" data-draw="model-bars" data-source="model_comparison" id="model-bars"></div>
+    <div class="nn-tablewrap">
+      <table data-source="model_comparison" data-row-key="view,model" id="model-table">
+        <thead><tr><th data-field="model">Model</th><th data-field="view">Inputs</th><th data-field="mae_wins">Avg miss (wins)</th><th data-field="rmse_wins">RMSE (wins)</th><th data-field="r2">R² win %</th><th data-field="rank_corr">Rank corr. within season</th></tr></thead>
+        <tbody data-draw="model-rows"></tbody>
+      </table>
+    </div>
+    <p class="nn-muted">Treating the team as a set of players beats both the linear model and last season's record. Letting teammates attend to each other did not add accuracy on top of the set structure in this test, so every network below averages both kinds.</p>
+  </section>
+
+  <section id="networks" class="nn-card">
+    <h2>Networks 1–4: do star ratings and roster-change ratings help?</h2>
+    <div class="nn-flow">
+      <div class="nn-step"><b>Network 1</b><span>The team-set network above: each player's box-score and advanced stats.</span></div>
+      <div class="nn-step"><b>Network 2</b><span>+ a star network that reads every stat plus encoded awards (MVP 4, Finals MVP 3, All-NBA 1st 3, DPOY 2.5, All-Star 1…) and projects the player's next-season VORP, BPM, WS/48 and minutes.</span></div>
+      <div class="nn-step"><b>Network 3</b><span>+ roster-change ratings: how much a team's record moved, in every earlier season, when this player's minutes on it rose or fell.</span></div>
+      <div class="nn-step"><b>Network 4</b><span>+ both.</span></div>
+    </div>
+    <p class="nn-muted">Forecast inputs, all seasons 1978–2026 (10-fold cross-validation, 1,358 team-seasons). Every network is the same blend of 2 Deep Sets + 2 Set Transformer networks; only the per-player inputs differ. Bars show average miss in wins; the figure beside each is the change against Network 1, ± its standard error.</p>
+    <div class="nn-bars" data-draw="net-bars" data-source="network_comparison" id="net-bars"></div>
+    <p>Against Network 1, Network 4 changed the average miss by
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="network_comparison" data-field="vs_net1" data-where="net=4&amp;test=All seasons 1978-2026 (10-fold CV)&amp;inputs=Forecast (last season stats)" data-digits="2">—</span>
+      wins per team (standard error
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="network_comparison" data-field="vs_net1_se" data-where="net=4&amp;test=All seasons 1978-2026 (10-fold CV)&amp;inputs=Forecast (last season stats)" data-digits="2">—</span>),
+      and by
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="network_comparison" data-field="vs_net1" data-where="net=4&amp;test=Held-out 2019-2026&amp;inputs=Forecast (last season stats)" data-digits="2">—</span>
+      on 2019–26. A real but small gain: the set-of-players structure does most of the work, and stars' awards mostly restate what their stats already show. With same-season stats the extra ratings add almost nothing.</p>
+    <div class="nn-tablewrap">
+      <table data-source="network_comparison" data-row-key="network,test,inputs" id="net-table">
+        <thead><tr><th data-field="network">Network</th><th data-field="test">Test</th><th data-field="inputs">Inputs</th><th data-field="mae_wins">Avg miss (wins)</th><th data-field="rmse_wins">RMSE</th><th data-field="rank_corr">Rank corr.</th><th data-field="vs_net1">vs Network 1</th><th data-field="vs_net1_se">± SE</th></tr></thead>
+        <tbody data-draw="net-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="single-change" class="nn-card">
+    <h2>When a team changes one key player</h2>
+    <p class="nn-muted">Team-seasons where one player who played about 29+ minutes a game arrived or left, and no other rotation role changed by as much. Change from the season before; offense and defense are points per game against the league average (positive = better).</p>
+    <p>An All-Star leaving changed his old team's record by
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="single_change_summary" data-field="d_wins" data-where="group=All-Star leaves" data-digits="1">—</span>
+      wins on average; an All-Star arriving changed his new team's by
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="single_change_summary" data-field="d_wins" data-where="group=All-Star arrives" data-digits="1">—</span>
+      wins. Arrivals look better than departures partly because teams that add a big-minutes player were often bad the year before and bounce back anyway.</p>
+    <div class="nn-tablewrap">
+      <table data-source="single_change_summary" data-row-key="group" id="change-table">
+        <thead><tr><th data-field="group">Change</th><th data-field="events">Cases</th><th data-field="d_wins">Wins</th><th data-field="d_mov">Point margin</th><th data-field="d_off">Offense</th><th data-field="d_def">Defense</th></tr></thead>
+        <tbody data-draw="change-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="allstars" class="nn-card">
+    <h2>Ranking every All-Star since 1977</h2>
+    <p class="nn-muted">Three ratings, ranked separately and averaged into the overall rank. <b>Star peak</b>: the star network's projected VORP, averaged over the player's best 5 seasons. <b>Star career</b>: the same rating summed over his career. <b>Roster change</b>: wins added when he takes a 36-minute role, from how his teams' records moved as his minutes changed, starting from his star rating where there is little roster-change evidence. Seasons before 1976-77 are not counted.</p>
+    <div class="nn-controls">
+      <select class="dash-select nn-sort" aria-label="Sort by">
+        <option value="rank">Overall rank</option>
+        <option value="star_peak5">Star network: peak</option>
+        <option value="star_career">Star network: career</option>
+        <option value="transition_wins">Roster-change impact</option>
+        <option value="award_points">Award points</option>
+        <option value="all_star">All-Star selections</option>
+      </select>
+      <select class="dash-select nn-count" aria-label="How many">
+        <option value="25">Top 25</option>
+        <option value="50">Top 50</option>
+        <option value="100">Top 100</option>
+        <option value="all">All</option>
+      </select>
+    </div>
+    <div class="nn-tablewrap">
+      <table data-source="allstar_ranking" data-row-key="player,seasons" id="allstar-table">
+        <thead><tr><th data-field="rank">Rank</th><th data-field="player">Player</th><th data-field="seasons">Seasons</th><th data-field="all_star">All-Star</th><th data-field="mvp">MVP</th><th data-field="fmvp">Finals MVP</th><th data-field="award_points">Award pts</th><th data-field="star_peak5">Star peak</th><th data-field="star_career">Star career</th><th data-field="transition_wins">Roster change (wins)</th></tr></thead>
+        <tbody data-draw="allstar-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="history" class="nn-card">
+    <h2>Every team since 1977: predicted vs actual wins</h2>
+    <div class="nn-controls">
+      <select class="dash-select nn-view" aria-label="Inputs">
+        <option value="net4">Network 4 forecast (last season's stats)</option>
+        <option value="forecast">Network 1 forecast</option>
+        <option value="same">Same-season model</option>
+      </select>
+      <select class="dash-select" data-draw="season-pick" aria-label="Season" data-source="all_seasons"></select>
+    </div>
+    <p class="nn-muted">Wins per 82 games. Each point is one team-season, predicted by a model trained with its whole season held out. Dots on the diagonal were predicted exactly.</p>
+    <div class="nn-chart" data-draw="scatter" data-source="all_seasons" id="scatter"></div>
+    <div class="nn-tablewrap">
+      <table data-source="all_seasons" data-row-key="season_end,team" id="season-table">
+        <thead><tr><th data-field="team_name">Team</th><th data-field="season">Season</th><th data-field="wins">W</th><th data-field="losses">L</th><th data-field="pred_wins_same">Predicted W (same-season)</th><th data-field="pred_wins_forecast">Predicted W (Network 1)</th><th data-field="pred_wins_net4">Predicted W (Network 4)</th></tr></thead>
+        <tbody data-draw="season-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="by-season" class="nn-card">
+    <h2>Average miss by season</h2>
+    <div class="nn-legend"><span><i class="nn-key" data-draw="key0"></i>Network 4 forecast</span><span><i class="nn-key" data-draw="key2"></i>Network 1 forecast</span><span><i class="nn-key" data-draw="key1"></i>Same-season model</span></div>
+    <div class="nn-chart" data-draw="season-line" data-source="mae_by_season" id="season-line" style="min-height:260px"></div>
+    <p class="nn-muted">Wins per 82 games. Seasons with big roster upheaval or injuries are where last-season stats mislead the forecast.</p>
+  </section>
+
+  <section id="forecast" class="nn-card">
+    <h2>2026-27 projections from current rosters</h2>
+    <div class="nn-legend"><span><i class="nn-key" data-draw="key0"></i>Projected wins, Network 4 (players' 2024-25 and 2025-26 stats, awards and roster-change ratings)</span><span><i class="nn-key nn-key-ring" data-draw="key1"></i>Current form (this season's stats so far)</span></div>
+    <div class="nn-dots" data-draw="forecast-dots" data-source="forecast_2027" id="forecast-dots"></div>
+    <p class="nn-muted">Rosters and minutes shares are this season's so far. Projections regress toward .500, as any preseason forecast does; current form uses only about a month of games.</p>
+  </section>
+
+  <section id="playoffs" class="nn-card">
+    <h2>Playoffs and Finals</h2>
+    <p>Playing out 2026-27 20,000 times, with the regular season from Network 4 and every playoff game from the playoff model, the
+      <b class="dash-skeleton" data-draw="cell" data-source="playoff_odds_2027" data-field="team_name" data-row="0" data-text="1">—</b>
+      win the title most often:
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_odds_2027" data-field="title" data-row="0" data-digits="1">—</span>% of seasons. No team is a clear favourite: the projected top eight are within about two and a half wins of each other.</p>
+    <p class="nn-muted">Regular season: each team's margin is drawn around Network 4's projection (its typical miss is about 2.7 points) to set seeds and the 7–10 play-in. Playoffs: game odds come from the preseason playoff model, trained on all 711 past series rather than on regular-season wins, with home court for the better record. Bars show title odds; the figure beside each is title % · Finals %.</p>
+    <div class="nn-bars" data-draw="title-bars" data-source="playoff_odds_2027" id="title-bars"></div>
+    <div class="nn-tablewrap">
+      <table data-source="playoff_odds_2027" data-row-key="team" id="odds-table">
+        <thead><tr><th data-field="team_name">Team</th><th data-field="conference">Conf.</th><th data-field="projected_wins">Projected W</th><th data-field="playoffs">Make playoffs %</th><th data-field="conf_semis">2nd round %</th><th data-field="conf_finals">Conf. finals %</th><th data-field="finals">Finals %</th><th data-field="title">Title %</th><th data-field="old_title">Title %, first version</th></tr></thead>
+        <tbody data-draw="odds-rows"></tbody>
+      </table>
+    </div>
+
+    <h2 id="playoff-backtest" style="margin-top:var(--cds-gap-md)">Trained on playoff results, not the regular season (1978–2026)</h2>
+    <p class="nn-muted">The first version only rescaled regular-season predictions. The playoff model learns from the playoff series themselves. Each team is the roster it finished the season with, after trades, weighted by expected playoff minutes. Each player brings his stats, his awards and his playoff record before that season, and the team brings its margin and record. The model is fitted to every series' exact score (4-1, 4-3 …), and each season is predicted by a model that never saw it. It averages a linear version and a set network; home court is worth the real NBA edge, 60% of games between equal teams.</p>
+    <p>Once the regular season is played, the playoff model picked the winner of
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_backtest" data-field="series_correct" data-where="key=Playoff ensemble | Playoff time" data-digits="1">—</span>% of 711 series
+      and the champion in
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_backtest" data-field="champion_hits" data-where="key=Playoff ensemble | Playoff time" data-digits="0">—</span>
+      of 49 seasons. It gave the eventual champion
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_backtest" data-field="avg_prob_on_champion" data-where="key=Playoff ensemble | Playoff time" data-digits="1">—</span>% title odds on average, against
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_backtest" data-field="avg_prob_on_champion" data-where="key=Old: same-season network | Playoff time" data-digits="1">—</span>%
+      for the first version. Backing the better record in every series was right
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_backtest" data-field="series_correct" data-where="key=Better record always wins | Playoff time" data-digits="1">—</span>% of the time.
+      Before the season, from last season's player stats, it gives the champion
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_backtest" data-field="avg_prob_on_champion" data-where="key=Playoff ensemble | Preseason" data-digits="1">—</span>% on average, against
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="playoff_backtest" data-field="avg_prob_on_champion" data-where="key=Old: Network 4 forecast | Preseason" data-digits="1">—</span>% before.</p>
+    <p class="nn-muted">Why it can't be much higher: in about 30% of series the two teams are close enough that the favourite's chance is under 65%, so even a well-calibrated model should expect to call only about three series in four. In log loss (lower is better), the playoff model beats margin and record alone by about 0.01, roughly one standard error. Treat that as a modest edge, not a breakthrough.</p>
+    <div class="nn-tablewrap">
+      <table data-source="playoff_backtest" data-row-key="key" id="pb-table">
+        <thead><tr><th data-field="model">Model</th><th data-field="when">Known by</th><th data-field="trained_on">Trained on</th><th data-field="series_correct">Series right %</th><th data-field="series_logloss">Log loss</th><th data-field="champion_hits">Champions picked</th><th data-field="avg_prob_on_champion">Champion's avg. title %</th><th data-field="playoff_rank_corr">Playoff rank corr.</th></tr></thead>
+        <tbody data-draw="pb-rows"></tbody>
+      </table>
+    </div>
+    <p class="nn-muted">Playoff rank corr. compares, within each season, the series each team was expected to win with the series it actually won (1 = perfect order). The first version's "better record" figure counted tied records as correct; ties now count as half.</p>
+    <p class="nn-muted">The playoff model's title pick each season once the bracket was set, and its preseason pick.</p>
+    <div class="nn-tablewrap" style="max-height:420px;overflow-y:auto">
+      <table data-source="playoff_seasons" data-row-key="season_end" id="ps-table">
+        <thead><tr><th data-field="season">Season</th><th data-field="champion">Champion</th><th data-field="runner_up">Runner-up</th><th data-field="pick">Pick at playoff time</th><th data-field="pick_prob">Pick's title %</th><th data-field="champion_prob">Champion's title %</th><th data-field="champion_pick_rank">Champion's rank</th><th data-field="correct">Right?</th><th data-field="preseason_pick">Preseason pick</th><th data-field="preseason_champion_prob">Champion's preseason title %</th></tr></thead>
+        <tbody data-draw="ps-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="finals" class="nn-card">
+    <h2>Finals network: picking the champion once the regular season ends</h2>
+    <p class="nn-muted">A separate network built only to name the champion. For every playoff team it reads three things. First, the end-of-season roster as a set of players, each with his stats, awards and earlier playoff record. Second, the team's stats: record, margin, the same-season network's rating, box-score stats, and opponent-adjusted ratings for the whole season and weighted toward the last weeks. Third, the regular season game by game, in order, read by a recurrent network: margin, opponent, home or away, rest. It is trained on every series' exact score and on the champion itself, walking each season's real bracket, so it is rewarded directly for giving the eventual champion high odds. The final model averages that network with two simpler linear versions.</p>
+    <p>Each season predicted by a model that never saw it, the Finals ensemble named the champion in
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="finals_backtest" data-field="champion_hits" data-where="key=Finals ensemble" data-digits="0">—</span>
+      of 49 seasons (1978–2026) and gave the eventual champion
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="finals_backtest" data-field="avg_prob_on_champion" data-where="key=Finals ensemble" data-digits="1">—</span>% title odds on average. The playoff model above gets
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="finals_backtest" data-field="champion_hits" data-where="key=Playoff model (playoff time)" data-digits="0">—</span>
+      and
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="finals_backtest" data-field="avg_prob_on_champion" data-where="key=Playoff model (playoff time)" data-digits="1">—</span>%; margin and record alone,
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="finals_backtest" data-field="champion_hits" data-where="key=Margin + record only (playoff time)" data-digits="0">—</span>
+      and
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="finals_backtest" data-field="avg_prob_on_champion" data-where="key=Margin + record only (playoff time)" data-digits="1">—</span>%.</p>
+    <p class="nn-muted">What the comparison shows: the players are what matter for titles. Adding the roster cuts title log loss from about 1.64 to about 1.44. Across-season features (late-season ratings, recent form, the game-by-game reader) did not add measurable accuracy on top of the final margin and record. The Finals ensemble's edge over the playoff model is smaller than its standard error.</p>
+
+    <h2 style="margin-top:var(--cds-gap-md)">If the playoffs started today (2026-27)</h2>
+    <p>From the standings through
+      <span class="dash-skeleton" data-draw="cell" data-source="finals_today_2027" data-field="through" data-row="0" data-text="1">—</span>
+      (about a quarter of the season), the Finals network makes the
+      <b class="dash-skeleton" data-draw="cell" data-source="finals_today_2027" data-field="team_name" data-row="0" data-text="1">—</b>
+      the favourite at
+      <span class="nn-num dash-skeleton" data-draw="cell" data-source="finals_today_2027" data-field="title" data-row="0" data-digits="1">—</span>%.</p>
+    <p class="nn-muted">Seeds and the 7–10 play-in come from today's records; each team's strength is read from its season so far (games, roster, ratings), and the bracket is played 20,000 times. This is a snapshot, not a full-season projection: about 60 games are left and the model was trained on complete seasons. Bars show title odds; the figure beside each is title % · Finals %.</p>
+    <div class="nn-bars" data-draw="finals-bars" data-source="finals_today_2027" id="finals-bars"></div>
+
+    <div class="nn-tablewrap">
+      <table data-source="finals_backtest" data-row-key="key" id="fb-table">
+        <thead><tr><th data-field="model">Model</th><th data-field="champion_hits">Champions picked (of 49)</th><th data-field="avg_prob_on_champion">Champion's avg. title %</th><th data-field="title_logloss">Title log loss</th><th data-field="title_ll_vs_playoff_model">vs playoff model</th><th data-field="se">± SE</th><th data-field="finals_correct">Finals right %</th><th data-field="series_correct">All series right %</th><th data-field="series_logloss">Series log loss</th></tr></thead>
+        <tbody data-draw="fb-rows"></tbody>
+      </table>
+    </div>
+    <p class="nn-muted">Title log loss = average of −log(title odds given to the real champion); lower is better. "vs playoff model" is the paired difference season by season.</p>
+    <div class="nn-tablewrap" style="max-height:420px;overflow-y:auto">
+      <table data-source="finals_seasons" data-row-key="season_end" id="fs-table">
+        <thead><tr><th data-field="season">Season</th><th data-field="champion">Champion</th><th data-field="runner_up">Runner-up</th><th data-field="pick">Finals network pick</th><th data-field="pick_prob">Pick's title %</th><th data-field="champion_prob">Champion's title %</th><th data-field="champion_pick_rank">Champion's rank</th><th data-field="correct">Right?</th><th data-field="second">Second choice</th></tr></thead>
+        <tbody data-draw="fs-rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="impact" class="nn-card">
+    <h2>Who the forecast network leans on most, 2026-27</h2>
+    <p class="nn-muted">Projected wins lost (per 82 games) if the player is removed and his minutes spread across the rest of his roster. Read from Network 1, using the players' last two seasons of stats.</p>
+    <div class="nn-bars" data-draw="impact-bars" data-source="player_impact_2027" id="impact-bars"></div>
+  </section>
+
+  <details id="notes">
+    <summary>Method notes and caveats</summary>
+    <ul>
+      <li>Data: basketball-reference.com per-game and advanced player tables for every season from 1976-77 to 2026-27, keeping traded players' separate stints so each player is on the right roster. Team records from the same site.</li>
+      <li>Every stat is standardized within its own season (minutes-weighted), so a 1980 and a 2025 player are compared to their own league. Stats not tracked yet (3-pointers before 1979-80, turnovers in 1976-77) are filled with league average.</li>
+      <li>Minutes shares come from the season being predicted. That says who actually played, which a true preseason forecast would have to guess; it is the "given this team composition" question.</li>
+      <li>Forecast inputs for players with no prior NBA season (rookies) are flagged as missing; the network learns a rookie baseline.</li>
+      <li>Player impact is read from the Set Transformer version of Network 1 only.</li>
+      <li>Awards come from basketball-reference's season tables (MVP and DPOY vote rank, ROY, Sixth Man, MIP, Clutch, All-NBA, All-Defense, All-Star) plus its Finals MVP list. Points: MVP 4, MVP runner-up 2.5, Finals MVP 3, All-NBA 1st/2nd/3rd 3/2/1.5, DPOY 2.5, All-Defense 1st/2nd 1.5/1, All-Star 1, ROY 1, Sixth Man 1, MIP 0.5, Clutch 0.5.</li>
+      <li>The star network can only add value for an award (its award weights are kept non-negative). Left free, it learned that an MVP lowers next season's value, because MVP seasons are usually followed by a step back.</li>
+      <li>The star network and roster-change ratings used by Networks 2–4 are retrained for every test split, so they never see the seasons being predicted. Roster-change ratings for season s use only transitions before s.</li>
+      <li>Playoff data: every series from 1977-78 to 2025-26 with its real bracket, regular-season records for home court, and player playoff stats (used only from seasons before the one predicted). 2026-27 conferences follow 2025-26; this season's results so far are not used by the projection.</li>
+      <li>Game results: every game from 1977-78 to 2026-27 so far, from basketball-reference's schedule pages; a team's regular season is its first G games (G from the season table), and the NBA Cup final is left out because it doesn't count in the standings.</li>
+      <li>Playoff roster: a traded player counts only for the team he finished the season with; expected playoff minutes = minutes per game × share of that team's games he played. A season's Finals MVP is never an input for that season.</li>
+      <li>Code: fetch.py, build_dataset.py, model.py, train.py, blend.py, players2.py, train2.py, final2.py, playoffs.py (first version), playoff_net.py, playoff_compare.py, playoff_2027.py, fetch_games.py, finals_net.py, finals_2027.py. Open Sources to read the model code next to the predictions.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+  dash.calc('cv_summary', {
+    inputs: ['all_seasons'],
+    title: 'Average miss, every season',
+    description: 'Mean absolute gap between predicted and actual wins per 82 games, out of sample, for each set of inputs.',
+    fn: (all_seasons) => {
+      const mae = (rows, k) => rows.reduce((s, r) => s + Math.abs(r[k] - r.wins) * 82 / r.games, 0) / rows.length;
+      const f = all_seasons.filter((r) => r.pred_wins_forecast != null);
+      return [
+        { view: 'forecast', mae_wins82: Math.round(mae(f, 'pred_wins_forecast') * 100) / 100, teams: f.length },
+        { view: 'same', mae_wins82: Math.round(mae(all_seasons, 'pred_wins_same') * 100) / 100, teams: all_seasons.length },
+        { view: 'net4', mae_wins82: Math.round(mae(all_seasons.filter((r) => r.pred_wins_net4 != null), 'pred_wins_net4') * 100) / 100, teams: all_seasons.filter((r) => r.pred_wins_net4 != null).length },
+      ];
+    },
+  });
+  dash.calc('mae_by_season', {
+    inputs: ['all_seasons'],
+    title: 'Average miss by season',
+    description: 'Mean absolute gap between predicted and actual wins per 82 games, per season.',
+    fn: (all_seasons) => {
+      const by = d3.group(all_seasons, (r) => r.season_end);
+      return Array.from(by, ([season_end, rows]) => {
+        const f = rows.filter((r) => r.pred_wins_forecast != null);
+        const m = (a, k) => a.length ? Math.round(a.reduce((s, r) => s + Math.abs(r[k] - r.wins) * 82 / r.games, 0) / a.length * 100) / 100 : null;
+        const f4 = rows.filter((r) => r.pred_wins_net4 != null);
+        return { season_end, season: rows[0].season, mae_net4: m(f4, 'pred_wins_net4'), mae_forecast: m(f, 'pred_wins_forecast'), mae_same: m(rows, 'pred_wins_same') };
+      }).sort((a, b) => a.season_end - b.season_end);
+    },
+  });
+
+  window.nnTip = (el) => {
+    let t = el.querySelector(':scope > .nn-tip');
+    if (!t) { t = document.createElement('div'); t.className = 'nn-tip'; t.hidden = true; el.appendChild(t); }
+    return t;
+  };
+  window.nnShowTip = (el, tip, x, y, title, sub) => {
+    tip.replaceChildren();
+    const a = document.createElement('div'); a.textContent = title; tip.appendChild(a);
+    (Array.isArray(sub) ? sub : [sub]).forEach((s) => { const b = document.createElement('div'); b.className = 'nn-tip-sub'; b.textContent = s; tip.appendChild(b); });
+    tip.hidden = false;
+    const w = tip.offsetWidth, W = el.clientWidth;
+    tip.style.left = Math.max(0, Math.min(W - w, x + 12)) + 'px';
+    tip.style.top = Math.max(0, y - tip.offsetHeight - 8) + 'px';
+  };
+  window.nnFailed = (el, d) => {
+    if (d.status === 'error') { el.classList.remove('dash-skeleton'); const p = document.createElement('p'); p.className = 'nn-err'; p.textContent = "Couldn't load this data."; el.replaceChildren(p); return true; }
+    if (d.status !== 'ok') { el.replaceChildren(); el.classList.add('dash-skeleton'); return true; }
+    el.classList.remove('dash-skeleton');
+    return false;
+  };
+  window.nnWhere = (rows, where) => {
+    const conds = where.split('&').map((c) => c.split('=').map(decodeURIComponent));
+    return rows.find((r) => conds.every(([k, v]) => String(r[k]) === v));
+  };
+  window.nnState = { season: null };
+</script>
+
+<script>
+  dash.draw('cell', (el) => {
+    const d = dash.data(el.dataset.source);
+    if (d.status !== 'ok') { if (d.status === 'error') { el.classList.remove('dash-skeleton'); } el.textContent = '—'; return; }
+    const row = el.dataset.where ? nnWhere(d.data || [], el.dataset.where) : (d.data || [])[+el.dataset.row];
+    if (!row) { el.textContent = '—'; return; }
+    if (el.dataset.text) { el.textContent = String(row[el.dataset.field] ?? '—'); el.classList.remove('dash-skeleton'); return; }
+    const v = +row[el.dataset.field];
+    const digits = el.dataset.digits != null ? +el.dataset.digits : 1;
+    el.textContent = digits === 0 ? d3.format(',')(v) : v.toFixed(digits);
+    el.classList.remove('dash-skeleton');
+  });
+
+  dash.draw('key0', (el) => { el.style.background = dash.colors[0]; el.style.borderColor = dash.colors[0]; });
+  dash.draw('key1', (el) => {
+    if (el.classList.contains('nn-key-ring')) { el.style.borderColor = dash.colors[1]; el.style.background = 'transparent'; }
+    else el.style.background = dash.colors[1];
+  });
+
+  dash.draw('key2', (el) => { el.style.background = dash.colors[2]; });
+
+  window.nnRows = (el, rows, cells, key) => {
+    el.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = key(r);
+      cells(r).forEach((v) => { const td = document.createElement('td'); td.textContent = v; tr.appendChild(td); });
+      return tr;
+    }));
+  };
+  const fmt2 = (v) => (v == null || v === '' || isNaN(+v) ? '—' : (+v).toFixed(2));
+  const sgn = (v, d = 1) => (v == null || v === '' || isNaN(+v) ? '—' : ((+v > 0 ? '+' : '') + (+v).toFixed(d)));
+
+  dash.draw('net-bars', (el) => {
+    const d = dash.data('network_comparison');
+    if (nnFailed(el, d)) return;
+    const rows = d.data.filter((r) => r.test.startsWith('All seasons')).map((r) => ({ ...r, mae: +r.mae_wins })).sort((a, b) => +a.net - +b.net);
+    const lo = d3.min(rows, (r) => r.mae) - 0.25, hi = d3.max(rows, (r) => r.mae) + 0.05;
+    const best = d3.min(rows, (r) => r.mae);
+    el.replaceChildren(...rows.map((r) => {
+      const wrap = document.createElement('div');
+      const lab = document.createElement('div'); lab.className = 'nn-bar-label';
+      const n = document.createElement('span'); n.textContent = r.network;
+      const v = document.createElement('span'); v.className = 'nn-num';
+      v.textContent = r.mae.toFixed(2) + (r.vs_net1 == null || r.vs_net1 === '' ? '' : `  (${sgn(r.vs_net1, 2)} ± ${(+r.vs_net1_se).toFixed(2)})`);
+      lab.append(n, v);
+      const tr = document.createElement('div'); tr.className = 'nn-bar-track';
+      const f = document.createElement('div'); f.className = 'nn-bar-fill';
+      f.style.width = ((r.mae - lo) / (hi - lo) * 100) + '%';
+      f.style.background = r.mae === best ? dash.colors[0] : 'var(--cds-chart-muted)';
+      tr.appendChild(f); wrap.append(lab, tr);
+      return wrap;
+    }));
+    const note = document.createElement('p'); note.className = 'nn-muted';
+    note.textContent = `Axis starts at ${lo.toFixed(2)} wins to make the differences visible.`;
+    el.appendChild(note);
+  });
+
+  dash.draw('net-rows', (el) => {
+    const d = dash.data('network_comparison');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    nnRows(el, d.data, (r) => [r.network, r.test, r.inputs, (+r.mae_wins).toFixed(2), (+r.rmse_wins).toFixed(2), (+r.rank_corr).toFixed(3), sgn(r.vs_net1, 2), fmt2(r.vs_net1_se)],
+      (r) => [r.network, r.test, r.inputs].map(encodeURIComponent).join(','));
+  });
+
+  dash.draw('change-rows', (el) => {
+    const d = dash.data('single_change_summary');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const order = ['All-Star leaves', 'Other key player leaves', 'All-Star arrives', 'Other key player arrives'];
+    const rows = d.data.slice().sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group));
+    nnRows(el, rows, (r) => [r.group, r.events, sgn(r.d_wins), sgn(r.d_mov), sgn(r.d_off), sgn(r.d_def)], (r) => encodeURIComponent(r.group));
+  });
+
+  dash.draw('allstar-rows', (el) => {
+    const d = dash.data('allstar_ranking');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const sortSel = document.querySelector('.nn-sort'), countSel = document.querySelector('.nn-count');
+    const by = sortSel ? sortSel.value : 'rank';
+    const n = countSel ? countSel.value : '25';
+    let rows = d.data.slice();
+    rows.sort((a, b) => (by === 'rank' ? +a.rank - +b.rank : +b[by] - +a[by]));
+    if (n !== 'all') rows = rows.slice(0, +n);
+    nnRows(el, rows, (r) => [r.rank, r.player, r.seasons, r.all_star, r.mvp, r.fmvp, (+r.award_points).toFixed(1), (+r.star_peak5).toFixed(2), (+r.star_career).toFixed(1), sgn(r.transition_wins)],
+      (r) => [r.player, r.seasons].map(encodeURIComponent).join(','));
+  });
+  document.querySelectorAll('.nn-sort, .nn-count').forEach((s) => s.addEventListener('change', () => dash.draw('allstar-rows')));
+
+  dash.draw('title-bars', (el) => {
+    const d = dash.data('playoff_odds_2027');
+    if (nnFailed(el, d)) return;
+    const rows = d.data.map((r) => ({ ...r, t: +r.title, f: +r.finals })).sort((a, b) => b.t - a.t).slice(0, 12);
+    const max = d3.max(rows, (r) => r.t);
+    el.replaceChildren(...rows.map((r) => {
+      const wrap = document.createElement('div');
+      const lab = document.createElement('div'); lab.className = 'nn-bar-label';
+      const n = document.createElement('span'); n.textContent = `${r.team_name} · ${r.conference}`;
+      const v = document.createElement('span'); v.className = 'nn-num'; v.textContent = `${r.t.toFixed(1)}% · ${r.f.toFixed(1)}%`;
+      lab.append(n, v);
+      const tr = document.createElement('div'); tr.className = 'nn-bar-track';
+      const f = document.createElement('div'); f.className = 'nn-bar-fill'; f.style.width = (r.t / max * 100) + '%'; f.style.background = dash.colors[0];
+      tr.appendChild(f); wrap.append(lab, tr);
+      return wrap;
+    }));
+  });
+
+  dash.draw('odds-rows', (el) => {
+    const d = dash.data('playoff_odds_2027');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const rows = d.data.slice().sort((a, b) => +b.title - +a.title || +b.finals - +a.finals);
+    const p = (v) => (v == null || v === '' ? '—' : (+v).toFixed(1));
+    nnRows(el, rows, (r) => [r.team_name, r.conference, p(r.projected_wins), p(r.playoffs), p(r.conf_semis), p(r.conf_finals), p(r.finals), p(r.title), p(r.old_title)], (r) => encodeURIComponent(r.team));
+  });
+
+  dash.draw('pb-rows', (el) => {
+    const d = dash.data('playoff_backtest');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const f = (v, k) => (v == null || v === '' ? '—' : (+v).toFixed(k));
+    nnRows(el, d.data, (r) => [r.model, r.when, r.trained_on, f(r.series_correct, 1), f(r.series_logloss, 3), f(r.champion_hits, 0), f(r.avg_prob_on_champion, 1), f(r.playoff_rank_corr, 3)], (r) => encodeURIComponent(r.key));
+  });
+
+  dash.draw('ps-rows', (el) => {
+    const d = dash.data('playoff_seasons');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const rows = d.data.slice().sort((a, b) => +b.season_end - +a.season_end);
+    nnRows(el, rows, (r) => [r.season, r.champion, r.runner_up, r.pick, (+r.pick_prob).toFixed(1), (+r.champion_prob).toFixed(1), r.champion_pick_rank, r.correct, r.preseason_pick, (+r.preseason_champion_prob).toFixed(1)], (r) => encodeURIComponent(r.season_end));
+  });
+
+  dash.draw('finals-bars', (el) => {
+    const d = dash.data('finals_today_2027');
+    if (nnFailed(el, d)) return;
+    const rows = d.data.map((r) => ({ ...r, t: +r.title, f: +r.finals })).sort((a, b) => b.t - a.t).slice(0, 12);
+    const max = d3.max(rows, (r) => r.t);
+    el.replaceChildren(...rows.map((r) => {
+      const wrap = document.createElement('div');
+      const lab = document.createElement('div'); lab.className = 'nn-bar-label';
+      const n = document.createElement('span'); n.textContent = `${r.team_name} · ${r.wins}–${r.losses}`;
+      const v = document.createElement('span'); v.className = 'nn-num'; v.textContent = `${r.t.toFixed(1)}% · ${r.f.toFixed(1)}%`;
+      lab.append(n, v);
+      const tr = document.createElement('div'); tr.className = 'nn-bar-track';
+      const f = document.createElement('div'); f.className = 'nn-bar-fill'; f.style.width = (r.t / max * 100) + '%'; f.style.background = dash.colors[0];
+      tr.appendChild(f); wrap.append(lab, tr);
+      return wrap;
+    }));
+  });
+
+  dash.draw('fb-rows', (el) => {
+    const d = dash.data('finals_backtest');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const f = (v, k) => (v == null || v === '' ? '—' : (+v).toFixed(k));
+    const s = (v) => (v == null || v === '' ? '—' : ((+v > 0 ? '+' : '') + (+v).toFixed(3)));
+    const rows = d.data.slice().sort((a, b) => +a.title_logloss - +b.title_logloss);
+    nnRows(el, rows, (r) => [r.model, f(r.champion_hits, 0), f(r.avg_prob_on_champion, 1), f(r.title_logloss, 3), s(r.title_ll_vs_playoff_model), f(r.se, 3), f(r.finals_correct, 1), f(r.series_correct, 1), f(r.series_logloss, 3)], (r) => encodeURIComponent(r.key));
+  });
+
+  dash.draw('fs-rows', (el) => {
+    const d = dash.data('finals_seasons');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const rows = d.data.slice().sort((a, b) => +b.season_end - +a.season_end);
+    nnRows(el, rows, (r) => [r.season, r.champion, r.runner_up, r.pick, (+r.pick_prob).toFixed(1), (+r.champion_prob).toFixed(1), r.champion_pick_rank, r.correct, r.second], (r) => encodeURIComponent(r.season_end));
+  });
+
+  dash.draw('model-bars', (el) => {
+    const d = dash.data('model_comparison');
+    if (nnFailed(el, d)) return;
+    const rows = d.data.filter((r) => r.view === 'Forecast (last season stats)').map((r) => ({ ...r, mae: +r.mae_wins }));
+    const max = d3.max(rows, (r) => r.mae) * 1.05;
+    const best = d3.min(rows, (r) => r.mae);
+    el.replaceChildren(...rows.map((r) => {
+      const wrap = document.createElement('div');
+      const lab = document.createElement('div'); lab.className = 'nn-bar-label';
+      const n = document.createElement('span'); n.textContent = r.model;
+      const v = document.createElement('span'); v.className = 'nn-num'; v.textContent = r.mae.toFixed(2);
+      lab.append(n, v);
+      const tr = document.createElement('div'); tr.className = 'nn-bar-track';
+      const f = document.createElement('div'); f.className = 'nn-bar-fill';
+      f.style.width = (r.mae / max * 100) + '%';
+      f.style.background = r.mae === best ? dash.colors[0] : 'var(--cds-chart-muted)';
+      tr.appendChild(f); wrap.append(lab, tr);
+      return wrap;
+    }));
+  });
+
+  dash.draw('model-rows', (el) => {
+    const d = dash.data('model_comparison');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    el.replaceChildren(...d.data.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = [r.view, r.model].map(encodeURIComponent).join(',');
+      [r.model, r.view, (+r.mae_wins).toFixed(2), (+r.rmse_wins).toFixed(2), (+r.r2).toFixed(3), (+r.rank_corr).toFixed(3)].forEach((v) => {
+        const td = document.createElement('td'); td.textContent = v; tr.appendChild(td);
+      });
+      return tr;
+    }));
+  });
+
+  dash.draw('season-pick', (sel) => {
+    const d = dash.data('all_seasons');
+    const seasons = d.status === 'ok' ? Array.from(new Set(d.data.map((r) => r.season_end))).sort((a, b) => b - a) : [];
+    const lab = new Map(d.status === 'ok' ? d.data.map((r) => [r.season_end, r.season]) : []);
+    sel.replaceChildren(new Option('All seasons', ''), ...seasons.map((s) => new Option(lab.get(s), String(s))));
+    if (nnState.season == null && seasons.length) nnState.season = String(seasons[0]);
+    sel.value = nnState.season ?? '';
+    sel.onchange = () => { nnState.season = sel.value; dash.draw('scatter'); dash.draw('season-rows'); };
+  });
+</script>
+
+<script>
+  document.querySelectorAll('.nn-view').forEach((s) => s.addEventListener('change', () => { dash.draw('scatter'); }));
+
+  dash.draw('scatter', (el) => {
+    const d = dash.data('all_seasons');
+    if (nnFailed(el, d)) return;
+    const viewSel = document.querySelector('.nn-view');
+    const view = viewSel ? viewSel.value : 'net4';
+    const key = { same: 'pred_wins_same', forecast: 'pred_wins_forecast', net4: 'pred_wins_net4' }[view] || 'pred_wins_net4';
+    const pts = d.data.filter((r) => r[key] != null).map((r) => ({ r, x: r.wins / r.games * 82, y: r[key] / r.games * 82 }));
+    const W = el.clientWidth, H = Math.max(300, Math.min(480, W * 0.7));
+    const m = { t: 10, r: 12, b: 38, l: 44 };
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+      .attr('role', 'img').attr('aria-label', 'Scatter of predicted versus actual wins per 82 games for every NBA team-season since 1977');
+    const x = d3.scaleLinear().domain([5, 75]).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([5, 75]).range([H - m.b, m.t]);
+    const tk = Math.max(3, Math.floor(W / 80));
+    svg.append('g').attr('class', 'nn-grid').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(tk).tickSize(-(H - m.t - m.b)).tickFormat(''));
+    svg.append('g').attr('class', 'nn-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickSize(-(W - m.l - m.r)).tickFormat(''));
+    svg.append('g').attr('class', 'nn-axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(tk));
+    svg.append('g').attr('class', 'nn-axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6));
+    svg.append('text').attr('x', (m.l + W - m.r) / 2).attr('y', H - 4).attr('text-anchor', 'middle').text('Actual wins');
+    svg.append('text').attr('transform', `translate(11,${(m.t + H - m.b) / 2}) rotate(-90)`).attr('text-anchor', 'middle').text('Predicted wins');
+    svg.append('line').attr('x1', x(5)).attr('y1', y(5)).attr('x2', x(75)).attr('y2', y(75))
+      .style('stroke', 'var(--cds-chart-reference)').style('stroke-dasharray', '4 3');
+    const sel = nnState.season;
+    const on = (p) => !sel || String(p.r.season_end) === sel;
+    const ordered = pts.slice().sort((a, b) => on(a) - on(b));
+    svg.append('g').selectAll('circle').data(ordered).join('circle')
+      .attr('cx', (p) => x(Math.max(5, Math.min(75, p.x)))).attr('cy', (p) => y(Math.max(5, Math.min(75, p.y))))
+      .attr('r', (p) => (sel && on(p) ? 5 : 3))
+      .style('fill', (p) => (on(p) ? dash.colors[0] : 'var(--cds-chart-muted)'))
+      .style('opacity', (p) => (sel ? (on(p) ? 0.95 : 0.25) : 0.45));
+    const tip = nnTip(el);
+    const active = ordered.filter(on);
+    const qt = d3.quadtree(active, (p) => x(p.x), (p) => y(p.y));
+    svg.on('pointermove', (ev) => {
+      const [px, py] = d3.pointer(ev);
+      const p = qt.find(px, py, 24);
+      if (!p) { tip.hidden = true; return; }
+      nnShowTip(el, tip, x(p.x), y(p.y), `${p.r.team_name} · ${p.r.season}`,
+        [`Actual ${p.r.wins}–${p.r.losses}`, `Predicted ${(+p.r[key]).toFixed(1)} wins`]);
+    }).on('pointerleave', () => { tip.hidden = true; });
+  });
+
+  dash.draw('season-rows', (el) => {
+    const d = dash.data('all_seasons');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const sel = nnState.season;
+    const rows = d.data.filter((r) => (sel ? String(r.season_end) === sel : false)).sort((a, b) => b.wins - a.wins);
+    el.replaceChildren(...rows.map((r) => {
+      const tr = document.createElement('tr');
+      tr.dataset.key = `${r.season_end},${encodeURIComponent(r.team)}`;
+      [r.team_name, r.season, r.wins, r.losses, (+r.pred_wins_same).toFixed(1), r.pred_wins_forecast == null ? '—' : (+r.pred_wins_forecast).toFixed(1), r.pred_wins_net4 == null ? '—' : (+r.pred_wins_net4).toFixed(1)].forEach((v) => {
+        const td = document.createElement('td'); td.textContent = v; tr.appendChild(td);
+      });
+      return tr;
+    }));
+  });
+</script>
+
+<script>
+  dash.draw('season-line', (el) => {
+    const d = dash.data('mae_by_season');
+    if (nnFailed(el, d)) return;
+    const rows = d.data;
+    const W = el.clientWidth, H = 250, m = { t: 10, r: 12, b: 28, l: 36 };
+    el.replaceChildren();
+    const svg = d3.select(el).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`)
+      .attr('role', 'img').attr('aria-label', 'Line chart of average miss in wins per season for Network 4, Network 1 and the same-season model');
+    const x = d3.scaleLinear().domain(d3.extent(rows, (r) => r.season_end)).range([m.l, W - m.r]);
+    const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => Math.max(r.mae_forecast ?? 0, r.mae_net4 ?? 0, r.mae_same)) * 1.1]).nice().range([H - m.b, m.t]);
+    const tk = Math.max(3, Math.floor(W / 90));
+    svg.append('g').attr('class', 'nn-grid').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(W - m.l - m.r)).tickFormat(''));
+    svg.append('g').attr('class', 'nn-axis').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).ticks(tk).tickFormat(d3.format('d')));
+    svg.append('g').attr('class', 'nn-axis').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5));
+    [['mae_forecast', 2], ['mae_same', 1], ['mae_net4', 0]].forEach(([k, c]) => {
+      const pts = rows.filter((r) => r[k] != null);
+      svg.append('path').datum(pts).attr('d', d3.line().x((r) => x(r.season_end)).y((r) => y(r[k])))
+        .style('fill', 'none').style('stroke', dash.colors[c]).style('stroke-width', 2);
+    });
+    const tip = nnTip(el);
+    const guide = svg.append('line').style('stroke', 'var(--cds-chart-reference)').attr('y1', m.t).attr('y2', H - m.b).style('opacity', 0);
+    svg.on('pointermove', (ev) => {
+      const [px] = d3.pointer(ev);
+      const s = Math.round(x.invert(px));
+      const r = rows.find((q) => q.season_end === s);
+      if (!r) { tip.hidden = true; guide.style('opacity', 0); return; }
+      guide.attr('x1', x(s)).attr('x2', x(s)).style('opacity', 1);
+      nnShowTip(el, tip, x(s), y(r.mae_same), r.season,
+        [`Network 4: ${r.mae_net4 == null ? 'n/a' : r.mae_net4.toFixed(1)} wins`, `Network 1: ${r.mae_forecast == null ? 'n/a' : r.mae_forecast.toFixed(1)} wins`, `Same-season: ${r.mae_same.toFixed(1)} wins`]);
+    }).on('pointerleave', () => { tip.hidden = true; guide.style('opacity', 0); });
+  });
+
+  dash.draw('forecast-dots', (el) => {
+    const d = dash.data('forecast_2027');
+    if (nnFailed(el, d)) return;
+    const rows = d.data.map((r) => ({ ...r, p: +r.projected_wins, c: +r.current_form_wins })).sort((a, b) => b.p - a.p);
+    const lo = 10, hi = 72, pos = (v) => ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * 100) + '%';
+    const tip = nnTip(el);
+    el.replaceChildren(tip, ...rows.map((r) => {
+      const row = document.createElement('div'); row.className = 'nn-dotrow';
+      const n = document.createElement('span'); n.textContent = r.team_name || r.team;
+      const tr = document.createElement('div'); tr.className = 'nn-track';
+      const mid = document.createElement('div'); mid.className = 'nn-mid'; mid.style.left = pos(41);
+      const ring = document.createElement('div'); ring.className = 'nn-ring'; ring.style.left = pos(r.c); ring.style.borderColor = dash.colors[1];
+      const dot = document.createElement('div'); dot.className = 'nn-dot'; dot.style.left = pos(r.p); dot.style.background = dash.colors[0];
+      tr.append(mid, ring, dot);
+      const v = document.createElement('span'); v.className = 'nn-v'; v.textContent = r.p.toFixed(1);
+      row.append(n, tr, v);
+      row.addEventListener('pointerenter', () => {
+        const b = row.getBoundingClientRect(), e = el.getBoundingClientRect();
+        nnShowTip(el, tip, b.left - e.left + b.width * 0.4, b.top - e.top, r.team_name || r.team,
+          [`Network 4: ${r.p.toFixed(1)} wins, margin ${r.projected_margin > 0 ? '+' : ''}${(+r.projected_margin).toFixed(1)}`, `Network 1: ${(+r.net1_wins).toFixed(1)} wins`, `Current form ${r.c.toFixed(1)} wins`]);
+      });
+      row.addEventListener('pointerleave', () => { tip.hidden = true; });
+      return row;
+    }));
+  });
+
+  dash.draw('impact-bars', (el) => {
+    const d = dash.data('player_impact_2027');
+    if (nnFailed(el, d)) return;
+    const rows = d.data.map((r) => ({ ...r, v: +r.wins_added })).sort((a, b) => b.v - a.v).slice(0, 15);
+    const max = d3.max(rows, (r) => r.v);
+    el.replaceChildren(...rows.map((r) => {
+      const wrap = document.createElement('div');
+      const lab = document.createElement('div'); lab.className = 'nn-bar-label';
+      const n = document.createElement('span'); n.textContent = `${r.player} · ${r.team}`;
+      const v = document.createElement('span'); v.className = 'nn-num'; v.textContent = '+' + r.v.toFixed(1);
+      lab.append(n, v);
+      const tr = document.createElement('div'); tr.className = 'nn-bar-track';
+      const f = document.createElement('div'); f.className = 'nn-bar-fill'; f.style.width = (r.v / max * 100) + '%'; f.style.background = dash.colors[0];
+      tr.appendChild(f); wrap.append(lab, tr);
+      return wrap;
+    }));
+  });
+</script>

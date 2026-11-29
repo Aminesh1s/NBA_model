@@ -1,0 +1,9 @@
+view,model,mae_wins,rmse_wins,r2,rank_corr,teams
+Forecast (last season stats),Last season record (regressed),8.2,10.25,0.287,0.545,240
+Forecast (last season stats),Ridge on minutes-weighted stats,6.82,8.26,0.537,0.762,240
+Forecast (last season stats),Deep Sets NN (no teammate interaction),5.93,7.39,0.629,0.769,240
+Forecast (last season stats),Team-Set Transformer NN,6.2,7.64,0.604,0.757,240
+Forecast (last season stats),Blend of both NNs (used for 2026-27),6.01,7.43,0.625,0.768,240
+Same-season stats,Ridge on minutes-weighted stats,2.66,3.32,0.925,0.947,240
+Same-season stats,Deep Sets NN (no teammate interaction),2.47,3.11,0.934,0.953,240
+Same-season stats,Team-Set Transformer NN,2.49,3.1,0.935,0.951,240

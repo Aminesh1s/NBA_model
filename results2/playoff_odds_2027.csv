@@ -1,0 +1,31 @@
+team,team_name,conference,projected_wins,projected_margin,playoffs,conf_semis,conf_finals,finals,title
+SAS,San Antonio Spurs,West,55.8,5.9,94.6,64.5,38.3,21.9,12.4
+LAL,Los Angeles Lakers,West,55.8,5.6,92.8,61.8,35.3,19.6,10.8
+DET,Detroit Pistons,East,55.5,5.5,88.4,57.8,34.4,19.8,10.7
+CLE,Cleveland Cavaliers,East,55.0,5.2,87.0,55.5,31.2,17.2,9.0
+BOS,Boston Celtics,East,55.1,5.2,87.4,54.6,31.0,16.9,8.7
+DEN,Denver Nuggets,West,54.6,4.8,89.4,53.3,27.9,14.1,7.3
+OKC,Oklahoma City Thunder,West,53.8,4.7,89.1,52.8,27.6,13.6,7.0
+HOU,Houston Rockets,West,53.4,4.6,88.2,51.3,26.4,13.2,6.7
+NYK,New York Knicks,East,52.3,4.1,77.4,42.5,21.4,10.5,5.1
+MIN,Minnesota Timberwolves,West,51.1,3.8,82.7,42.5,19.7,8.9,4.3
+PHI,Philadelphia 76ers,East,50.8,3.6,73.2,37.2,18.2,8.6,3.8
+ATL,Atlanta Hawks,East,49.4,3.1,67.8,32.3,15.0,6.9,3.0
+MIA,Miami Heat,East,49.0,2.7,63.2,28.9,13.3,6.0,2.5
+ORL,Orlando Magic,East,46.9,2.4,58.5,25.6,11.2,4.9,2.1
+POR,Portland Trail Blazers,West,47.3,2.2,67.2,26.9,10.5,4.3,1.9
+TOR,Toronto Raptors,East,46.0,2.0,54.9,22.4,9.3,4.0,1.6
+CHO,Charlotte Hornets,East,42.4,0.8,39.4,14.0,5.0,1.9,0.7
+IND,Indiana Pacers,East,41.1,0.1,31.2,10.0,3.7,1.2,0.4
+NOP,New Orleans Pelicans,West,39.8,-0.3,37.2,10.1,3.1,1.0,0.3
+WAS,Washington Wizards,East,39.7,-0.5,25.1,7.6,2.6,0.9,0.3
+PHO,Phoenix Suns,West,40.2,-0.2,38.2,10.1,3.2,1.0,0.3
+BRK,Brooklyn Nets,East,38.2,-0.8,21.8,6.0,1.9,0.7,0.2
+MEM,Memphis Grizzlies,West,38.9,-0.6,33.1,8.4,2.7,0.7,0.2
+GSW,Golden State Warriors,West,37.4,-1.2,27.0,6.4,1.8,0.6,0.2
+CHI,Chicago Bulls,East,34.0,-2.5,9.9,2.3,0.7,0.2,0.1
+DAL,Dallas Mavericks,West,36.4,-1.6,23.1,5.2,1.4,0.4,0.1
+LAC,Los Angeles Clippers,West,35.6,-2.0,19.5,3.9,1.1,0.3,0.1
+MIL,Milwaukee Bucks,East,36.0,-1.7,14.7,3.6,1.0,0.3,0.0
+SAC,Sacramento Kings,West,28.2,-4.7,4.7,0.6,0.2,0.0,0.0
+UTA,Utah Jazz,West,32.7,-2.9,13.0,2.2,0.6,0.2,0.0

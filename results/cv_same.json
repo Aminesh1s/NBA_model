@@ -1,0 +1,8 @@
+{
+ "MAE_wins82": 2.37,
+ "RMSE_wins82": 3.01,
+ "R2_winpct": 0.941,
+ "n": 1380,
+ "MAE_mov": 0.41,
+ "spearman_within_season": 0.96
+}

@@ -1,0 +1,72 @@
+{
+ "same": {
+  "Ridge on minutes-weighted stats": {
+   "MAE_wins82": 2.66,
+   "RMSE_wins82": 3.32,
+   "R2_winpct": 0.925,
+   "n": 240,
+   "MAE_mov": 0.55,
+   "spearman_within_season": 0.947
+  },
+  "Deep Sets NN (no teammate interaction)": {
+   "MAE_wins82": 2.47,
+   "RMSE_wins82": 3.11,
+   "R2_winpct": 0.934,
+   "n": 240,
+   "MAE_mov": 0.46,
+   "spearman_within_season": 0.953
+  },
+  "Team-Set Transformer NN": {
+   "MAE_wins82": 2.49,
+   "RMSE_wins82": 3.1,
+   "R2_winpct": 0.935,
+   "n": 240,
+   "MAE_mov": 0.61,
+   "spearman_within_season": 0.951
+  },
+  "_shuffle": {
+   "pred_sd_real": 12.17,
+   "pred_sd_shuffled": 6.07,
+   "actual_sd": 12.16
+  }
+ },
+ "prior": {
+  "Last season record (regressed)": {
+   "MAE_wins82": 8.2,
+   "RMSE_wins82": 10.25,
+   "R2_winpct": 0.287,
+   "n": 240,
+   "MAE_mov": 3.36,
+   "spearman_within_season": 0.545
+  },
+  "Ridge on minutes-weighted stats": {
+   "MAE_wins82": 6.82,
+   "RMSE_wins82": 8.26,
+   "R2_winpct": 0.537,
+   "n": 240,
+   "MAE_mov": 2.74,
+   "spearman_within_season": 0.762
+  },
+  "Deep Sets NN (no teammate interaction)": {
+   "MAE_wins82": 5.93,
+   "RMSE_wins82": 7.39,
+   "R2_winpct": 0.629,
+   "n": 240,
+   "MAE_mov": 2.56,
+   "spearman_within_season": 0.769
+  },
+  "Team-Set Transformer NN": {
+   "MAE_wins82": 6.2,
+   "RMSE_wins82": 7.64,
+   "R2_winpct": 0.604,
+   "n": 240,
+   "MAE_mov": 2.66,
+   "spearman_within_season": 0.757
+  },
+  "_shuffle": {
+   "pred_sd_real": 9.96,
+   "pred_sd_shuffled": 7.85,
+   "actual_sd": 12.16
+  }
+ }
+}

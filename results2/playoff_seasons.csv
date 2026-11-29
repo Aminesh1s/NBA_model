@@ -1,0 +1,50 @@
+season_end,season,champion,runner_up,pick,pick_prob,champion_prob,champion_pick_rank,second,third
+1978,1977-78,Washington Bullets,Seattle SuperSonics,Philadelphia 76ers,0.292,0.05,6,Portland Trail Blazers,San Antonio Spurs
+1979,1978-79,Seattle SuperSonics,Washington Bullets,Philadelphia 76ers,0.339,0.067,5,Phoenix Suns,Los Angeles Lakers
+1980,1979-80,Los Angeles Lakers,Philadelphia 76ers,Phoenix Suns,0.268,0.026,8,Philadelphia 76ers,Seattle SuperSonics
+1981,1980-81,Boston Celtics,Houston Rockets,Boston Celtics,0.287,0.287,1,Milwaukee Bucks,Phoenix Suns
+1982,1981-82,Los Angeles Lakers,Philadelphia 76ers,Boston Celtics,0.336,0.215,2,Los Angeles Lakers,Philadelphia 76ers
+1983,1982-83,Philadelphia 76ers,Los Angeles Lakers,Philadelphia 76ers,0.351,0.351,1,Los Angeles Lakers,Boston Celtics
+1984,1983-84,Boston Celtics,Los Angeles Lakers,Los Angeles Lakers,0.351,0.282,2,Boston Celtics,Philadelphia 76ers
+1985,1984-85,Los Angeles Lakers,Boston Celtics,Los Angeles Lakers,0.34,0.34,1,Boston Celtics,Philadelphia 76ers
+1986,1985-86,Boston Celtics,Houston Rockets,Los Angeles Lakers,0.353,0.25,2,Boston Celtics,Milwaukee Bucks
+1987,1986-87,Los Angeles Lakers,Boston Celtics,Los Angeles Lakers,0.418,0.418,1,Boston Celtics,Milwaukee Bucks
+1988,1987-88,Los Angeles Lakers,Detroit Pistons,Los Angeles Lakers,0.397,0.397,1,Boston Celtics,Dallas Mavericks
+1989,1988-89,Detroit Pistons,Los Angeles Lakers,Los Angeles Lakers,0.209,0.089,5,Atlanta Hawks,Chicago Bulls
+1990,1989-90,Detroit Pistons,Portland Trail Blazers,Los Angeles Lakers,0.154,0.08,7,Chicago Bulls,New York Knicks
+1991,1990-91,Chicago Bulls,Los Angeles Lakers,Chicago Bulls,0.198,0.198,1,Los Angeles Lakers,Detroit Pistons
+1992,1991-92,Chicago Bulls,Portland Trail Blazers,Chicago Bulls,0.3,0.3,1,Portland Trail Blazers,Utah Jazz
+1993,1992-93,Chicago Bulls,Phoenix Suns,Chicago Bulls,0.327,0.327,1,Cleveland Cavaliers,Phoenix Suns
+1994,1993-94,Houston Rockets,New York Knicks,Seattle SuperSonics,0.269,0.213,2,Houston Rockets,New York Knicks
+1995,1994-95,Houston Rockets,Orlando Magic,Seattle SuperSonics,0.263,0.097,4,Orlando Magic,Utah Jazz
+1996,1995-96,Chicago Bulls,Seattle SuperSonics,Orlando Magic,0.271,0.169,3,Seattle SuperSonics,Chicago Bulls
+1997,1996-97,Chicago Bulls,Utah Jazz,Chicago Bulls,0.382,0.382,1,Seattle SuperSonics,Utah Jazz
+1998,1997-98,Chicago Bulls,Utah Jazz,Chicago Bulls,0.399,0.399,1,Seattle SuperSonics,Miami Heat
+1999,1998-99,San Antonio Spurs,New York Knicks,Utah Jazz,0.254,0.09,5,Miami Heat,Indiana Pacers
+2000,1999-00,Los Angeles Lakers,Indiana Pacers,Portland Trail Blazers,0.272,0.066,5,San Antonio Spurs,Utah Jazz
+2001,2000-01,Los Angeles Lakers,Philadelphia 76ers,San Antonio Spurs,0.213,0.139,2,Los Angeles Lakers,Phoenix Suns
+2002,2001-02,Los Angeles Lakers,New Jersey Nets,San Antonio Spurs,0.231,0.151,3,Sacramento Kings,Los Angeles Lakers
+2003,2002-03,San Antonio Spurs,New Jersey Nets,Los Angeles Lakers,0.247,0.082,5,Dallas Mavericks,New Jersey Nets
+2004,2003-04,Detroit Pistons,Los Angeles Lakers,San Antonio Spurs,0.23,0.092,5,Los Angeles Lakers,Sacramento Kings
+2005,2004-05,San Antonio Spurs,Detroit Pistons,San Antonio Spurs,0.303,0.303,1,Miami Heat,Detroit Pistons
+2006,2005-06,Miami Heat,Dallas Mavericks,San Antonio Spurs,0.271,0.057,6,Detroit Pistons,Phoenix Suns
+2007,2006-07,San Antonio Spurs,Cleveland Cavaliers,Dallas Mavericks,0.323,0.089,4,Phoenix Suns,Cleveland Cavaliers
+2008,2007-08,Boston Celtics,Los Angeles Lakers,San Antonio Spurs,0.205,0.157,2,Boston Celtics,Phoenix Suns
+2009,2008-09,Los Angeles Lakers,Orlando Magic,Boston Celtics,0.328,0.144,2,Los Angeles Lakers,Houston Rockets
+2010,2009-10,Los Angeles Lakers,Boston Celtics,Boston Celtics,0.236,0.181,2,Los Angeles Lakers,Cleveland Cavaliers
+2011,2010-11,Dallas Mavericks,Miami Heat,Miami Heat,0.378,0.003,13,San Antonio Spurs,Portland Trail Blazers
+2012,2011-12,Miami Heat,Oklahoma City Thunder,Miami Heat,0.207,0.207,1,Oklahoma City Thunder,Los Angeles Lakers
+2013,2012-13,Miami Heat,San Antonio Spurs,Miami Heat,0.371,0.371,1,Oklahoma City Thunder,San Antonio Spurs
+2014,2013-14,San Antonio Spurs,Miami Heat,Miami Heat,0.338,0.192,3,Oklahoma City Thunder,San Antonio Spurs
+2015,2014-15,Golden State Warriors,Cleveland Cavaliers,Cleveland Cavaliers,0.39,0.123,4,San Antonio Spurs,Los Angeles Clippers
+2016,2015-16,Cleveland Cavaliers,Golden State Warriors,Golden State Warriors,0.31,0.232,2,Cleveland Cavaliers,San Antonio Spurs
+2017,2016-17,Golden State Warriors,Cleveland Cavaliers,Golden State Warriors,0.334,0.334,1,San Antonio Spurs,Cleveland Cavaliers
+2018,2017-18,Golden State Warriors,Cleveland Cavaliers,Golden State Warriors,0.4,0.4,1,Houston Rockets,Cleveland Cavaliers
+2019,2018-19,Toronto Raptors,Golden State Warriors,Golden State Warriors,0.384,0.217,2,Toronto Raptors,Philadelphia 76ers
+2020,2019-20,Los Angeles Lakers,Miami Heat,Los Angeles Lakers,0.226,0.226,1,Milwaukee Bucks,Philadelphia 76ers
+2021,2020-21,Milwaukee Bucks,Phoenix Suns,Milwaukee Bucks,0.186,0.186,1,Philadelphia 76ers,Los Angeles Clippers
+2022,2021-22,Golden State Warriors,Boston Celtics,Philadelphia 76ers,0.227,0.059,6,Phoenix Suns,Milwaukee Bucks
+2023,2022-23,Denver Nuggets,Miami Heat,Boston Celtics,0.272,0.024,11,Philadelphia 76ers,Golden State Warriors
+2024,2023-24,Boston Celtics,Dallas Mavericks,Boston Celtics,0.419,0.419,1,Denver Nuggets,Minnesota Timberwolves
+2025,2024-25,Oklahoma City Thunder,Indiana Pacers,Boston Celtics,0.406,0.298,2,Oklahoma City Thunder,Minnesota Timberwolves
+2026,2025-26,New York Knicks,San Antonio Spurs,Oklahoma City Thunder,0.54,0.027,8,Cleveland Cavaliers,Minnesota Timberwolves

@@ -1,0 +1,13 @@
+key,model,series_correct,series_logloss,finals_correct,champion_hits,seasons,avg_prob_on_champion,title_logloss,title_ll_vs_playoff_model,se
+Playoff model (playoff time),Playoff model (playoff time),74.8,0.51,77.6,24,49,31.3,1.461,0.0,0.0
+Margin + record only (playoff time),Margin + record only (playoff time),72.7,0.521,67.3,21,49,28.5,1.626,0.165,0.086
+Margin + record + same-season network (linear),Margin + record + same-season network (linear),73.1,0.525,67.3,21,49,27.2,1.644,0.183,0.083
+Season ratings (linear),Season ratings (linear),72.6,0.534,73.5,22,49,29.1,1.63,0.169,0.107
+Season ratings (series loss only),Season ratings (series loss only),71.4,0.533,71.4,20,49,29.0,1.642,0.181,0.099
+Season ratings + players (linear),Season ratings + players (linear),73.7,0.522,79.6,23,49,33.6,1.445,-0.015,0.048
+Season ratings + players (series loss only),Season ratings + players (series loss only),73.4,0.524,75.5,24,49,31.8,1.512,0.051,0.037
+Late-season form + players (linear),Late-season form + players (linear),74.3,0.52,77.6,24,49,33.3,1.444,-0.016,0.045
+Finals network,Finals network,73.4,0.524,73.5,23,49,32.3,1.484,0.024,0.07
+Finals network (series loss only),Finals network (series loss only),73.8,0.524,79.6,22,49,30.8,1.517,0.056,0.057
+Finals ensemble,Finals ensemble,73.7,0.518,77.6,25,49,33.3,1.437,-0.024,0.046
+Finals ensemble + playoff model,Finals ensemble + playoff model,73.8,0.514,77.6,25,49,32.9,1.433,-0.028,0.034

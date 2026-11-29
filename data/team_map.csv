@@ -1,0 +1,1381 @@
+yr,team,team_name
+1977,NOJ,New Orleans Jazz
+1977,IND,Indiana Pacers
+1977,LAL,Los Angeles Lakers
+1977,DEN,Denver Nuggets
+1977,DET,Detroit Pistons
+1977,ATL,Atlanta Hawks
+1977,WSB,Washington Bullets
+1977,SAS,San Antonio Spurs
+1977,KCK,Kansas City Kings
+1977,GSW,Golden State Warriors
+1977,PHI,Philadelphia 76ers
+1977,HOU,Houston Rockets
+1977,PHO,Phoenix Suns
+1977,MIL,Milwaukee Bucks
+1977,BUF,Buffalo Braves
+1977,NYN,New York Nets
+1977,POR,Portland Trail Blazers
+1977,NYK,New York Knicks
+1977,BOS,Boston Celtics
+1977,CHI,Chicago Bulls
+1977,SEA,Seattle SuperSonics
+1977,CLE,Cleveland Cavaliers
+1978,SAS,San Antonio Spurs
+1978,DEN,Denver Nuggets
+1978,NOJ,New Orleans Jazz
+1978,NYK,New York Knicks
+1978,LAL,Los Angeles Lakers
+1978,HOU,Houston Rockets
+1978,PHO,Phoenix Suns
+1978,BUF,Buffalo Braves
+1978,DET,Detroit Pistons
+1978,NJN,New Jersey Nets
+1978,ATL,Atlanta Hawks
+1978,GSW,Golden State Warriors
+1978,CHI,Chicago Bulls
+1978,PHI,Philadelphia 76ers
+1978,MIL,Milwaukee Bucks
+1978,WSB,Washington Bullets
+1978,CLE,Cleveland Cavaliers
+1978,POR,Portland Trail Blazers
+1978,BOS,Boston Celtics
+1978,IND,Indiana Pacers
+1978,SEA,Seattle SuperSonics
+1978,KCK,Kansas City Kings
+1979,SAS,San Antonio Spurs
+1979,SDC,San Diego Clippers
+1979,MIL,Milwaukee Bucks
+1979,HOU,Houston Rockets
+1979,DEN,Denver Nuggets
+1979,PHO,Phoenix Suns
+1979,LAL,Los Angeles Lakers
+1979,CHI,Chicago Bulls
+1979,DET,Detroit Pistons
+1979,PHI,Philadelphia 76ers
+1979,ATL,Atlanta Hawks
+1979,NOJ,New Orleans Jazz
+1979,NJN,New Jersey Nets
+1979,CLE,Cleveland Cavaliers
+1979,WSB,Washington Bullets
+1979,KCK,Kansas City Kings
+1979,POR,Portland Trail Blazers
+1979,GSW,Golden State Warriors
+1979,SEA,Seattle SuperSonics
+1979,BOS,Boston Celtics
+1979,IND,Indiana Pacers
+1979,NYK,New York Knicks
+1980,SAS,San Antonio Spurs
+1980,SDC,San Diego Clippers
+1980,UTA,Utah Jazz
+1980,PHI,Philadelphia 76ers
+1980,HOU,Houston Rockets
+1980,LAL,Los Angeles Lakers
+1980,DEN,Denver Nuggets
+1980,WSB,Washington Bullets
+1980,KCK,Kansas City Kings
+1980,CLE,Cleveland Cavaliers
+1980,SEA,Seattle SuperSonics
+1980,PHO,Phoenix Suns
+1980,NYK,New York Knicks
+1980,MIL,Milwaukee Bucks
+1980,BOS,Boston Celtics
+1980,DET,Detroit Pistons
+1980,NJN,New Jersey Nets
+1980,CHI,Chicago Bulls
+1980,ATL,Atlanta Hawks
+1980,IND,Indiana Pacers
+1980,GSW,Golden State Warriors
+1980,POR,Portland Trail Blazers
+1981,UTA,Utah Jazz
+1981,HOU,Houston Rockets
+1981,SAS,San Antonio Spurs
+1981,LAL,Los Angeles Lakers
+1981,DEN,Denver Nuggets
+1981,KCK,Kansas City Kings
+1981,PHI,Philadelphia 76ers
+1981,CLE,Cleveland Cavaliers
+1981,GSW,Golden State Warriors
+1981,ATL,Atlanta Hawks
+1981,NJN,New Jersey Nets
+1981,BOS,Boston Celtics
+1981,MIL,Milwaukee Bucks
+1981,NYK,New York Knicks
+1981,SDC,San Diego Clippers
+1981,CHI,Chicago Bulls
+1981,PHO,Phoenix Suns
+1981,SEA,Seattle SuperSonics
+1981,WSB,Washington Bullets
+1981,DET,Detroit Pistons
+1981,IND,Indiana Pacers
+1981,POR,Portland Trail Blazers
+1981,DAL,Dallas Mavericks
+1982,SAS,San Antonio Spurs
+1982,HOU,Houston Rockets
+1982,UTA,Utah Jazz
+1982,DEN,Denver Nuggets
+1982,PHI,Philadelphia 76ers
+1982,LAL,Los Angeles Lakers
+1982,SEA,Seattle SuperSonics
+1982,GSW,Golden State Warriors
+1982,BOS,Boston Celtics
+1982,DET,Detroit Pistons
+1982,DAL,Dallas Mavericks
+1982,POR,Portland Trail Blazers
+1982,NJN,New Jersey Nets
+1982,MIL,Milwaukee Bucks
+1982,PHO,Phoenix Suns
+1982,WSB,Washington Bullets
+1982,ATL,Atlanta Hawks
+1982,CHI,Chicago Bulls
+1982,NYK,New York Knicks
+1982,SDC,San Diego Clippers
+1982,IND,Indiana Pacers
+1982,CLE,Cleveland Cavaliers
+1982,KCK,Kansas City Kings
+1983,UTA,Utah Jazz
+1983,DEN,Denver Nuggets
+1983,DET,Detroit Pistons
+1983,SAS,San Antonio Spurs
+1983,PHI,Philadelphia 76ers
+1983,DAL,Dallas Mavericks
+1983,GSW,Golden State Warriors
+1983,CHI,Chicago Bulls
+1983,SDC,San Diego Clippers
+1983,BOS,Boston Celtics
+1983,MIL,Milwaukee Bucks
+1983,NYK,New York Knicks
+1983,LAL,Los Angeles Lakers
+1983,POR,Portland Trail Blazers
+1983,KCK,Kansas City Kings
+1983,IND,Indiana Pacers
+1983,SEA,Seattle SuperSonics
+1983,WSB,Washington Bullets
+1983,PHO,Phoenix Suns
+1983,ATL,Atlanta Hawks
+1983,CLE,Cleveland Cavaliers
+1983,NJN,New Jersey Nets
+1983,HOU,Houston Rockets
+1984,UTA,Utah Jazz
+1984,DAL,Dallas Mavericks
+1984,DEN,Denver Nuggets
+1984,NYK,New York Knicks
+1984,SAS,San Antonio Spurs
+1984,BOS,Boston Celtics
+1984,SDC,San Diego Clippers
+1984,GSW,Golden State Warriors
+1984,PHI,Philadelphia 76ers
+1984,CLE,Cleveland Cavaliers
+1984,WSB,Washington Bullets
+1984,KCK,Kansas City Kings
+1984,ATL,Atlanta Hawks
+1984,LAL,Los Angeles Lakers
+1984,POR,Portland Trail Blazers
+1984,DET,Detroit Pistons
+1984,HOU,Houston Rockets
+1984,MIL,Milwaukee Bucks
+1984,PHO,Phoenix Suns
+1984,NJN,New Jersey Nets
+1984,CHI,Chicago Bulls
+1984,IND,Indiana Pacers
+1984,SEA,Seattle SuperSonics
+1985,NYK,New York Knicks
+1985,BOS,Boston Celtics
+1985,CHI,Chicago Bulls
+1985,GSW,Golden State Warriors
+1985,DEN,Denver Nuggets
+1985,ATL,Atlanta Hawks
+1985,UTA,Utah Jazz
+1985,DAL,Dallas Mavericks
+1985,PHI,Philadelphia 76ers
+1985,MIL,Milwaukee Bucks
+1985,KCK,Kansas City Kings
+1985,CLE,Cleveland Cavaliers
+1985,POR,Portland Trail Blazers
+1985,SAS,San Antonio Spurs
+1985,HOU,Houston Rockets
+1985,LAC,Los Angeles Clippers
+1985,LAL,Los Angeles Lakers
+1985,SEA,Seattle SuperSonics
+1985,DET,Detroit Pistons
+1985,NJN,New Jersey Nets
+1985,WSB,Washington Bullets
+1985,PHO,Phoenix Suns
+1985,IND,Indiana Pacers
+1986,ATL,Atlanta Hawks
+1986,UTA,Utah Jazz
+1986,DEN,Denver Nuggets
+1986,BOS,Boston Celtics
+1986,GSW,Golden State Warriors
+1986,POR,Portland Trail Blazers
+1986,PHI,Philadelphia 76ers
+1986,HOU,Houston Rockets
+1986,LAC,Los Angeles Clippers
+1986,LAL,Los Angeles Lakers
+1986,CLE,Cleveland Cavaliers
+1986,SAS,San Antonio Spurs
+1986,CHI,Chicago Bulls
+1986,DAL,Dallas Mavericks
+1986,WSB,Washington Bullets
+1986,PHO,Phoenix Suns
+1986,DET,Detroit Pistons
+1986,MIL,Milwaukee Bucks
+1986,NYK,New York Knicks
+1986,IND,Indiana Pacers
+1986,SEA,Seattle SuperSonics
+1986,SAC,Sacramento Kings
+1986,NJN,New Jersey Nets
+1987,CHI,Chicago Bulls
+1987,ATL,Atlanta Hawks
+1987,DEN,Denver Nuggets
+1987,BOS,Boston Celtics
+1987,POR,Portland Trail Blazers
+1987,DAL,Dallas Mavericks
+1987,SEA,Seattle SuperSonics
+1987,WSB,Washington Bullets
+1987,LAL,Los Angeles Lakers
+1987,PHO,Phoenix Suns
+1987,HOU,Houston Rockets
+1987,PHI,Philadelphia 76ers
+1987,CLE,Cleveland Cavaliers
+1987,NYK,New York Knicks
+1987,UTA,Utah Jazz
+1987,DET,Detroit Pistons
+1987,GSW,Golden State Warriors
+1987,MIL,Milwaukee Bucks
+1987,NJN,New Jersey Nets
+1987,SAC,Sacramento Kings
+1987,IND,Indiana Pacers
+1987,SAS,San Antonio Spurs
+1987,LAC,Los Angeles Clippers
+1988,CHI,Chicago Bulls
+1988,ATL,Atlanta Hawks
+1988,BOS,Boston Celtics
+1988,PHI,Philadelphia 76ers
+1988,UTA,Utah Jazz
+1988,POR,Portland Trail Blazers
+1988,SEA,Seattle SuperSonics
+1988,DAL,Dallas Mavericks
+1988,DEN,Denver Nuggets
+1988,HOU,Houston Rockets
+1988,LAL,Los Angeles Lakers
+1988,SAC,Sacramento Kings
+1988,MIL,Milwaukee Bucks
+1988,WSB,Washington Bullets
+1988,NYK,New York Knicks
+1988,GSW,Golden State Warriors
+1988,DET,Detroit Pistons
+1988,SAS,San Antonio Spurs
+1988,CLE,Cleveland Cavaliers
+1988,NJN,New Jersey Nets
+1988,LAC,Los Angeles Clippers
+1988,PHO,Phoenix Suns
+1988,IND,Indiana Pacers
+1989,CHI,Chicago Bulls
+1989,UTA,Utah Jazz
+1989,SEA,Seattle SuperSonics
+1989,POR,Portland Trail Blazers
+1989,DEN,Denver Nuggets
+1989,GSW,Golden State Warriors
+1989,ATL,Atlanta Hawks
+1989,PHI,Philadelphia 76ers
+1989,PHO,Phoenix Suns
+1989,HOU,Houston Rockets
+1989,MIL,Milwaukee Bucks
+1989,NYK,New York Knicks
+1989,CHH,Charlotte Hornets
+1989,LAL,Los Angeles Lakers
+1989,BOS,Boston Celtics
+1989,WSB,Washington Bullets
+1989,IND,Indiana Pacers
+1989,DAL,Dallas Mavericks
+1989,CLE,Cleveland Cavaliers
+1989,SAS,San Antonio Spurs
+1989,DET,Detroit Pistons
+1989,LAC,Los Angeles Clippers
+1989,SAC,Sacramento Kings
+1989,NJN,New Jersey Nets
+1989,MIA,Miami Heat
+1990,CHI,Chicago Bulls
+1990,UTA,Utah Jazz
+1990,NYK,New York Knicks
+1990,PHO,Phoenix Suns
+1990,ATL,Atlanta Hawks
+1990,PHI,Philadelphia 76ers
+1990,GSW,Golden State Warriors
+1990,IND,Indiana Pacers
+1990,BOS,Boston Celtics
+1990,WSB,Washington Bullets
+1990,HOU,Houston Rockets
+1990,SAS,San Antonio Spurs
+1990,SEA,Seattle SuperSonics
+1990,POR,Portland Trail Blazers
+1990,MIN,Minnesota Timberwolves
+1990,MIL,Milwaukee Bucks
+1990,LAL,Los Angeles Lakers
+1990,SAC,Sacramento Kings
+1990,LAC,Los Angeles Clippers
+1990,CLE,Cleveland Cavaliers
+1990,DAL,Dallas Mavericks
+1990,ORL,Orlando Magic
+1990,DET,Detroit Pistons
+1990,DEN,Denver Nuggets
+1990,CHH,Charlotte Hornets
+1990,MIA,Miami Heat
+1990,NJN,New Jersey Nets
+1991,CHI,Chicago Bulls
+1991,UTA,Utah Jazz
+1991,WSB,Washington Bullets
+1991,PHI,Philadelphia 76ers
+1991,NYK,New York Knicks
+1991,DEN,Denver Nuggets
+1991,ATL,Atlanta Hawks
+1991,GSW,Golden State Warriors
+1991,SAS,San Antonio Spurs
+1991,IND,Indiana Pacers
+1991,PHO,Phoenix Suns
+1991,MIN,Minnesota Timberwolves
+1991,CLE,Cleveland Cavaliers
+1991,POR,Portland Trail Blazers
+1991,LAL,Los Angeles Lakers
+1991,HOU,Houston Rockets
+1991,DET,Detroit Pistons
+1991,DAL,Dallas Mavericks
+1991,SAC,Sacramento Kings
+1991,LAC,Los Angeles Clippers
+1991,BOS,Boston Celtics
+1991,NJN,New Jersey Nets
+1991,MIA,Miami Heat
+1991,ORL,Orlando Magic
+1991,CHH,Charlotte Hornets
+1991,SEA,Seattle SuperSonics
+1991,MIL,Milwaukee Bucks
+1992,CHI,Chicago Bulls
+1992,ATL,Atlanta Hawks
+1992,UTA,Utah Jazz
+1992,GSW,Golden State Warriors
+1992,POR,Portland Trail Blazers
+1992,NYK,New York Knicks
+1992,SAS,San Antonio Spurs
+1992,PHI,Philadelphia 76ers
+1992,SAC,Sacramento Kings
+1992,MIA,Miami Heat
+1992,SEA,Seattle SuperSonics
+1992,HOU,Houston Rockets
+1992,CLE,Cleveland Cavaliers
+1992,BOS,Boston Celtics
+1992,IND,Indiana Pacers
+1992,NJN,New Jersey Nets
+1992,CHH,Charlotte Hornets
+1992,PHO,Phoenix Suns
+1992,WSB,Washington Bullets
+1992,ORL,Orlando Magic
+1992,DET,Detroit Pistons
+1992,LAL,Los Angeles Lakers
+1992,LAC,Los Angeles Clippers
+1992,DAL,Dallas Mavericks
+1992,DEN,Denver Nuggets
+1992,MIN,Minnesota Timberwolves
+1992,MIL,Milwaukee Bucks
+1993,CHI,Chicago Bulls
+1993,ATL,Atlanta Hawks
+1993,UTA,Utah Jazz
+1993,HOU,Houston Rockets
+1993,GSW,Golden State Warriors
+1993,PHO,Phoenix Suns
+1993,NYK,New York Knicks
+1993,DET,Detroit Pistons
+1993,ORL,Orlando Magic
+1993,SAS,San Antonio Spurs
+1993,LAC,Los Angeles Clippers
+1993,NJN,New Jersey Nets
+1993,CHH,Charlotte Hornets
+1993,SAC,Sacramento Kings
+1993,IND,Indiana Pacers
+1993,BOS,Boston Celtics
+1993,PHI,Philadelphia 76ers
+1993,CLE,Cleveland Cavaliers
+1993,POR,Portland Trail Blazers
+1993,MIN,Minnesota Timberwolves
+1993,DEN,Denver Nuggets
+1993,MIA,Miami Heat
+1993,WSB,Washington Bullets
+1993,DAL,Dallas Mavericks
+1993,SEA,Seattle SuperSonics
+1993,MIL,Milwaukee Bucks
+1993,LAL,Los Angeles Lakers
+1994,SAS,San Antonio Spurs
+1994,ORL,Orlando Magic
+1994,HOU,Houston Rockets
+1994,UTA,Utah Jazz
+1994,NYK,New York Knicks
+1994,SAC,Sacramento Kings
+1994,CHI,Chicago Bulls
+1994,PHO,Phoenix Suns
+1994,CHH,Charlotte Hornets
+1994,MIA,Miami Heat
+1994,GSW,Golden State Warriors
+1994,DET,Detroit Pistons
+1994,NJN,New Jersey Nets
+1994,LAC,Los Angeles Clippers
+1994,POR,Portland Trail Blazers
+1994,IND,Indiana Pacers
+1994,DAL,Dallas Mavericks
+1994,ATL,Atlanta Hawks
+1994,PHI,Philadelphia 76ers
+1994,WSB,Washington Bullets
+1994,SEA,Seattle SuperSonics
+1994,DEN,Denver Nuggets
+1994,CLE,Cleveland Cavaliers
+1994,MIN,Minnesota Timberwolves
+1994,BOS,Boston Celtics
+1994,MIL,Milwaukee Bucks
+1994,LAL,Los Angeles Lakers
+1995,ORL,Orlando Magic
+1995,HOU,Houston Rockets
+1995,SAS,San Antonio Spurs
+1995,CHI,Chicago Bulls
+1995,UTA,Utah Jazz
+1995,DAL,Dallas Mavericks
+1995,NYK,New York Knicks
+1995,PHO,Phoenix Suns
+1995,SAC,Sacramento Kings
+1995,MIA,Miami Heat
+1995,MIL,Milwaukee Bucks
+1995,LAL,Los Angeles Lakers
+1995,CHH,Charlotte Hornets
+1995,POR,Portland Trail Blazers
+1995,PHI,Philadelphia 76ers
+1995,SEA,Seattle SuperSonics
+1995,GSW,Golden State Warriors
+1995,NJN,New Jersey Nets
+1995,MIN,Minnesota Timberwolves
+1995,WSB,Washington Bullets
+1995,DET,Detroit Pistons
+1995,IND,Indiana Pacers
+1995,BOS,Boston Celtics
+1995,LAC,Los Angeles Clippers
+1995,ATL,Atlanta Hawks
+1995,DEN,Denver Nuggets
+1995,CLE,Cleveland Cavaliers
+1996,CHI,Chicago Bulls
+1996,HOU,Houston Rockets
+1996,ORL,Orlando Magic
+1996,UTA,Utah Jazz
+1996,SAS,San Antonio Spurs
+1996,WSB,Washington Bullets
+1996,DAL,Dallas Mavericks
+1996,PHO,Phoenix Suns
+1996,MIA,Miami Heat
+1996,SAC,Sacramento Kings
+1996,NYK,New York Knicks
+1996,CHH,Charlotte Hornets
+1996,LAL,Los Angeles Lakers
+1996,MIL,Milwaukee Bucks
+1996,IND,Indiana Pacers
+1996,POR,Portland Trail Blazers
+1996,DET,Detroit Pistons
+1996,BOS,Boston Celtics
+1996,SEA,Seattle SuperSonics
+1996,MIN,Minnesota Timberwolves
+1996,CLE,Cleveland Cavaliers
+1996,DEN,Denver Nuggets
+1996,PHI,Philadelphia 76ers
+1996,TOR,Toronto Raptors
+1996,GSW,Golden State Warriors
+1996,NJN,New Jersey Nets
+1996,ATL,Atlanta Hawks
+1996,LAC,Los Angeles Clippers
+1996,VAN,Vancouver Grizzlies
+1997,CHI,Chicago Bulls
+1997,UTA,Utah Jazz
+1997,CHH,Charlotte Hornets
+1997,LAL,Los Angeles Lakers
+1997,SAC,Sacramento Kings
+1997,GSW,Golden State Warriors
+1997,PHI,Philadelphia 76ers
+1997,HOU,Houston Rockets
+1997,NYK,New York Knicks
+1997,DEN,Denver Nuggets
+1997,NJN,New Jersey Nets
+1997,SEA,Seattle SuperSonics
+1997,IND,Indiana Pacers
+1997,DET,Detroit Pistons
+1997,MIL,Milwaukee Bucks
+1997,MIN,Minnesota Timberwolves
+1997,ORL,Orlando Magic
+1997,MIA,Miami Heat
+1997,TOR,Toronto Raptors
+1997,PHO,Phoenix Suns
+1997,ATL,Atlanta Hawks
+1997,WSB,Washington Bullets
+1997,CLE,Cleveland Cavaliers
+1997,VAN,Vancouver Grizzlies
+1997,SAS,San Antonio Spurs
+1997,POR,Portland Trail Blazers
+1997,BOS,Boston Celtics
+1997,LAC,Los Angeles Clippers
+1997,DAL,Dallas Mavericks
+1998,CHI,Chicago Bulls
+1998,LAL,Los Angeles Lakers
+1998,UTA,Utah Jazz
+1998,MIL,Milwaukee Bucks
+1998,SAC,Sacramento Kings
+1998,BOS,Boston Celtics
+1998,VAN,Vancouver Grizzlies
+1998,CHH,Charlotte Hornets
+1998,PHI,Philadelphia 76ers
+1998,WAS,Washington Wizards
+1998,SAS,San Antonio Spurs
+1998,DAL,Dallas Mavericks
+1998,GSW,Golden State Warriors
+1998,DET,Detroit Pistons
+1998,NYK,New York Knicks
+1998,MIN,Minnesota Timberwolves
+1998,ATL,Atlanta Hawks
+1998,DEN,Denver Nuggets
+1998,POR,Portland Trail Blazers
+1998,NJN,New Jersey Nets
+1998,IND,Indiana Pacers
+1998,SEA,Seattle SuperSonics
+1998,MIA,Miami Heat
+1998,HOU,Houston Rockets
+1998,CLE,Cleveland Cavaliers
+1998,TOR,Toronto Raptors
+1998,ORL,Orlando Magic
+1998,PHO,Phoenix Suns
+1998,LAC,Los Angeles Clippers
+1999,PHI,Philadelphia 76ers
+1999,LAL,Los Angeles Lakers
+1999,UTA,Utah Jazz
+1999,VAN,Vancouver Grizzlies
+1999,NJN,New Jersey Nets
+1999,SAS,San Antonio Spurs
+1999,SEA,Seattle SuperSonics
+1999,DEN,Denver Nuggets
+1999,DET,Detroit Pistons
+1999,MIN,Minnesota Timberwolves
+1999,CLE,Cleveland Cavaliers
+1999,DAL,Dallas Mavericks
+1999,MIA,Miami Heat
+1999,SAC,Sacramento Kings
+1999,WAS,Washington Wizards
+1999,HOU,Houston Rockets
+1999,CHI,Chicago Bulls
+1999,ATL,Atlanta Hawks
+1999,BOS,Boston Celtics
+1999,IND,Indiana Pacers
+1999,MIL,Milwaukee Bucks
+1999,TOR,Toronto Raptors
+1999,NYK,New York Knicks
+1999,PHO,Phoenix Suns
+1999,LAC,Los Angeles Clippers
+1999,ORL,Orlando Magic
+1999,CHH,Charlotte Hornets
+1999,POR,Portland Trail Blazers
+1999,GSW,Golden State Warriors
+2000,LAL,Los Angeles Lakers
+2000,PHI,Philadelphia 76ers
+2000,DET,Detroit Pistons
+2000,TOR,Toronto Raptors
+2000,UTA,Utah Jazz
+2000,SAC,Sacramento Kings
+2000,SEA,Seattle SuperSonics
+2000,SAS,San Antonio Spurs
+2000,MIN,Minnesota Timberwolves
+2000,DAL,Dallas Mavericks
+2000,NJN,New Jersey Nets
+2000,MIL,Milwaukee Bucks
+2000,MIA,Miami Heat
+2000,BOS,Boston Celtics
+2000,VAN,Vancouver Grizzlies
+2000,CHI,Chicago Bulls
+2000,CHH,Charlotte Hornets
+2000,NYK,New York Knicks
+2000,GSW,Golden State Warriors
+2000,ATL,Atlanta Hawks
+2000,DEN,Denver Nuggets
+2000,PHO,Phoenix Suns
+2000,IND,Indiana Pacers
+2000,HOU,Houston Rockets
+2000,CLE,Cleveland Cavaliers
+2000,WAS,Washington Wizards
+2000,LAC,Los Angeles Clippers
+2000,POR,Portland Trail Blazers
+2000,ORL,Orlando Magic
+2001,PHI,Philadelphia 76ers
+2001,DET,Detroit Pistons
+2001,LAL,Los Angeles Lakers
+2001,TOR,Toronto Raptors
+2001,SAC,Sacramento Kings
+2001,ORL,Orlando Magic
+2001,BOS,Boston Celtics
+2001,GSW,Golden State Warriors
+2001,NJN,New Jersey Nets
+2001,UTA,Utah Jazz
+2001,SEA,Seattle SuperSonics
+2001,SAS,San Antonio Spurs
+2001,MIL,Milwaukee Bucks
+2001,MIN,Minnesota Timberwolves
+2001,DAL,Dallas Mavericks
+2001,DEN,Denver Nuggets
+2001,VAN,Vancouver Grizzlies
+2001,IND,Indiana Pacers
+2001,CHI,Chicago Bulls
+2001,CHH,Charlotte Hornets
+2001,HOU,Houston Rockets
+2001,ATL,Atlanta Hawks
+2001,POR,Portland Trail Blazers
+2001,NYK,New York Knicks
+2001,WAS,Washington Wizards
+2001,MIA,Miami Heat
+2001,PHO,Phoenix Suns
+2001,LAC,Los Angeles Clippers
+2001,CLE,Cleveland Cavaliers
+2002,PHI,Philadelphia 76ers
+2002,LAL,Los Angeles Lakers
+2002,BOS,Boston Celtics
+2002,ORL,Orlando Magic
+2002,SAS,San Antonio Spurs
+2002,TOR,Toronto Raptors
+2002,SAC,Sacramento Kings
+2002,DAL,Dallas Mavericks
+2002,WAS,Washington Wizards
+2002,UTA,Utah Jazz
+2002,SEA,Seattle SuperSonics
+2002,MIL,Milwaukee Bucks
+2002,HOU,Houston Rockets
+2002,CHH,Charlotte Hornets
+2002,DET,Detroit Pistons
+2002,ATL,Atlanta Hawks
+2002,MIN,Minnesota Timberwolves
+2002,NYK,New York Knicks
+2002,PHO,Phoenix Suns
+2002,GSW,Golden State Warriors
+2002,POR,Portland Trail Blazers
+2002,IND,Indiana Pacers
+2002,MIA,Miami Heat
+2002,LAC,Los Angeles Clippers
+2002,MEM,Memphis Grizzlies
+2002,CLE,Cleveland Cavaliers
+2002,NJN,New Jersey Nets
+2002,CHI,Chicago Bulls
+2002,DEN,Denver Nuggets
+2003,ORL,Orlando Magic
+2003,LAL,Los Angeles Lakers
+2003,PHI,Philadelphia 76ers
+2003,BOS,Boston Celtics
+2003,DAL,Dallas Mavericks
+2003,SAS,San Antonio Spurs
+2003,MIN,Minnesota Timberwolves
+2003,SAC,Sacramento Kings
+2003,NYK,New York Knicks
+2003,PHO,Phoenix Suns
+2003,GSW,Golden State Warriors
+2003,CHI,Chicago Bulls
+2003,NOH,New Orleans Hornets
+2003,WAS,Washington Wizards
+2003,HOU,Houston Rockets
+2003,IND,Indiana Pacers
+2003,ATL,Atlanta Hawks
+2003,TOR,Toronto Raptors
+2003,CLE,Cleveland Cavaliers
+2003,UTA,Utah Jazz
+2003,MIL,Milwaukee Bucks
+2003,DET,Detroit Pistons
+2003,MEM,Memphis Grizzlies
+2003,NJN,New Jersey Nets
+2003,LAC,Los Angeles Clippers
+2003,MIA,Miami Heat
+2003,DEN,Denver Nuggets
+2003,SEA,Seattle SuperSonics
+2003,POR,Portland Trail Blazers
+2004,ORL,Orlando Magic
+2004,PHI,Philadelphia 76ers
+2004,MIN,Minnesota Timberwolves
+2004,SAC,Sacramento Kings
+2004,LAL,Los Angeles Lakers
+2004,SEA,Seattle SuperSonics
+2004,BOS,Boston Celtics
+2004,NOH,New Orleans Hornets
+2004,TOR,Toronto Raptors
+2004,SAS,San Antonio Spurs
+2004,DAL,Dallas Mavericks
+2004,MIL,Milwaukee Bucks
+2004,DEN,Denver Nuggets
+2004,CLE,Cleveland Cavaliers
+2004,LAC,Los Angeles Clippers
+2004,PHO,Phoenix Suns
+2004,IND,Indiana Pacers
+2004,POR,Portland Trail Blazers
+2004,WAS,Washington Wizards
+2004,GSW,Golden State Warriors
+2004,NYK,New York Knicks
+2004,NJN,New Jersey Nets
+2004,ATL,Atlanta Hawks
+2004,MEM,Memphis Grizzlies
+2004,DET,Detroit Pistons
+2004,HOU,Houston Rockets
+2004,CHI,Chicago Bulls
+2004,MIA,Miami Heat
+2004,UTA,Utah Jazz
+2005,PHI,Philadelphia 76ers
+2005,LAL,Los Angeles Lakers
+2005,CLE,Cleveland Cavaliers
+2005,DAL,Dallas Mavericks
+2005,PHO,Phoenix Suns
+2005,HOU,Houston Rockets
+2005,WAS,Washington Wizards
+2005,IND,Indiana Pacers
+2005,MIA,Miami Heat
+2005,SEA,Seattle SuperSonics
+2005,MIL,Milwaukee Bucks
+2005,MIN,Minnesota Timberwolves
+2005,NJN,New Jersey Nets
+2005,LAC,Los Angeles Clippers
+2005,NYK,New York Knicks
+2005,GSW,Golden State Warriors
+2005,BOS,Boston Celtics
+2005,ORL,Orlando Magic
+2005,DEN,Denver Nuggets
+2005,SAS,San Antonio Spurs
+2005,SAC,Sacramento Kings
+2005,POR,Portland Trail Blazers
+2005,DET,Detroit Pistons
+2005,TOR,Toronto Raptors
+2005,UTA,Utah Jazz
+2005,MEM,Memphis Grizzlies
+2005,ATL,Atlanta Hawks
+2005,CHI,Chicago Bulls
+2005,CHA,Charlotte Bobcats
+2005,NOH,New Orleans Hornets
+2006,LAL,Los Angeles Lakers
+2006,PHI,Philadelphia 76ers
+2006,CLE,Cleveland Cavaliers
+2006,WAS,Washington Wizards
+2006,MIA,Miami Heat
+2006,BOS,Boston Celtics
+2006,DAL,Dallas Mavericks
+2006,DEN,Denver Nuggets
+2006,MIL,Milwaukee Bucks
+2006,SEA,Seattle SuperSonics
+2006,LAC,Los Angeles Clippers
+2006,HOU,Houston Rockets
+2006,NJN,New Jersey Nets
+2006,GSW,Golden State Warriors
+2006,TOR,Toronto Raptors
+2006,MIN,Minnesota Timberwolves
+2006,PHO,Phoenix Suns
+2006,SAC,Sacramento Kings
+2006,MEM,Memphis Grizzlies
+2006,ATL,Atlanta Hawks
+2006,DET,Detroit Pistons
+2006,IND,Indiana Pacers
+2006,SAS,San Antonio Spurs
+2006,UTA,Utah Jazz
+2006,POR,Portland Trail Blazers
+2006,NOK,New Orleans/Oklahoma City Hornets
+2006,CHI,Chicago Bulls
+2006,NYK,New York Knicks
+2006,ORL,Orlando Magic
+2006,CHA,Charlotte Bobcats
+2007,LAL,Los Angeles Lakers
+2007,DEN,Denver Nuggets
+2007,WAS,Washington Wizards
+2007,MIA,Miami Heat
+2007,CLE,Cleveland Cavaliers
+2007,MIL,Milwaukee Bucks
+2007,SEA,Seattle SuperSonics
+2007,NJN,New Jersey Nets
+2007,ATL,Atlanta Hawks
+2007,HOU,Houston Rockets
+2007,BOS,Boston Celtics
+2007,DAL,Dallas Mavericks
+2007,POR,Portland Trail Blazers
+2007,TOR,Toronto Raptors
+2007,MIN,Minnesota Timberwolves
+2007,CHI,Chicago Bulls
+2007,UTA,Utah Jazz
+2007,MEM,Memphis Grizzlies
+2007,LAC,Los Angeles Clippers
+2007,PHO,Phoenix Suns
+2007,SAC,Sacramento Kings
+2007,GSW,Golden State Warriors
+2007,SAS,San Antonio Spurs
+2007,DET,Detroit Pistons
+2007,NYK,New York Knicks
+2007,IND,Indiana Pacers
+2007,NOK,New Orleans/Oklahoma City Hornets
+2007,PHI,Philadelphia 76ers
+2007,CHA,Charlotte Bobcats
+2007,ORL,Orlando Magic
+2008,CLE,Cleveland Cavaliers
+2008,LAL,Los Angeles Lakers
+2008,DEN,Denver Nuggets
+2008,PHO,Phoenix Suns
+2008,MIA,Miami Heat
+2008,SAC,Sacramento Kings
+2008,DAL,Dallas Mavericks
+2008,MIL,Milwaukee Bucks
+2008,NJN,New Jersey Nets
+2008,TOR,Toronto Raptors
+2008,LAC,Los Angeles Clippers
+2008,HOU,Houston Rockets
+2008,GSW,Golden State Warriors
+2008,CHA,Charlotte Bobcats
+2008,ATL,Atlanta Hawks
+2008,WAS,Washington Wizards
+2008,UTA,Utah Jazz
+2008,NOH,New Orleans Hornets
+2008,MIN,Minnesota Timberwolves
+2008,ORL,Orlando Magic
+2008,NYK,New York Knicks
+2008,SEA,Seattle SuperSonics
+2008,MEM,Memphis Grizzlies
+2008,PHI,Philadelphia 76ers
+2008,IND,Indiana Pacers
+2008,BOS,Boston Celtics
+2008,SAS,San Antonio Spurs
+2008,POR,Portland Trail Blazers
+2008,CHI,Chicago Bulls
+2008,DET,Detroit Pistons
+2009,MIA,Miami Heat
+2009,CLE,Cleveland Cavaliers
+2009,LAL,Los Angeles Lakers
+2009,DAL,Dallas Mavericks
+2009,IND,Indiana Pacers
+2009,OKC,Oklahoma City Thunder
+2009,SAC,Sacramento Kings
+2009,MIN,Minnesota Timberwolves
+2009,DEN,Denver Nuggets
+2009,NOH,New Orleans Hornets
+2009,TOR,Toronto Raptors
+2009,POR,Portland Trail Blazers
+2009,WAS,Washington Wizards
+2009,SAS,San Antonio Spurs
+2009,ATL,Atlanta Hawks
+2009,PHO,Phoenix Suns
+2009,NJN,New Jersey Nets
+2009,MIL,Milwaukee Bucks
+2009,CHI,Chicago Bulls
+2009,GSW,Golden State Warriors
+2009,ORL,Orlando Magic
+2009,BOS,Boston Celtics
+2009,HOU,Houston Rockets
+2009,UTA,Utah Jazz
+2009,MEM,Memphis Grizzlies
+2009,PHI,Philadelphia 76ers
+2009,DET,Detroit Pistons
+2009,NYK,New York Knicks
+2009,LAC,Los Angeles Clippers
+2009,CHA,Charlotte Bobcats
+2010,OKC,Oklahoma City Thunder
+2010,CLE,Cleveland Cavaliers
+2010,DEN,Denver Nuggets
+2010,LAL,Los Angeles Lakers
+2010,MIA,Miami Heat
+2010,GSW,Golden State Warriors
+2010,DAL,Dallas Mavericks
+2010,IND,Indiana Pacers
+2010,TOR,Toronto Raptors
+2010,PHO,Phoenix Suns
+2010,WAS,Washington Wizards
+2010,POR,Portland Trail Blazers
+2010,ATL,Atlanta Hawks
+2010,MEM,Memphis Grizzlies
+2010,CHI,Chicago Bulls
+2010,NYK,New York Knicks
+2010,SAC,Sacramento Kings
+2010,HOU,Houston Rockets
+2010,UTA,Utah Jazz
+2010,NOH,New Orleans Hornets
+2010,NJN,New Jersey Nets
+2010,LAC,Los Angeles Clippers
+2010,ORL,Orlando Magic
+2010,BOS,Boston Celtics
+2010,CHA,Charlotte Bobcats
+2010,DET,Detroit Pistons
+2010,SAS,San Antonio Spurs
+2010,PHI,Philadelphia 76ers
+2010,MIN,Minnesota Timberwolves
+2010,MIL,Milwaukee Bucks
+2011,OKC,Oklahoma City Thunder
+2011,MIA,Miami Heat
+2011,LAL,Los Angeles Lakers
+2011,NYK,New York Knicks
+2011,CHI,Chicago Bulls
+2011,GSW,Golden State Warriors
+2011,HOU,Houston Rockets
+2011,DAL,Dallas Mavericks
+2011,ORL,Orlando Magic
+2011,LAC,Los Angeles Clippers
+2011,POR,Portland Trail Blazers
+2011,TOR,Toronto Raptors
+2011,IND,Indiana Pacers
+2011,NJN,New Jersey Nets
+2011,MIN,Minnesota Timberwolves
+2011,MEM,Memphis Grizzlies
+2011,BOS,Boston Celtics
+2011,NOH,New Orleans Hornets
+2011,UTA,Utah Jazz
+2011,CHA,Charlotte Bobcats
+2011,ATL,Atlanta Hawks
+2011,CLE,Cleveland Cavaliers
+2011,SAC,Sacramento Kings
+2011,SAS,San Antonio Spurs
+2011,WAS,Washington Wizards
+2011,MIL,Milwaukee Bucks
+2011,DET,Detroit Pistons
+2011,PHI,Philadelphia 76ers
+2011,PHO,Phoenix Suns
+2011,DEN,Denver Nuggets
+2012,OKC,Oklahoma City Thunder
+2012,LAL,Los Angeles Lakers
+2012,MIA,Miami Heat
+2012,MIN,Minnesota Timberwolves
+2012,NYK,New York Knicks
+2012,CHI,Chicago Bulls
+2012,POR,Portland Trail Blazers
+2012,DAL,Dallas Mavericks
+2012,NJN,New Jersey Nets
+2012,LAC,Los Angeles Clippers
+2012,NOH,New Orleans Hornets
+2012,ORL,Orlando Magic
+2012,GSW,Golden State Warriors
+2012,TOR,Toronto Raptors
+2012,BOS,Boston Celtics
+2012,UTA,Utah Jazz
+2012,MIL,Milwaukee Bucks
+2012,MEM,Memphis Grizzlies
+2012,ATL,Atlanta Hawks
+2012,IND,Indiana Pacers
+2012,SAC,Sacramento Kings
+2012,CLE,Cleveland Cavaliers
+2012,SAS,San Antonio Spurs
+2012,HOU,Houston Rockets
+2012,DEN,Denver Nuggets
+2012,WAS,Washington Wizards
+2012,PHO,Phoenix Suns
+2012,DET,Detroit Pistons
+2012,CHA,Charlotte Bobcats
+2012,PHI,Philadelphia 76ers
+2013,NYK,New York Knicks
+2013,OKC,Oklahoma City Thunder
+2013,LAL,Los Angeles Lakers
+2013,MIA,Miami Heat
+2013,HOU,Houston Rockets
+2013,GSW,Golden State Warriors
+2013,CLE,Cleveland Cavaliers
+2013,POR,Portland Trail Blazers
+2013,SAS,San Antonio Spurs
+2013,BRK,Brooklyn Nets
+2013,MIL,Milwaukee Bucks
+2013,BOS,Boston Celtics
+2013,WAS,Washington Wizards
+2013,MIN,Minnesota Timberwolves
+2013,TOR,Toronto Raptors
+2013,LAC,Los Angeles Clippers
+2013,UTA,Utah Jazz
+2013,PHI,Philadelphia 76ers
+2013,CHA,Charlotte Bobcats
+2013,ATL,Atlanta Hawks
+2013,IND,Indiana Pacers
+2013,DAL,Dallas Mavericks
+2013,SAC,Sacramento Kings
+2013,NOH,New Orleans Hornets
+2013,DEN,Denver Nuggets
+2013,ORL,Orlando Magic
+2013,CHI,Chicago Bulls
+2013,DET,Detroit Pistons
+2013,MEM,Memphis Grizzlies
+2013,PHO,Phoenix Suns
+2014,OKC,Oklahoma City Thunder
+2014,NYK,New York Knicks
+2014,MIA,Miami Heat
+2014,MIN,Minnesota Timberwolves
+2014,HOU,Houston Rockets
+2014,LAC,Los Angeles Clippers
+2014,GSW,Golden State Warriors
+2014,POR,Portland Trail Blazers
+2014,SAC,Sacramento Kings
+2014,TOR,Toronto Raptors
+2014,CHA,Charlotte Bobcats
+2014,IND,Indiana Pacers
+2014,DAL,Dallas Mavericks
+2014,NOP,New Orleans Pelicans
+2014,CLE,Cleveland Cavaliers
+2014,BRK,Brooklyn Nets
+2014,PHO,Phoenix Suns
+2014,WAS,Washington Wizards
+2014,ATL,Atlanta Hawks
+2014,ORL,Orlando Magic
+2014,MIL,Milwaukee Bucks
+2014,LAL,Los Angeles Lakers
+2014,PHI,Philadelphia 76ers
+2014,DEN,Denver Nuggets
+2014,MEM,Memphis Grizzlies
+2014,BOS,Boston Celtics
+2014,SAS,San Antonio Spurs
+2014,DET,Detroit Pistons
+2014,UTA,Utah Jazz
+2014,CHI,Chicago Bulls
+2015,OKC,Oklahoma City Thunder
+2015,HOU,Houston Rockets
+2015,CLE,Cleveland Cavaliers
+2015,NOP,New Orleans Pelicans
+2015,NYK,New York Knicks
+2015,SAC,Sacramento Kings
+2015,GSW,Golden State Warriors
+2015,POR,Portland Trail Blazers
+2015,LAL,Los Angeles Lakers
+2015,LAC,Los Angeles Clippers
+2015,MIA,Miami Heat
+2015,TOR,Toronto Raptors
+2015,CHI,Chicago Bulls
+2015,MIN,Minnesota Timberwolves
+2015,UTA,Utah Jazz
+2015,ORL,Orlando Magic
+2015,DAL,Dallas Mavericks
+2015,WAS,Washington Wizards
+2015,MEM,Memphis Grizzlies
+2015,CHO,Charlotte Hornets
+2015,BRK,Brooklyn Nets
+2015,PHO,Phoenix Suns
+2015,PHI,Philadelphia 76ers
+2015,ATL,Atlanta Hawks
+2015,SAS,San Antonio Spurs
+2015,IND,Indiana Pacers
+2015,DET,Detroit Pistons
+2015,DEN,Denver Nuggets
+2015,BOS,Boston Celtics
+2015,MIL,Milwaukee Bucks
+2016,GSW,Golden State Warriors
+2016,HOU,Houston Rockets
+2016,OKC,Oklahoma City Thunder
+2016,SAC,Sacramento Kings
+2016,CLE,Cleveland Cavaliers
+2016,POR,Portland Trail Blazers
+2016,NOP,New Orleans Pelicans
+2016,TOR,Toronto Raptors
+2016,IND,Indiana Pacers
+2016,BOS,Boston Celtics
+2016,NYK,New York Knicks
+2016,LAC,Los Angeles Clippers
+2016,SAS,San Antonio Spurs
+2016,CHI,Chicago Bulls
+2016,CHO,Charlotte Hornets
+2016,MIN,Minnesota Timberwolves
+2016,BRK,Brooklyn Nets
+2016,PHO,Phoenix Suns
+2016,WAS,Washington Wizards
+2016,UTA,Utah Jazz
+2016,DEN,Denver Nuggets
+2016,MIA,Miami Heat
+2016,DET,Detroit Pistons
+2016,DAL,Dallas Mavericks
+2016,MIL,Milwaukee Bucks
+2016,ORL,Orlando Magic
+2016,LAL,Los Angeles Lakers
+2016,PHI,Philadelphia 76ers
+2016,ATL,Atlanta Hawks
+2016,MEM,Memphis Grizzlies
+2017,OKC,Oklahoma City Thunder
+2017,HOU,Houston Rockets
+2017,BOS,Boston Celtics
+2017,NOP,New Orleans Pelicans
+2017,TOR,Toronto Raptors
+2017,POR,Portland Trail Blazers
+2017,CLE,Cleveland Cavaliers
+2017,SAS,San Antonio Spurs
+2017,GSW,Golden State Warriors
+2017,MIN,Minnesota Timberwolves
+2017,CHI,Chicago Bulls
+2017,IND,Indiana Pacers
+2017,CHO,Charlotte Hornets
+2017,WAS,Washington Wizards
+2017,MIL,Milwaukee Bucks
+2017,NYK,New York Knicks
+2017,PHO,Phoenix Suns
+2017,UTA,Utah Jazz
+2017,LAC,Los Angeles Clippers
+2017,MEM,Memphis Grizzlies
+2017,BRK,Brooklyn Nets
+2017,MIA,Miami Heat
+2017,PHI,Philadelphia 76ers
+2017,DAL,Dallas Mavericks
+2017,SAC,Sacramento Kings
+2017,DEN,Denver Nuggets
+2017,ATL,Atlanta Hawks
+2017,ORL,Orlando Magic
+2017,DET,Detroit Pistons
+2017,LAL,Los Angeles Lakers
+2018,HOU,Houston Rockets
+2018,NOP,New Orleans Pelicans
+2018,CLE,Cleveland Cavaliers
+2018,MIL,Milwaukee Bucks
+2018,POR,Portland Trail Blazers
+2018,GSW,Golden State Warriors
+2018,OKC,Oklahoma City Thunder
+2018,PHO,Phoenix Suns
+2018,BOS,Boston Celtics
+2018,SAS,San Antonio Spurs
+2018,IND,Indiana Pacers
+2018,TOR,Toronto Raptors
+2018,PHI,Philadelphia 76ers
+2018,NYK,New York Knicks
+2018,WAS,Washington Wizards
+2018,LAC,Los Angeles Clippers
+2018,MIN,Minnesota Timberwolves
+2018,CHO,Charlotte Hornets
+2018,UTA,Utah Jazz
+2018,MEM,Memphis Grizzlies
+2018,ATL,Atlanta Hawks
+2018,DAL,Dallas Mavericks
+2018,DEN,Denver Nuggets
+2018,BRK,Brooklyn Nets
+2018,ORL,Orlando Magic
+2018,MIA,Miami Heat
+2018,CHI,Chicago Bulls
+2018,LAL,Los Angeles Lakers
+2018,DET,Detroit Pistons
+2018,SAC,Sacramento Kings
+2019,HOU,Houston Rockets
+2019,OKC,Oklahoma City Thunder
+2019,MIL,Milwaukee Bucks
+2019,PHI,Philadelphia 76ers
+2019,LAL,Los Angeles Lakers
+2019,GSW,Golden State Warriors
+2019,PHO,Phoenix Suns
+2019,TOR,Toronto Raptors
+2019,NOP,New Orleans Pelicans
+2019,POR,Portland Trail Blazers
+2019,WAS,Washington Wizards
+2019,CHO,Charlotte Hornets
+2019,DET,Detroit Pistons
+2019,MIN,Minnesota Timberwolves
+2019,BOS,Boston Celtics
+2019,UTA,Utah Jazz
+2019,CHI,Chicago Bulls
+2019,SAS,San Antonio Spurs
+2019,DAL,Dallas Mavericks
+2019,MEM,Memphis Grizzlies
+2019,BRK,Brooklyn Nets
+2019,ORL,Orlando Magic
+2019,SAC,Sacramento Kings
+2019,DEN,Denver Nuggets
+2019,LAC,Los Angeles Clippers
+2019,ATL,Atlanta Hawks
+2019,IND,Indiana Pacers
+2019,CLE,Cleveland Cavaliers
+2019,MIA,Miami Heat
+2019,NYK,New York Knicks
+2020,HOU,Houston Rockets
+2020,WAS,Washington Wizards
+2020,POR,Portland Trail Blazers
+2020,ATL,Atlanta Hawks
+2020,MIL,Milwaukee Bucks
+2020,DAL,Dallas Mavericks
+2020,BRK,Brooklyn Nets
+2020,LAC,Los Angeles Clippers
+2020,PHO,Phoenix Suns
+2020,MIN,Minnesota Timberwolves
+2020,LAL,Los Angeles Lakers
+2020,CHI,Chicago Bulls
+2020,UTA,Utah Jazz
+2020,NOP,New Orleans Pelicans
+2020,BOS,Boston Celtics
+2020,PHI,Philadelphia 76ers
+2020,TOR,Toronto Raptors
+2020,SAS,San Antonio Spurs
+2020,SAC,Sacramento Kings
+2020,GSW,Golden State Warriors
+2020,CLE,Cleveland Cavaliers
+2020,MIA,Miami Heat
+2020,DEN,Denver Nuggets
+2020,IND,Indiana Pacers
+2020,ORL,Orlando Magic
+2020,NYK,New York Knicks
+2020,OKC,Oklahoma City Thunder
+2020,CHO,Charlotte Hornets
+2020,DET,Detroit Pistons
+2020,MEM,Memphis Grizzlies
+2021,GSW,Golden State Warriors
+2021,WAS,Washington Wizards
+2021,POR,Portland Trail Blazers
+2021,PHI,Philadelphia 76ers
+2021,MIL,Milwaukee Bucks
+2021,DAL,Dallas Mavericks
+2021,CHI,Chicago Bulls
+2021,NOP,New Orleans Pelicans
+2021,BRK,Brooklyn Nets
+2021,DEN,Denver Nuggets
+2021,UTA,Utah Jazz
+2021,BOS,Boston Celtics
+2021,PHO,Phoenix Suns
+2021,ATL,Atlanta Hawks
+2021,SAC,Sacramento Kings
+2021,LAL,Los Angeles Lakers
+2021,LAC,Los Angeles Clippers
+2021,MIN,Minnesota Timberwolves
+2021,CLE,Cleveland Cavaliers
+2021,NYK,New York Knicks
+2021,OKC,Oklahoma City Thunder
+2021,DET,Detroit Pistons
+2021,SAS,San Antonio Spurs
+2021,MIA,Miami Heat
+2021,TOR,Toronto Raptors
+2021,IND,Indiana Pacers
+2021,HOU,Houston Rockets
+2021,CHO,Charlotte Hornets
+2021,MEM,Memphis Grizzlies
+2021,ORL,Orlando Magic
+2022,PHI,Philadelphia 76ers
+2022,LAL,Los Angeles Lakers
+2022,MIL,Milwaukee Bucks
+2022,BRK,Brooklyn Nets
+2022,DAL,Dallas Mavericks
+2022,ATL,Atlanta Hawks
+2022,CHI,Chicago Bulls
+2022,MEM,Memphis Grizzlies
+2022,DEN,Denver Nuggets
+2022,BOS,Boston Celtics
+2022,PHO,Phoenix Suns
+2022,UTA,Utah Jazz
+2022,GSW,Golden State Warriors
+2022,MIN,Minnesota Timberwolves
+2022,OKC,Oklahoma City Thunder
+2022,LAC,Los Angeles Clippers
+2022,POR,Portland Trail Blazers
+2022,WAS,Washington Wizards
+2022,SAC,Sacramento Kings
+2022,TOR,Toronto Raptors
+2022,NOP,New Orleans Pelicans
+2022,CLE,Cleveland Cavaliers
+2022,MIA,Miami Heat
+2022,SAS,San Antonio Spurs
+2022,CHO,Charlotte Hornets
+2022,NYK,New York Knicks
+2022,DET,Detroit Pistons
+2022,IND,Indiana Pacers
+2022,HOU,Houston Rockets
+2022,ORL,Orlando Magic
+2023,PHI,Philadelphia 76ers
+2023,DAL,Dallas Mavericks
+2023,POR,Portland Trail Blazers
+2023,OKC,Oklahoma City Thunder
+2023,MIL,Milwaukee Bucks
+2023,BOS,Boston Celtics
+2023,GSW,Golden State Warriors
+2023,LAL,Los Angeles Lakers
+2023,CLE,Cleveland Cavaliers
+2023,PHO,Phoenix Suns
+2023,MEM,Memphis Grizzlies
+2023,ATL,Atlanta Hawks
+2023,NOP,New Orleans Pelicans
+2023,UTA,Utah Jazz
+2023,NYK,New York Knicks
+2023,SAC,Sacramento Kings
+2023,CHI,Chicago Bulls
+2023,MIN,Minnesota Timberwolves
+2023,DEN,Denver Nuggets
+2023,TOR,Toronto Raptors
+2023,LAC,Los Angeles Clippers
+2023,CHO,Charlotte Hornets
+2023,WAS,Washington Wizards
+2023,MIA,Miami Heat
+2023,HOU,Houston Rockets
+2023,SAS,San Antonio Spurs
+2023,DET,Detroit Pistons
+2023,IND,Indiana Pacers
+2023,ORL,Orlando Magic
+2023,BRK,Brooklyn Nets
+2024,PHI,Philadelphia 76ers
+2024,DAL,Dallas Mavericks
+2024,MIL,Milwaukee Bucks
+2024,OKC,Oklahoma City Thunder
+2024,NYK,New York Knicks
+2024,PHO,Phoenix Suns
+2024,BOS,Boston Celtics
+2024,SAC,Sacramento Kings
+2024,CLE,Cleveland Cavaliers
+2024,GSW,Golden State Warriors
+2024,DEN,Denver Nuggets
+2024,MIN,Minnesota Timberwolves
+2024,LAL,Los Angeles Lakers
+2024,ATL,Atlanta Hawks
+2024,MEM,Memphis Grizzlies
+2024,CHI,Chicago Bulls
+2024,CHO,Charlotte Hornets
+2024,LAC,Los Angeles Clippers
+2024,UTA,Utah Jazz
+2024,NOP,New Orleans Pelicans
+2024,DET,Detroit Pistons
+2024,ORL,Orlando Magic
+2024,POR,Portland Trail Blazers
+2024,BRK,Brooklyn Nets
+2024,WAS,Washington Wizards
+2024,SAS,San Antonio Spurs
+2024,HOU,Houston Rockets
+2024,MIA,Miami Heat
+2024,IND,Indiana Pacers
+2024,TOR,Toronto Raptors
+2025,OKC,Oklahoma City Thunder
+2025,MIL,Milwaukee Bucks
+2025,DEN,Denver Nuggets
+2025,MIN,Minnesota Timberwolves
+2025,BOS,Boston Celtics
+2025,PHO,Phoenix Suns
+2025,PHI,Philadelphia 76ers
+2025,DET,Detroit Pistons
+2025,NYK,New York Knicks
+2025,ORL,Orlando Magic
+2025,CHO,Charlotte Hornets
+2025,DAL,Dallas Mavericks
+2025,NOP,New Orleans Pelicans
+2025,GSW,Golden State Warriors
+2025,LAL,Los Angeles Lakers
+2025,SAS,San Antonio Spurs
+2025,ATL,Atlanta Hawks
+2025,CLE,Cleveland Cavaliers
+2025,BRK,Brooklyn Nets
+2025,MIA,Miami Heat
+2025,MEM,Memphis Grizzlies
+2025,LAC,Los Angeles Clippers
+2025,SAC,Sacramento Kings
+2025,TOR,Toronto Raptors
+2025,HOU,Houston Rockets
+2025,WAS,Washington Wizards
+2025,CHI,Chicago Bulls
+2025,IND,Indiana Pacers
+2025,POR,Portland Trail Blazers
+2025,UTA,Utah Jazz
+2026,LAL,Los Angeles Lakers
+2026,OKC,Oklahoma City Thunder
+2026,MIN,Minnesota Timberwolves
+2026,BOS,Boston Celtics
+2026,PHI,Philadelphia 76ers
+2026,LAC,Los Angeles Clippers
+2026,CLE,Cleveland Cavaliers
+2026,DEN,Denver Nuggets
+2026,MIL,Milwaukee Bucks
+2026,UTA,Utah Jazz
+2026,GSW,Golden State Warriors
+2026,PHO,Phoenix Suns
+2026,NYK,New York Knicks
+2026,HOU,Houston Rockets
+2026,SAS,San Antonio Spurs
+2026,POR,Portland Trail Blazers
+2026,BRK,Brooklyn Nets
+2026,IND,Indiana Pacers
+2026,DET,Detroit Pistons
+2026,ATL,Atlanta Hawks
+2026,ORL,Orlando Magic
+2026,MIA,Miami Heat
+2026,TOR,Toronto Raptors
+2026,NOP,New Orleans Pelicans
+2026,DAL,Dallas Mavericks
+2026,CHO,Charlotte Hornets
+2026,MEM,Memphis Grizzlies
+2026,SAC,Sacramento Kings
+2026,CHI,Chicago Bulls
+2026,WAS,Washington Wizards

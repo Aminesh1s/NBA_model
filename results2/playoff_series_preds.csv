@@ -1,0 +1,712 @@
+season_end,season,round,winner,loser,result,p_winner
+1978,1977-78,Western Conference First Round,Seattle SuperSonics,Los Angeles Lakers,2-1,0.352
+1978,1977-78,Western Conference First Round,Milwaukee Bucks,Phoenix Suns,2-0,0.238
+1978,1977-78,Eastern Conference First Round,Washington Bullets,Atlanta Hawks,2-0,0.812
+1978,1977-78,Eastern Conference First Round,New York Knicks,Cleveland Cavaliers,2-0,0.537
+1978,1977-78,Western Conference Semifinals,Seattle SuperSonics,Portland Trail Blazers,4-2,0.172
+1978,1977-78,Western Conference Semifinals,Denver Nuggets,Milwaukee Bucks,4-3,0.87
+1978,1977-78,Eastern Conference Semifinals,Washington Bullets,San Antonio Spurs,4-2,0.378
+1978,1977-78,Eastern Conference Semifinals,Philadelphia 76ers,New York Knicks,4-0,0.729
+1978,1977-78,Western Conference Finals,Seattle SuperSonics,Denver Nuggets,4-2,0.209
+1978,1977-78,Eastern Conference Finals,Washington Bullets,Philadelphia 76ers,4-2,0.307
+1978,1977-78,Finals,Washington Bullets,Seattle SuperSonics,4-3,0.718
+1979,1978-79,Western Conference First Round,Phoenix Suns,Portland Trail Blazers,2-1,0.692
+1979,1978-79,Western Conference First Round,Los Angeles Lakers,Denver Nuggets,2-1,0.637
+1979,1978-79,Eastern Conference First Round,Philadelphia 76ers,New Jersey Nets,2-0,0.914
+1979,1978-79,Eastern Conference First Round,Atlanta Hawks,Houston Rockets,2-0,0.516
+1979,1978-79,Western Conference Semifinals,Seattle SuperSonics,Los Angeles Lakers,4-1,0.347
+1979,1978-79,Western Conference Semifinals,Phoenix Suns,Kansas City Kings,4-1,0.823
+1979,1978-79,Eastern Conference Semifinals,Washington Bullets,Atlanta Hawks,4-3,0.514
+1979,1978-79,Eastern Conference Semifinals,San Antonio Spurs,Philadelphia 76ers,4-3,0.316
+1979,1978-79,Western Conference Finals,Seattle SuperSonics,Phoenix Suns,4-3,0.352
+1979,1978-79,Eastern Conference Finals,Washington Bullets,San Antonio Spurs,4-3,0.403
+1979,1978-79,Finals,Seattle SuperSonics,Washington Bullets,4-1,0.504
+1980,1979-80,Western Conference First Round,Seattle SuperSonics,Portland Trail Blazers,2-1,0.703
+1980,1979-80,Western Conference First Round,Phoenix Suns,Kansas City Kings,2-1,0.639
+1980,1979-80,Eastern Conference First Round,Philadelphia 76ers,Washington Bullets,2-0,0.603
+1980,1979-80,Eastern Conference First Round,Houston Rockets,San Antonio Spurs,2-1,0.462
+1980,1979-80,Western Conference Semifinals,Seattle SuperSonics,Milwaukee Bucks,4-3,0.716
+1980,1979-80,Western Conference Semifinals,Los Angeles Lakers,Phoenix Suns,4-1,0.169
+1980,1979-80,Eastern Conference Semifinals,Philadelphia 76ers,Atlanta Hawks,4-1,0.608
+1980,1979-80,Eastern Conference Semifinals,Boston Celtics,Houston Rockets,4-0,0.578
+1980,1979-80,Western Conference Finals,Los Angeles Lakers,Seattle SuperSonics,4-1,0.266
+1980,1979-80,Eastern Conference Finals,Philadelphia 76ers,Boston Celtics,4-1,0.809
+1980,1979-80,Finals,Los Angeles Lakers,Philadelphia 76ers,4-2,0.252
+1981,1980-81,Western Conference First Round,Kansas City Kings,Portland Trail Blazers,2-1,0.542
+1981,1980-81,Western Conference First Round,Houston Rockets,Los Angeles Lakers,2-1,0.392
+1981,1980-81,Eastern Conference First Round,Philadelphia 76ers,Indiana Pacers,2-0,0.737
+1981,1980-81,Eastern Conference First Round,Chicago Bulls,New York Knicks,2-0,0.43
+1981,1980-81,Western Conference Semifinals,Kansas City Kings,Phoenix Suns,4-3,0.362
+1981,1980-81,Western Conference Semifinals,Houston Rockets,San Antonio Spurs,4-3,0.677
+1981,1980-81,Eastern Conference Semifinals,Philadelphia 76ers,Milwaukee Bucks,4-3,0.467
+1981,1980-81,Eastern Conference Semifinals,Boston Celtics,Chicago Bulls,4-0,0.832
+1981,1980-81,Western Conference Finals,Houston Rockets,Kansas City Kings,4-1,0.635
+1981,1980-81,Eastern Conference Finals,Boston Celtics,Philadelphia 76ers,4-3,0.568
+1981,1980-81,Finals,Boston Celtics,Houston Rockets,4-2,0.645
+1982,1981-82,Western Conference First Round,Seattle SuperSonics,Houston Rockets,2-1,0.361
+1982,1981-82,Western Conference First Round,Phoenix Suns,Denver Nuggets,2-1,0.837
+1982,1981-82,Eastern Conference First Round,Washington Bullets,New Jersey Nets,2-0,0.243
+1982,1981-82,Eastern Conference First Round,Philadelphia 76ers,Atlanta Hawks,2-0,0.765
+1982,1981-82,Western Conference Semifinals,San Antonio Spurs,Seattle SuperSonics,4-1,0.745
+1982,1981-82,Western Conference Semifinals,Los Angeles Lakers,Phoenix Suns,4-0,0.524
+1982,1981-82,Eastern Conference Semifinals,Philadelphia 76ers,Milwaukee Bucks,4-2,0.624
+1982,1981-82,Eastern Conference Semifinals,Boston Celtics,Washington Bullets,4-1,0.986
+1982,1981-82,Western Conference Finals,Los Angeles Lakers,San Antonio Spurs,4-0,0.754
+1982,1981-82,Eastern Conference Finals,Philadelphia 76ers,Boston Celtics,4-3,0.475
+1982,1981-82,Finals,Los Angeles Lakers,Philadelphia 76ers,4-2,0.432
+1983,1982-83,Western Conference First Round,Portland Trail Blazers,Seattle SuperSonics,2-0,0.268
+1983,1982-83,Western Conference First Round,Denver Nuggets,Phoenix Suns,2-1,0.356
+1983,1982-83,Eastern Conference First Round,New York Knicks,New Jersey Nets,2-0,0.391
+1983,1982-83,Eastern Conference First Round,Boston Celtics,Atlanta Hawks,2-1,0.792
+1983,1982-83,Western Conference Semifinals,San Antonio Spurs,Denver Nuggets,4-1,0.652
+1983,1982-83,Western Conference Semifinals,Los Angeles Lakers,Portland Trail Blazers,4-1,0.896
+1983,1982-83,Eastern Conference Semifinals,Philadelphia 76ers,New York Knicks,4-0,0.872
+1983,1982-83,Eastern Conference Semifinals,Milwaukee Bucks,Boston Celtics,4-0,0.243
+1983,1982-83,Western Conference Finals,Los Angeles Lakers,San Antonio Spurs,4-2,0.602
+1983,1982-83,Eastern Conference Finals,Philadelphia 76ers,Milwaukee Bucks,4-1,0.754
+1983,1982-83,Finals,Philadelphia 76ers,Los Angeles Lakers,4-0,0.621
+1984,1983-84,Western Conference First Round,Utah Jazz,Denver Nuggets,3-2,0.403
+1984,1983-84,Western Conference First Round,Phoenix Suns,Portland Trail Blazers,3-2,0.502
+1984,1983-84,Western Conference First Round,Los Angeles Lakers,Kansas City Kings,3-0,0.836
+1984,1983-84,Western Conference First Round,Dallas Mavericks,Seattle SuperSonics,3-2,0.528
+1984,1983-84,Eastern Conference First Round,New York Knicks,Detroit Pistons,3-2,0.498
+1984,1983-84,Eastern Conference First Round,New Jersey Nets,Philadelphia 76ers,3-2,0.231
+1984,1983-84,Eastern Conference First Round,Milwaukee Bucks,Atlanta Hawks,3-2,0.79
+1984,1983-84,Eastern Conference First Round,Boston Celtics,Washington Bullets,3-1,0.867
+1984,1983-84,Western Conference Semifinals,Phoenix Suns,Utah Jazz,4-2,0.689
+1984,1983-84,Western Conference Semifinals,Los Angeles Lakers,Dallas Mavericks,4-1,0.916
+1984,1983-84,Eastern Conference Semifinals,Milwaukee Bucks,New Jersey Nets,4-2,0.633
+1984,1983-84,Eastern Conference Semifinals,Boston Celtics,New York Knicks,4-3,0.867
+1984,1983-84,Western Conference Finals,Los Angeles Lakers,Phoenix Suns,4-2,0.837
+1984,1983-84,Eastern Conference Finals,Boston Celtics,Milwaukee Bucks,4-1,0.671
+1984,1983-84,Finals,Boston Celtics,Los Angeles Lakers,4-3,0.529
+1985,1984-85,Western Conference First Round,Utah Jazz,Houston Rockets,3-2,0.475
+1985,1984-85,Western Conference First Round,Portland Trail Blazers,Dallas Mavericks,3-1,0.571
+1985,1984-85,Western Conference First Round,Los Angeles Lakers,Phoenix Suns,3-0,0.903
+1985,1984-85,Western Conference First Round,Denver Nuggets,San Antonio Spurs,3-2,0.698
+1985,1984-85,Eastern Conference First Round,Philadelphia 76ers,Washington Bullets,3-1,0.863
+1985,1984-85,Eastern Conference First Round,Milwaukee Bucks,Chicago Bulls,3-1,0.856
+1985,1984-85,Eastern Conference First Round,Detroit Pistons,New Jersey Nets,3-0,0.762
+1985,1984-85,Eastern Conference First Round,Boston Celtics,Cleveland Cavaliers,3-1,0.96
+1985,1984-85,Western Conference Semifinals,Los Angeles Lakers,Portland Trail Blazers,4-1,0.821
+1985,1984-85,Western Conference Semifinals,Denver Nuggets,Utah Jazz,4-1,0.77
+1985,1984-85,Eastern Conference Semifinals,Philadelphia 76ers,Milwaukee Bucks,4-0,0.651
+1985,1984-85,Eastern Conference Semifinals,Boston Celtics,Detroit Pistons,4-2,0.597
+1985,1984-85,Western Conference Finals,Los Angeles Lakers,Denver Nuggets,4-1,0.714
+1985,1984-85,Eastern Conference Finals,Boston Celtics,Philadelphia 76ers,4-1,0.56
+1985,1984-85,Finals,Los Angeles Lakers,Boston Celtics,4-2,0.476
+1986,1985-86,Western Conference First Round,Los Angeles Lakers,San Antonio Spurs,3-0,0.922
+1986,1985-86,Western Conference First Round,Houston Rockets,Sacramento Kings,3-0,0.762
+1986,1985-86,Western Conference First Round,Denver Nuggets,Portland Trail Blazers,3-1,0.538
+1986,1985-86,Western Conference First Round,Dallas Mavericks,Utah Jazz,3-1,0.592
+1986,1985-86,Eastern Conference First Round,Philadelphia 76ers,Washington Bullets,3-2,0.872
+1986,1985-86,Eastern Conference First Round,Milwaukee Bucks,New Jersey Nets,3-0,0.794
+1986,1985-86,Eastern Conference First Round,Boston Celtics,Chicago Bulls,3-0,0.92
+1986,1985-86,Eastern Conference First Round,Atlanta Hawks,Detroit Pistons,3-1,0.295
+1986,1985-86,Western Conference Semifinals,Los Angeles Lakers,Dallas Mavericks,4-2,0.818
+1986,1985-86,Western Conference Semifinals,Houston Rockets,Denver Nuggets,4-2,0.595
+1986,1985-86,Eastern Conference Semifinals,Milwaukee Bucks,Philadelphia 76ers,4-3,0.61
+1986,1985-86,Eastern Conference Semifinals,Boston Celtics,Atlanta Hawks,4-1,0.923
+1986,1985-86,Western Conference Finals,Houston Rockets,Los Angeles Lakers,4-1,0.261
+1986,1985-86,Eastern Conference Finals,Boston Celtics,Milwaukee Bucks,4-0,0.526
+1986,1985-86,Finals,Boston Celtics,Houston Rockets,4-2,0.691
+1987,1986-87,Western Conference First Round,Seattle SuperSonics,Dallas Mavericks,3-1,0.408
+1987,1986-87,Western Conference First Round,Los Angeles Lakers,Denver Nuggets,3-0,0.854
+1987,1986-87,Western Conference First Round,Houston Rockets,Portland Trail Blazers,3-1,0.376
+1987,1986-87,Western Conference First Round,Golden State Warriors,Utah Jazz,3-2,0.326
+1987,1986-87,Eastern Conference First Round,Milwaukee Bucks,Philadelphia 76ers,3-2,0.715
+1987,1986-87,Eastern Conference First Round,Detroit Pistons,Washington Bullets,3-0,0.856
+1987,1986-87,Eastern Conference First Round,Boston Celtics,Chicago Bulls,3-0,0.795
+1987,1986-87,Eastern Conference First Round,Atlanta Hawks,Indiana Pacers,3-1,0.831
+1987,1986-87,Western Conference Semifinals,Seattle SuperSonics,Houston Rockets,4-2,0.451
+1987,1986-87,Western Conference Semifinals,Los Angeles Lakers,Golden State Warriors,4-1,0.916
+1987,1986-87,Eastern Conference Semifinals,Detroit Pistons,Atlanta Hawks,4-1,0.488
+1987,1986-87,Eastern Conference Semifinals,Boston Celtics,Milwaukee Bucks,4-3,0.609
+1987,1986-87,Western Conference Finals,Los Angeles Lakers,Seattle SuperSonics,4-0,0.883
+1987,1986-87,Eastern Conference Finals,Boston Celtics,Detroit Pistons,4-3,0.759
+1987,1986-87,Finals,Los Angeles Lakers,Boston Celtics,4-2,0.57
+1988,1987-88,Western Conference First Round,Utah Jazz,Portland Trail Blazers,3-1,0.447
+1988,1987-88,Western Conference First Round,Los Angeles Lakers,San Antonio Spurs,3-0,0.947
+1988,1987-88,Western Conference First Round,Denver Nuggets,Seattle SuperSonics,3-2,0.37
+1988,1987-88,Western Conference First Round,Dallas Mavericks,Houston Rockets,3-1,0.527
+1988,1987-88,Eastern Conference First Round,Detroit Pistons,Washington Bullets,3-2,0.684
+1988,1987-88,Eastern Conference First Round,Chicago Bulls,Cleveland Cavaliers,3-2,0.7
+1988,1987-88,Eastern Conference First Round,Boston Celtics,New York Knicks,3-1,0.945
+1988,1987-88,Eastern Conference First Round,Atlanta Hawks,Milwaukee Bucks,3-2,0.579
+1988,1987-88,Western Conference Semifinals,Los Angeles Lakers,Utah Jazz,4-3,0.864
+1988,1987-88,Western Conference Semifinals,Dallas Mavericks,Denver Nuggets,4-2,0.84
+1988,1987-88,Eastern Conference Semifinals,Detroit Pistons,Chicago Bulls,4-1,0.585
+1988,1987-88,Eastern Conference Semifinals,Boston Celtics,Atlanta Hawks,4-3,0.665
+1988,1987-88,Western Conference Finals,Los Angeles Lakers,Dallas Mavericks,4-3,0.687
+1988,1987-88,Eastern Conference Finals,Detroit Pistons,Boston Celtics,4-2,0.237
+1988,1987-88,Finals,Los Angeles Lakers,Detroit Pistons,4-3,0.797
+1989,1988-89,Western Conference First Round,Seattle SuperSonics,Houston Rockets,3-1,0.578
+1989,1988-89,Western Conference First Round,Phoenix Suns,Denver Nuggets,3-0,0.369
+1989,1988-89,Western Conference First Round,Los Angeles Lakers,Portland Trail Blazers,3-0,0.639
+1989,1988-89,Western Conference First Round,Golden State Warriors,Utah Jazz,3-0,0.141
+1989,1988-89,Eastern Conference First Round,New York Knicks,Philadelphia 76ers,3-0,0.66
+1989,1988-89,Eastern Conference First Round,Milwaukee Bucks,Atlanta Hawks,3-2,0.236
+1989,1988-89,Eastern Conference First Round,Detroit Pistons,Boston Celtics,3-0,0.735
+1989,1988-89,Eastern Conference First Round,Chicago Bulls,Cleveland Cavaliers,3-2,0.557
+1989,1988-89,Western Conference Semifinals,Phoenix Suns,Golden State Warriors,4-1,0.646
+1989,1988-89,Western Conference Semifinals,Los Angeles Lakers,Seattle SuperSonics,4-0,0.696
+1989,1988-89,Eastern Conference Semifinals,Detroit Pistons,Milwaukee Bucks,4-0,0.697
+1989,1988-89,Eastern Conference Semifinals,Chicago Bulls,New York Knicks,4-2,0.708
+1989,1988-89,Western Conference Finals,Los Angeles Lakers,Phoenix Suns,4-0,0.911
+1989,1988-89,Eastern Conference Finals,Detroit Pistons,Chicago Bulls,4-2,0.394
+1989,1988-89,Finals,Detroit Pistons,Los Angeles Lakers,4-0,0.375
+1990,1989-90,Western Conference First Round,San Antonio Spurs,Denver Nuggets,3-0,0.493
+1990,1989-90,Western Conference First Round,Portland Trail Blazers,Dallas Mavericks,3-0,0.703
+1990,1989-90,Western Conference First Round,Phoenix Suns,Utah Jazz,3-2,0.431
+1990,1989-90,Western Conference First Round,Los Angeles Lakers,Houston Rockets,3-1,0.698
+1990,1989-90,Eastern Conference First Round,Philadelphia 76ers,Cleveland Cavaliers,3-2,0.389
+1990,1989-90,Eastern Conference First Round,New York Knicks,Boston Celtics,3-2,0.633
+1990,1989-90,Eastern Conference First Round,Detroit Pistons,Indiana Pacers,3-0,0.684
+1990,1989-90,Eastern Conference First Round,Chicago Bulls,Milwaukee Bucks,3-1,0.864
+1990,1989-90,Western Conference Semifinals,Portland Trail Blazers,San Antonio Spurs,4-3,0.87
+1990,1989-90,Western Conference Semifinals,Phoenix Suns,Los Angeles Lakers,4-1,0.456
+1990,1989-90,Eastern Conference Semifinals,Detroit Pistons,New York Knicks,4-1,0.403
+1990,1989-90,Eastern Conference Semifinals,Chicago Bulls,Philadelphia 76ers,4-1,0.706
+1990,1989-90,Western Conference Finals,Portland Trail Blazers,Phoenix Suns,4-2,0.439
+1990,1989-90,Eastern Conference Finals,Detroit Pistons,Chicago Bulls,4-3,0.479
+1990,1989-90,Finals,Detroit Pistons,Portland Trail Blazers,4-1,0.547
+1991,1990-91,Western Conference First Round,Utah Jazz,Phoenix Suns,3-1,0.443
+1991,1990-91,Western Conference First Round,Portland Trail Blazers,Seattle SuperSonics,3-2,0.804
+1991,1990-91,Western Conference First Round,Los Angeles Lakers,Houston Rockets,3-0,0.848
+1991,1990-91,Western Conference First Round,Golden State Warriors,San Antonio Spurs,3-1,0.481
+1991,1990-91,Eastern Conference First Round,Philadelphia 76ers,Milwaukee Bucks,3-0,0.511
+1991,1990-91,Eastern Conference First Round,Detroit Pistons,Atlanta Hawks,3-2,0.806
+1991,1990-91,Eastern Conference First Round,Chicago Bulls,New York Knicks,3-0,0.691
+1991,1990-91,Eastern Conference First Round,Boston Celtics,Indiana Pacers,3-2,0.554
+1991,1990-91,Western Conference Semifinals,Portland Trail Blazers,Utah Jazz,4-1,0.43
+1991,1990-91,Western Conference Semifinals,Los Angeles Lakers,Golden State Warriors,4-1,0.695
+1991,1990-91,Eastern Conference Semifinals,Detroit Pistons,Boston Celtics,4-2,0.699
+1991,1990-91,Eastern Conference Semifinals,Chicago Bulls,Philadelphia 76ers,4-1,0.815
+1991,1990-91,Western Conference Finals,Los Angeles Lakers,Portland Trail Blazers,4-2,0.548
+1991,1990-91,Eastern Conference Finals,Chicago Bulls,Detroit Pistons,4-0,0.557
+1991,1990-91,Finals,Chicago Bulls,Los Angeles Lakers,4-1,0.513
+1992,1991-92,Western Conference First Round,Utah Jazz,Los Angeles Clippers,3-2,0.795
+1992,1991-92,Western Conference First Round,Seattle SuperSonics,Golden State Warriors,3-1,0.67
+1992,1991-92,Western Conference First Round,Portland Trail Blazers,Los Angeles Lakers,3-1,0.783
+1992,1991-92,Western Conference First Round,Phoenix Suns,San Antonio Spurs,3-0,0.607
+1992,1991-92,Eastern Conference First Round,New York Knicks,Detroit Pistons,3-2,0.352
+1992,1991-92,Eastern Conference First Round,Cleveland Cavaliers,New Jersey Nets,3-1,0.753
+1992,1991-92,Eastern Conference First Round,Chicago Bulls,Miami Heat,3-0,0.94
+1992,1991-92,Eastern Conference First Round,Boston Celtics,Indiana Pacers,3-0,0.548
+1992,1991-92,Western Conference Semifinals,Utah Jazz,Seattle SuperSonics,4-1,0.663
+1992,1991-92,Western Conference Semifinals,Portland Trail Blazers,Phoenix Suns,4-1,0.559
+1992,1991-92,Eastern Conference Semifinals,Cleveland Cavaliers,Boston Celtics,4-3,0.415
+1992,1991-92,Eastern Conference Semifinals,Chicago Bulls,New York Knicks,4-3,0.787
+1992,1991-92,Western Conference Finals,Portland Trail Blazers,Utah Jazz,4-2,0.623
+1992,1991-92,Eastern Conference Finals,Chicago Bulls,Cleveland Cavaliers,4-2,0.825
+1992,1991-92,Finals,Chicago Bulls,Portland Trail Blazers,4-2,0.552
+1993,1992-93,Western Conference First Round,Seattle SuperSonics,Utah Jazz,3-2,0.444
+1993,1992-93,Western Conference First Round,San Antonio Spurs,Portland Trail Blazers,3-1,0.401
+1993,1992-93,Western Conference First Round,Phoenix Suns,Los Angeles Lakers,3-2,0.783
+1993,1992-93,Western Conference First Round,Houston Rockets,Los Angeles Clippers,3-2,0.561
+1993,1992-93,Eastern Conference First Round,New York Knicks,Indiana Pacers,3-1,0.637
+1993,1992-93,Eastern Conference First Round,Cleveland Cavaliers,New Jersey Nets,3-2,0.836
+1993,1992-93,Eastern Conference First Round,Chicago Bulls,Atlanta Hawks,3-0,0.896
+1993,1992-93,Eastern Conference First Round,Charlotte Hornets,Boston Celtics,3-1,0.319
+1993,1992-93,Western Conference Semifinals,Seattle SuperSonics,Houston Rockets,4-3,0.63
+1993,1992-93,Western Conference Semifinals,Phoenix Suns,San Antonio Spurs,4-2,0.578
+1993,1992-93,Eastern Conference Semifinals,New York Knicks,Charlotte Hornets,4-1,0.868
+1993,1992-93,Eastern Conference Semifinals,Chicago Bulls,Cleveland Cavaliers,4-0,0.595
+1993,1992-93,Western Conference Finals,Phoenix Suns,Seattle SuperSonics,4-3,0.57
+1993,1992-93,Eastern Conference Finals,Chicago Bulls,New York Knicks,4-2,0.706
+1993,1992-93,Finals,Chicago Bulls,Phoenix Suns,4-2,0.667
+1994,1993-94,Western Conference First Round,Utah Jazz,San Antonio Spurs,3-1,0.575
+1994,1993-94,Western Conference First Round,Phoenix Suns,Golden State Warriors,3-0,0.747
+1994,1993-94,Western Conference First Round,Houston Rockets,Portland Trail Blazers,3-1,0.632
+1994,1993-94,Western Conference First Round,Denver Nuggets,Seattle SuperSonics,3-2,0.168
+1994,1993-94,Eastern Conference First Round,New York Knicks,New Jersey Nets,3-1,0.842
+1994,1993-94,Eastern Conference First Round,Indiana Pacers,Orlando Magic,3-0,0.325
+1994,1993-94,Eastern Conference First Round,Chicago Bulls,Cleveland Cavaliers,3-0,0.415
+1994,1993-94,Eastern Conference First Round,Atlanta Hawks,Miami Heat,3-2,0.67
+1994,1993-94,Western Conference Semifinals,Utah Jazz,Denver Nuggets,4-3,0.789
+1994,1993-94,Western Conference Semifinals,Houston Rockets,Phoenix Suns,4-3,0.68
+1994,1993-94,Eastern Conference Semifinals,New York Knicks,Chicago Bulls,4-3,0.766
+1994,1993-94,Eastern Conference Semifinals,Indiana Pacers,Atlanta Hawks,4-2,0.331
+1994,1993-94,Western Conference Finals,Houston Rockets,Utah Jazz,4-1,0.658
+1994,1993-94,Eastern Conference Finals,New York Knicks,Indiana Pacers,4-3,0.804
+1994,1993-94,Finals,Houston Rockets,New York Knicks,4-3,0.722
+1995,1994-95,Western Conference First Round,San Antonio Spurs,Denver Nuggets,3-0,0.706
+1995,1994-95,Western Conference First Round,Phoenix Suns,Portland Trail Blazers,3-0,0.636
+1995,1994-95,Western Conference First Round,Los Angeles Lakers,Seattle SuperSonics,3-1,0.1
+1995,1994-95,Western Conference First Round,Houston Rockets,Utah Jazz,3-2,0.486
+1995,1994-95,Eastern Conference First Round,Orlando Magic,Boston Celtics,3-1,0.894
+1995,1994-95,Eastern Conference First Round,New York Knicks,Cleveland Cavaliers,3-1,0.718
+1995,1994-95,Eastern Conference First Round,Indiana Pacers,Atlanta Hawks,3-0,0.57
+1995,1994-95,Eastern Conference First Round,Chicago Bulls,Charlotte Hornets,3-1,0.518
+1995,1994-95,Western Conference Semifinals,San Antonio Spurs,Los Angeles Lakers,4-2,0.827
+1995,1994-95,Western Conference Semifinals,Houston Rockets,Phoenix Suns,4-3,0.63
+1995,1994-95,Eastern Conference Semifinals,Orlando Magic,Chicago Bulls,4-2,0.708
+1995,1994-95,Eastern Conference Semifinals,Indiana Pacers,New York Knicks,4-3,0.421
+1995,1994-95,Western Conference Finals,Houston Rockets,San Antonio Spurs,4-2,0.628
+1995,1994-95,Eastern Conference Finals,Orlando Magic,Indiana Pacers,4-3,0.667
+1995,1994-95,Finals,Houston Rockets,Orlando Magic,4-0,0.474
+1996,1995-96,Western Conference First Round,Utah Jazz,Portland Trail Blazers,3-2,0.853
+1996,1995-96,Western Conference First Round,Seattle SuperSonics,Sacramento Kings,3-1,0.904
+1996,1995-96,Western Conference First Round,San Antonio Spurs,Phoenix Suns,3-1,0.698
+1996,1995-96,Western Conference First Round,Houston Rockets,Los Angeles Lakers,3-1,0.603
+1996,1995-96,Eastern Conference First Round,Orlando Magic,Detroit Pistons,3-0,0.879
+1996,1995-96,Eastern Conference First Round,New York Knicks,Cleveland Cavaliers,3-0,0.684
+1996,1995-96,Eastern Conference First Round,Chicago Bulls,Miami Heat,3-0,0.84
+1996,1995-96,Eastern Conference First Round,Atlanta Hawks,Indiana Pacers,3-2,0.552
+1996,1995-96,Western Conference Semifinals,Utah Jazz,San Antonio Spurs,4-2,0.552
+1996,1995-96,Western Conference Semifinals,Seattle SuperSonics,Houston Rockets,4-0,0.739
+1996,1995-96,Eastern Conference Semifinals,Orlando Magic,Atlanta Hawks,4-1,0.808
+1996,1995-96,Eastern Conference Semifinals,Chicago Bulls,New York Knicks,4-1,0.719
+1996,1995-96,Western Conference Finals,Seattle SuperSonics,Utah Jazz,4-3,0.577
+1996,1995-96,Eastern Conference Finals,Chicago Bulls,Orlando Magic,4-0,0.439
+1996,1995-96,Finals,Chicago Bulls,Seattle SuperSonics,4-2,0.435
+1997,1996-97,Western Conference First Round,Utah Jazz,Los Angeles Clippers,3-0,0.879
+1997,1996-97,Western Conference First Round,Seattle SuperSonics,Phoenix Suns,3-2,0.811
+1997,1996-97,Western Conference First Round,Los Angeles Lakers,Portland Trail Blazers,3-1,0.544
+1997,1996-97,Western Conference First Round,Houston Rockets,Minnesota Timberwolves,3-0,0.904
+1997,1996-97,Eastern Conference First Round,New York Knicks,Charlotte Hornets,3-0,0.55
+1997,1996-97,Eastern Conference First Round,Miami Heat,Orlando Magic,3-2,0.542
+1997,1996-97,Eastern Conference First Round,Chicago Bulls,Washington Bullets,3-0,0.769
+1997,1996-97,Eastern Conference First Round,Atlanta Hawks,Detroit Pistons,3-2,0.611
+1997,1996-97,Western Conference Semifinals,Utah Jazz,Los Angeles Lakers,4-1,0.663
+1997,1996-97,Western Conference Semifinals,Houston Rockets,Seattle SuperSonics,4-3,0.413
+1997,1996-97,Eastern Conference Semifinals,Miami Heat,New York Knicks,4-3,0.551
+1997,1996-97,Eastern Conference Semifinals,Chicago Bulls,Atlanta Hawks,4-1,0.76
+1997,1996-97,Western Conference Finals,Utah Jazz,Houston Rockets,4-2,0.579
+1997,1996-97,Eastern Conference Finals,Chicago Bulls,Miami Heat,4-1,0.844
+1997,1996-97,Finals,Chicago Bulls,Utah Jazz,4-2,0.738
+1998,1997-98,Western Conference First Round,Utah Jazz,Houston Rockets,3-2,0.523
+1998,1997-98,Western Conference First Round,Seattle SuperSonics,Minnesota Timberwolves,3-2,0.893
+1998,1997-98,Western Conference First Round,San Antonio Spurs,Phoenix Suns,3-1,0.404
+1998,1997-98,Western Conference First Round,Los Angeles Lakers,Portland Trail Blazers,3-1,0.749
+1998,1997-98,Eastern Conference First Round,New York Knicks,Miami Heat,3-2,0.299
+1998,1997-98,Eastern Conference First Round,Indiana Pacers,Cleveland Cavaliers,3-1,0.834
+1998,1997-98,Eastern Conference First Round,Chicago Bulls,New Jersey Nets,3-0,0.923
+1998,1997-98,Eastern Conference First Round,Charlotte Hornets,Atlanta Hawks,3-1,0.481
+1998,1997-98,Western Conference Semifinals,Utah Jazz,San Antonio Spurs,4-1,0.894
+1998,1997-98,Western Conference Semifinals,Los Angeles Lakers,Seattle SuperSonics,4-1,0.416
+1998,1997-98,Eastern Conference Semifinals,Indiana Pacers,New York Knicks,4-1,0.469
+1998,1997-98,Eastern Conference Semifinals,Chicago Bulls,Charlotte Hornets,4-1,0.826
+1998,1997-98,Western Conference Finals,Utah Jazz,Los Angeles Lakers,4-0,0.488
+1998,1997-98,Eastern Conference Finals,Chicago Bulls,Indiana Pacers,4-3,0.884
+1998,1997-98,Finals,Chicago Bulls,Utah Jazz,4-2,0.749
+1999,1998-99,Western Conference First Round,Utah Jazz,Sacramento Kings,3-2,0.831
+1999,1998-99,Western Conference First Round,San Antonio Spurs,Minnesota Timberwolves,3-1,0.769
+1999,1998-99,Western Conference First Round,Portland Trail Blazers,Phoenix Suns,3-0,0.468
+1999,1998-99,Western Conference First Round,Los Angeles Lakers,Houston Rockets,3-1,0.703
+1999,1998-99,Eastern Conference First Round,Philadelphia 76ers,Orlando Magic,3-1,0.33
+1999,1998-99,Eastern Conference First Round,New York Knicks,Miami Heat,3-2,0.199
+1999,1998-99,Eastern Conference First Round,Indiana Pacers,Milwaukee Bucks,3-0,0.838
+1999,1998-99,Eastern Conference First Round,Atlanta Hawks,Detroit Pistons,3-2,0.477
+1999,1998-99,Western Conference Semifinals,San Antonio Spurs,Los Angeles Lakers,4-0,0.435
+1999,1998-99,Western Conference Semifinals,Portland Trail Blazers,Utah Jazz,4-2,0.211
+1999,1998-99,Eastern Conference Semifinals,New York Knicks,Atlanta Hawks,4-0,0.408
+1999,1998-99,Eastern Conference Semifinals,Indiana Pacers,Philadelphia 76ers,4-0,0.812
+1999,1998-99,Western Conference Finals,San Antonio Spurs,Portland Trail Blazers,4-0,0.664
+1999,1998-99,Eastern Conference Finals,New York Knicks,Indiana Pacers,4-2,0.235
+1999,1998-99,Finals,San Antonio Spurs,New York Knicks,4-1,0.73
+2000,1999-00,Western Conference First Round,Utah Jazz,Seattle SuperSonics,3-2,0.713
+2000,1999-00,Western Conference First Round,Portland Trail Blazers,Minnesota Timberwolves,3-1,0.857
+2000,1999-00,Western Conference First Round,Phoenix Suns,San Antonio Spurs,3-1,0.358
+2000,1999-00,Western Conference First Round,Los Angeles Lakers,Sacramento Kings,3-2,0.54
+2000,1999-00,Eastern Conference First Round,Philadelphia 76ers,Charlotte Hornets,3-1,0.59
+2000,1999-00,Eastern Conference First Round,New York Knicks,Toronto Raptors,3-0,0.335
+2000,1999-00,Eastern Conference First Round,Miami Heat,Detroit Pistons,3-0,0.572
+2000,1999-00,Eastern Conference First Round,Indiana Pacers,Milwaukee Bucks,3-2,0.518
+2000,1999-00,Western Conference Semifinals,Portland Trail Blazers,Utah Jazz,4-1,0.633
+2000,1999-00,Western Conference Semifinals,Los Angeles Lakers,Phoenix Suns,4-1,0.585
+2000,1999-00,Eastern Conference Semifinals,New York Knicks,Miami Heat,4-3,0.279
+2000,1999-00,Eastern Conference Semifinals,Indiana Pacers,Philadelphia 76ers,4-2,0.537
+2000,1999-00,Western Conference Finals,Los Angeles Lakers,Portland Trail Blazers,4-3,0.374
+2000,1999-00,Eastern Conference Finals,Indiana Pacers,New York Knicks,4-2,0.671
+2000,1999-00,Finals,Los Angeles Lakers,Indiana Pacers,4-2,0.641
+2001,2000-01,Western Conference First Round,San Antonio Spurs,Minnesota Timberwolves,3-1,0.646
+2001,2000-01,Western Conference First Round,Sacramento Kings,Phoenix Suns,3-1,0.496
+2001,2000-01,Western Conference First Round,Los Angeles Lakers,Portland Trail Blazers,3-0,0.571
+2001,2000-01,Western Conference First Round,Dallas Mavericks,Utah Jazz,3-2,0.418
+2001,2000-01,Eastern Conference First Round,Toronto Raptors,New York Knicks,3-2,0.296
+2001,2000-01,Eastern Conference First Round,Philadelphia 76ers,Indiana Pacers,3-1,0.661
+2001,2000-01,Eastern Conference First Round,Milwaukee Bucks,Orlando Magic,3-1,0.498
+2001,2000-01,Eastern Conference First Round,Charlotte Hornets,Miami Heat,3-0,0.397
+2001,2000-01,Western Conference Semifinals,San Antonio Spurs,Dallas Mavericks,4-1,0.795
+2001,2000-01,Western Conference Semifinals,Los Angeles Lakers,Sacramento Kings,4-0,0.595
+2001,2000-01,Eastern Conference Semifinals,Philadelphia 76ers,Toronto Raptors,4-3,0.736
+2001,2000-01,Eastern Conference Semifinals,Milwaukee Bucks,Charlotte Hornets,4-3,0.59
+2001,2000-01,Western Conference Finals,Los Angeles Lakers,San Antonio Spurs,4-0,0.442
+2001,2000-01,Eastern Conference Finals,Philadelphia 76ers,Milwaukee Bucks,4-3,0.525
+2001,2000-01,Finals,Los Angeles Lakers,Philadelphia 76ers,4-1,0.756
+2002,2001-02,Western Conference First Round,San Antonio Spurs,Seattle SuperSonics,3-2,0.854
+2002,2001-02,Western Conference First Round,Sacramento Kings,Utah Jazz,3-1,0.645
+2002,2001-02,Western Conference First Round,Los Angeles Lakers,Portland Trail Blazers,3-0,0.585
+2002,2001-02,Western Conference First Round,Dallas Mavericks,Minnesota Timberwolves,3-0,0.684
+2002,2001-02,Eastern Conference First Round,New Jersey Nets,Indiana Pacers,3-2,0.584
+2002,2001-02,Eastern Conference First Round,Detroit Pistons,Toronto Raptors,3-2,0.41
+2002,2001-02,Eastern Conference First Round,Charlotte Hornets,Orlando Magic,3-1,0.466
+2002,2001-02,Eastern Conference First Round,Boston Celtics,Philadelphia 76ers,3-2,0.444
+2002,2001-02,Western Conference Semifinals,Sacramento Kings,Dallas Mavericks,4-1,0.611
+2002,2001-02,Western Conference Semifinals,Los Angeles Lakers,San Antonio Spurs,4-1,0.504
+2002,2001-02,Eastern Conference Semifinals,New Jersey Nets,Charlotte Hornets,4-1,0.252
+2002,2001-02,Eastern Conference Semifinals,Boston Celtics,Detroit Pistons,4-1,0.522
+2002,2001-02,Western Conference Finals,Los Angeles Lakers,Sacramento Kings,4-3,0.507
+2002,2001-02,Eastern Conference Finals,New Jersey Nets,Boston Celtics,4-2,0.327
+2002,2001-02,Finals,Los Angeles Lakers,New Jersey Nets,4-0,0.928
+2003,2002-03,Western Conference First Round,San Antonio Spurs,Phoenix Suns,4-2,0.802
+2003,2002-03,Western Conference First Round,Sacramento Kings,Utah Jazz,4-1,0.782
+2003,2002-03,Western Conference First Round,Los Angeles Lakers,Minnesota Timberwolves,4-2,0.804
+2003,2002-03,Western Conference First Round,Dallas Mavericks,Portland Trail Blazers,4-3,0.744
+2003,2002-03,Eastern Conference First Round,Philadelphia 76ers,New Orleans Hornets,4-2,0.706
+2003,2002-03,Eastern Conference First Round,New Jersey Nets,Milwaukee Bucks,4-2,0.756
+2003,2002-03,Eastern Conference First Round,Detroit Pistons,Orlando Magic,4-3,0.646
+2003,2002-03,Eastern Conference First Round,Boston Celtics,Indiana Pacers,4-2,0.507
+2003,2002-03,Western Conference Semifinals,San Antonio Spurs,Los Angeles Lakers,4-2,0.336
+2003,2002-03,Western Conference Semifinals,Dallas Mavericks,Sacramento Kings,4-3,0.586
+2003,2002-03,Eastern Conference Semifinals,New Jersey Nets,Boston Celtics,4-0,0.756
+2003,2002-03,Eastern Conference Semifinals,Detroit Pistons,Philadelphia 76ers,4-2,0.625
+2003,2002-03,Western Conference Finals,San Antonio Spurs,Dallas Mavericks,4-2,0.373
+2003,2002-03,Eastern Conference Finals,New Jersey Nets,Detroit Pistons,4-0,0.581
+2003,2002-03,Finals,San Antonio Spurs,New Jersey Nets,4-2,0.47
+2004,2003-04,Western Conference First Round,San Antonio Spurs,Memphis Grizzlies,4-0,0.772
+2004,2003-04,Western Conference First Round,Sacramento Kings,Dallas Mavericks,4-1,0.591
+2004,2003-04,Western Conference First Round,Minnesota Timberwolves,Denver Nuggets,4-1,0.754
+2004,2003-04,Western Conference First Round,Los Angeles Lakers,Houston Rockets,4-1,0.811
+2004,2003-04,Eastern Conference First Round,New Jersey Nets,New York Knicks,4-0,0.898
+2004,2003-04,Eastern Conference First Round,Miami Heat,New Orleans Hornets,4-3,0.365
+2004,2003-04,Eastern Conference First Round,Indiana Pacers,Boston Celtics,4-0,0.849
+2004,2003-04,Eastern Conference First Round,Detroit Pistons,Milwaukee Bucks,4-1,0.954
+2004,2003-04,Western Conference Semifinals,Minnesota Timberwolves,Sacramento Kings,4-3,0.332
+2004,2003-04,Western Conference Semifinals,Los Angeles Lakers,San Antonio Spurs,4-2,0.418
+2004,2003-04,Eastern Conference Semifinals,Indiana Pacers,Miami Heat,4-2,0.759
+2004,2003-04,Eastern Conference Semifinals,Detroit Pistons,New Jersey Nets,4-3,0.46
+2004,2003-04,Western Conference Finals,Los Angeles Lakers,Minnesota Timberwolves,4-2,0.658
+2004,2003-04,Eastern Conference Finals,Detroit Pistons,Indiana Pacers,4-2,0.532
+2004,2003-04,Finals,Detroit Pistons,Los Angeles Lakers,4-1,0.286
+2005,2004-05,Western Conference First Round,Seattle SuperSonics,Sacramento Kings,4-1,0.247
+2005,2004-05,Western Conference First Round,San Antonio Spurs,Denver Nuggets,4-1,0.771
+2005,2004-05,Western Conference First Round,Phoenix Suns,Memphis Grizzlies,4-0,0.647
+2005,2004-05,Western Conference First Round,Dallas Mavericks,Houston Rockets,4-3,0.543
+2005,2004-05,Eastern Conference First Round,Washington Wizards,Chicago Bulls,4-2,0.766
+2005,2004-05,Eastern Conference First Round,Miami Heat,New Jersey Nets,4-0,0.883
+2005,2004-05,Eastern Conference First Round,Indiana Pacers,Boston Celtics,4-3,0.504
+2005,2004-05,Eastern Conference First Round,Detroit Pistons,Philadelphia 76ers,4-1,0.938
+2005,2004-05,Western Conference Semifinals,San Antonio Spurs,Seattle SuperSonics,4-2,0.917
+2005,2004-05,Western Conference Semifinals,Phoenix Suns,Dallas Mavericks,4-2,0.406
+2005,2004-05,Eastern Conference Semifinals,Miami Heat,Washington Wizards,4-0,0.945
+2005,2004-05,Eastern Conference Semifinals,Detroit Pistons,Indiana Pacers,4-2,0.728
+2005,2004-05,Western Conference Finals,San Antonio Spurs,Phoenix Suns,4-1,0.754
+2005,2004-05,Eastern Conference Finals,Detroit Pistons,Miami Heat,4-3,0.455
+2005,2004-05,Finals,San Antonio Spurs,Detroit Pistons,4-3,0.669
+2006,2005-06,Western Conference First Round,San Antonio Spurs,Sacramento Kings,4-2,0.761
+2006,2005-06,Western Conference First Round,Phoenix Suns,Los Angeles Lakers,4-3,0.817
+2006,2005-06,Western Conference First Round,Los Angeles Clippers,Denver Nuggets,4-1,0.373
+2006,2005-06,Western Conference First Round,Dallas Mavericks,Memphis Grizzlies,4-0,0.542
+2006,2005-06,Eastern Conference First Round,New Jersey Nets,Indiana Pacers,4-2,0.489
+2006,2005-06,Eastern Conference First Round,Miami Heat,Chicago Bulls,4-2,0.649
+2006,2005-06,Eastern Conference First Round,Detroit Pistons,Milwaukee Bucks,4-1,0.912
+2006,2005-06,Eastern Conference First Round,Cleveland Cavaliers,Washington Wizards,4-2,0.745
+2006,2005-06,Western Conference Semifinals,Phoenix Suns,Los Angeles Clippers,4-3,0.807
+2006,2005-06,Western Conference Semifinals,Dallas Mavericks,San Antonio Spurs,4-3,0.319
+2006,2005-06,Eastern Conference Semifinals,Miami Heat,New Jersey Nets,4-1,0.578
+2006,2005-06,Eastern Conference Semifinals,Detroit Pistons,Cleveland Cavaliers,4-3,0.615
+2006,2005-06,Western Conference Finals,Dallas Mavericks,Phoenix Suns,4-2,0.582
+2006,2005-06,Eastern Conference Finals,Miami Heat,Detroit Pistons,4-2,0.329
+2006,2005-06,Finals,Miami Heat,Dallas Mavericks,4-2,0.396
+2007,2006-07,Western Conference First Round,Utah Jazz,Houston Rockets,4-3,0.349
+2007,2006-07,Western Conference First Round,San Antonio Spurs,Denver Nuggets,4-1,0.881
+2007,2006-07,Western Conference First Round,Phoenix Suns,Los Angeles Lakers,4-1,0.841
+2007,2006-07,Western Conference First Round,Golden State Warriors,Dallas Mavericks,4-2,0.072
+2007,2006-07,Eastern Conference First Round,New Jersey Nets,Toronto Raptors,4-2,0.638
+2007,2006-07,Eastern Conference First Round,Detroit Pistons,Orlando Magic,4-0,0.776
+2007,2006-07,Eastern Conference First Round,Cleveland Cavaliers,Washington Wizards,4-0,0.787
+2007,2006-07,Eastern Conference First Round,Chicago Bulls,Miami Heat,4-0,0.602
+2007,2006-07,Western Conference Semifinals,Utah Jazz,Golden State Warriors,4-1,0.662
+2007,2006-07,Western Conference Semifinals,San Antonio Spurs,Phoenix Suns,4-2,0.295
+2007,2006-07,Eastern Conference Semifinals,Detroit Pistons,Chicago Bulls,4-2,0.542
+2007,2006-07,Eastern Conference Semifinals,Cleveland Cavaliers,New Jersey Nets,4-2,0.787
+2007,2006-07,Western Conference Finals,San Antonio Spurs,Utah Jazz,4-1,0.786
+2007,2006-07,Eastern Conference Finals,Cleveland Cavaliers,Detroit Pistons,4-2,0.473
+2007,2006-07,Finals,San Antonio Spurs,Cleveland Cavaliers,4-0,0.611
+2008,2007-08,Western Conference First Round,Utah Jazz,Houston Rockets,4-2,0.473
+2008,2007-08,Western Conference First Round,San Antonio Spurs,Phoenix Suns,4-1,0.556
+2008,2007-08,Western Conference First Round,New Orleans Hornets,Dallas Mavericks,4-1,0.314
+2008,2007-08,Western Conference First Round,Los Angeles Lakers,Denver Nuggets,4-0,0.675
+2008,2007-08,Eastern Conference First Round,Orlando Magic,Toronto Raptors,4-1,0.649
+2008,2007-08,Eastern Conference First Round,Detroit Pistons,Philadelphia 76ers,4-2,0.733
+2008,2007-08,Eastern Conference First Round,Cleveland Cavaliers,Washington Wizards,4-2,0.956
+2008,2007-08,Eastern Conference First Round,Boston Celtics,Atlanta Hawks,4-3,0.836
+2008,2007-08,Western Conference Semifinals,San Antonio Spurs,New Orleans Hornets,4-3,0.812
+2008,2007-08,Western Conference Semifinals,Los Angeles Lakers,Utah Jazz,4-2,0.474
+2008,2007-08,Eastern Conference Semifinals,Detroit Pistons,Orlando Magic,4-1,0.396
+2008,2007-08,Eastern Conference Semifinals,Boston Celtics,Cleveland Cavaliers,4-3,0.559
+2008,2007-08,Western Conference Finals,Los Angeles Lakers,San Antonio Spurs,4-1,0.288
+2008,2007-08,Eastern Conference Finals,Boston Celtics,Detroit Pistons,4-2,0.768
+2008,2007-08,Finals,Boston Celtics,Los Angeles Lakers,4-2,0.599
+2009,2008-09,Western Conference First Round,Los Angeles Lakers,Utah Jazz,4-1,0.587
+2009,2008-09,Western Conference First Round,Houston Rockets,Portland Trail Blazers,4-2,0.939
+2009,2008-09,Western Conference First Round,Denver Nuggets,New Orleans Hornets,4-1,0.176
+2009,2008-09,Western Conference First Round,Dallas Mavericks,San Antonio Spurs,4-1,0.548
+2009,2008-09,Eastern Conference First Round,Orlando Magic,Philadelphia 76ers,4-2,0.598
+2009,2008-09,Eastern Conference First Round,Cleveland Cavaliers,Detroit Pistons,4-0,0.497
+2009,2008-09,Eastern Conference First Round,Boston Celtics,Chicago Bulls,4-3,0.922
+2009,2008-09,Eastern Conference First Round,Atlanta Hawks,Miami Heat,4-3,0.638
+2009,2008-09,Western Conference Semifinals,Los Angeles Lakers,Houston Rockets,4-3,0.599
+2009,2008-09,Western Conference Semifinals,Denver Nuggets,Dallas Mavericks,4-1,0.214
+2009,2008-09,Eastern Conference Semifinals,Orlando Magic,Boston Celtics,4-3,0.197
+2009,2008-09,Eastern Conference Semifinals,Cleveland Cavaliers,Atlanta Hawks,4-0,0.8
+2009,2008-09,Western Conference Finals,Los Angeles Lakers,Denver Nuggets,4-2,0.888
+2009,2008-09,Eastern Conference Finals,Orlando Magic,Cleveland Cavaliers,4-2,0.391
+2009,2008-09,Finals,Los Angeles Lakers,Orlando Magic,4-1,0.801
+2010,2009-10,Western Conference First Round,Utah Jazz,Denver Nuggets,4-2,0.645
+2010,2009-10,Western Conference First Round,San Antonio Spurs,Dallas Mavericks,4-2,0.56
+2010,2009-10,Western Conference First Round,Phoenix Suns,Portland Trail Blazers,4-2,0.639
+2010,2009-10,Western Conference First Round,Los Angeles Lakers,Oklahoma City Thunder,4-2,0.913
+2010,2009-10,Eastern Conference First Round,Orlando Magic,Charlotte Bobcats,4-0,0.846
+2010,2009-10,Eastern Conference First Round,Cleveland Cavaliers,Chicago Bulls,4-1,0.902
+2010,2009-10,Eastern Conference First Round,Boston Celtics,Miami Heat,4-1,0.948
+2010,2009-10,Eastern Conference First Round,Atlanta Hawks,Milwaukee Bucks,4-3,0.909
+2010,2009-10,Western Conference Semifinals,Phoenix Suns,San Antonio Spurs,4-0,0.314
+2010,2009-10,Western Conference Semifinals,Los Angeles Lakers,Utah Jazz,4-0,0.634
+2010,2009-10,Eastern Conference Semifinals,Orlando Magic,Atlanta Hawks,4-0,0.739
+2010,2009-10,Eastern Conference Semifinals,Boston Celtics,Cleveland Cavaliers,4-2,0.546
+2010,2009-10,Western Conference Finals,Los Angeles Lakers,Phoenix Suns,4-2,0.762
+2010,2009-10,Eastern Conference Finals,Boston Celtics,Orlando Magic,4-2,0.577
+2010,2009-10,Finals,Los Angeles Lakers,Boston Celtics,4-3,0.411
+2011,2010-11,Western Conference First Round,Oklahoma City Thunder,Denver Nuggets,4-1,0.553
+2011,2010-11,Western Conference First Round,Memphis Grizzlies,San Antonio Spurs,4-2,0.172
+2011,2010-11,Western Conference First Round,Los Angeles Lakers,New Orleans Hornets,4-2,0.654
+2011,2010-11,Western Conference First Round,Dallas Mavericks,Portland Trail Blazers,4-2,0.225
+2011,2010-11,Eastern Conference First Round,Miami Heat,Philadelphia 76ers,4-1,0.953
+2011,2010-11,Eastern Conference First Round,Chicago Bulls,Indiana Pacers,4-1,0.623
+2011,2010-11,Eastern Conference First Round,Boston Celtics,New York Knicks,4-0,0.666
+2011,2010-11,Eastern Conference First Round,Atlanta Hawks,Orlando Magic,4-2,0.358
+2011,2010-11,Western Conference Semifinals,Oklahoma City Thunder,Memphis Grizzlies,4-3,0.803
+2011,2010-11,Western Conference Semifinals,Dallas Mavericks,Los Angeles Lakers,4-0,0.231
+2011,2010-11,Eastern Conference Semifinals,Miami Heat,Boston Celtics,4-1,0.727
+2011,2010-11,Eastern Conference Semifinals,Chicago Bulls,Atlanta Hawks,4-2,0.41
+2011,2010-11,Western Conference Finals,Dallas Mavericks,Oklahoma City Thunder,4-1,0.276
+2011,2010-11,Eastern Conference Finals,Miami Heat,Chicago Bulls,4-1,0.825
+2011,2010-11,Finals,Dallas Mavericks,Miami Heat,4-2,0.103
+2012,2011-12,Western Conference First Round,San Antonio Spurs,Utah Jazz,4-0,0.83
+2012,2011-12,Western Conference First Round,Oklahoma City Thunder,Dallas Mavericks,4-0,0.626
+2012,2011-12,Western Conference First Round,Los Angeles Lakers,Denver Nuggets,4-3,0.796
+2012,2011-12,Western Conference First Round,Los Angeles Clippers,Memphis Grizzlies,4-3,0.495
+2012,2011-12,Eastern Conference First Round,Philadelphia 76ers,Chicago Bulls,4-2,0.313
+2012,2011-12,Eastern Conference First Round,Miami Heat,New York Knicks,4-1,0.685
+2012,2011-12,Eastern Conference First Round,Indiana Pacers,Orlando Magic,4-1,0.214
+2012,2011-12,Eastern Conference First Round,Boston Celtics,Atlanta Hawks,4-2,0.556
+2012,2011-12,Western Conference Semifinals,San Antonio Spurs,Los Angeles Clippers,4-0,0.485
+2012,2011-12,Western Conference Semifinals,Oklahoma City Thunder,Los Angeles Lakers,4-1,0.557
+2012,2011-12,Eastern Conference Semifinals,Miami Heat,Indiana Pacers,4-2,0.883
+2012,2011-12,Eastern Conference Semifinals,Boston Celtics,Philadelphia 76ers,4-3,0.573
+2012,2011-12,Western Conference Finals,Oklahoma City Thunder,San Antonio Spurs,4-2,0.696
+2012,2011-12,Eastern Conference Finals,Miami Heat,Boston Celtics,4-3,0.763
+2012,2011-12,Finals,Miami Heat,Oklahoma City Thunder,4-1,0.512
+2013,2012-13,Western Conference First Round,San Antonio Spurs,Los Angeles Lakers,4-0,0.556
+2013,2012-13,Western Conference First Round,Oklahoma City Thunder,Houston Rockets,4-2,0.855
+2013,2012-13,Western Conference First Round,Memphis Grizzlies,Los Angeles Clippers,4-2,0.463
+2013,2012-13,Western Conference First Round,Golden State Warriors,Denver Nuggets,4-2,0.252
+2013,2012-13,Eastern Conference First Round,New York Knicks,Boston Celtics,4-2,0.728
+2013,2012-13,Eastern Conference First Round,Miami Heat,Milwaukee Bucks,4-0,0.864
+2013,2012-13,Eastern Conference First Round,Indiana Pacers,Atlanta Hawks,4-2,0.393
+2013,2012-13,Eastern Conference First Round,Chicago Bulls,Brooklyn Nets,4-3,0.732
+2013,2012-13,Western Conference Semifinals,San Antonio Spurs,Golden State Warriors,4-2,0.875
+2013,2012-13,Western Conference Semifinals,Memphis Grizzlies,Oklahoma City Thunder,4-1,0.218
+2013,2012-13,Eastern Conference Semifinals,Miami Heat,Chicago Bulls,4-1,0.807
+2013,2012-13,Eastern Conference Semifinals,Indiana Pacers,New York Knicks,4-2,0.362
+2013,2012-13,Western Conference Finals,San Antonio Spurs,Memphis Grizzlies,4-0,0.693
+2013,2012-13,Eastern Conference Finals,Miami Heat,Indiana Pacers,4-3,0.852
+2013,2012-13,Finals,Miami Heat,San Antonio Spurs,4-3,0.658
+2014,2013-14,Western Conference First Round,San Antonio Spurs,Dallas Mavericks,4-3,0.761
+2014,2013-14,Western Conference First Round,Portland Trail Blazers,Houston Rockets,4-2,0.373
+2014,2013-14,Western Conference First Round,Oklahoma City Thunder,Memphis Grizzlies,4-3,0.823
+2014,2013-14,Western Conference First Round,Los Angeles Clippers,Golden State Warriors,4-3,0.78
+2014,2013-14,Eastern Conference First Round,Washington Wizards,Chicago Bulls,4-1,0.444
+2014,2013-14,Eastern Conference First Round,Miami Heat,Charlotte Bobcats,4-0,0.974
+2014,2013-14,Eastern Conference First Round,Indiana Pacers,Atlanta Hawks,4-3,0.567
+2014,2013-14,Eastern Conference First Round,Brooklyn Nets,Toronto Raptors,4-3,0.562
+2014,2013-14,Western Conference Semifinals,San Antonio Spurs,Portland Trail Blazers,4-1,0.785
+2014,2013-14,Western Conference Semifinals,Oklahoma City Thunder,Los Angeles Clippers,4-2,0.611
+2014,2013-14,Eastern Conference Semifinals,Miami Heat,Brooklyn Nets,4-1,0.839
+2014,2013-14,Eastern Conference Semifinals,Indiana Pacers,Washington Wizards,4-2,0.714
+2014,2013-14,Western Conference Finals,San Antonio Spurs,Oklahoma City Thunder,4-2,0.528
+2014,2013-14,Eastern Conference Finals,Miami Heat,Indiana Pacers,4-2,0.684
+2014,2013-14,Finals,San Antonio Spurs,Miami Heat,4-1,0.523
+2015,2014-15,Western Conference First Round,Memphis Grizzlies,Portland Trail Blazers,4-1,0.515
+2015,2014-15,Western Conference First Round,Los Angeles Clippers,San Antonio Spurs,4-3,0.492
+2015,2014-15,Western Conference First Round,Houston Rockets,Dallas Mavericks,4-1,0.71
+2015,2014-15,Western Conference First Round,Golden State Warriors,New Orleans Pelicans,4-0,0.793
+2015,2014-15,Eastern Conference First Round,Washington Wizards,Toronto Raptors,4-0,0.255
+2015,2014-15,Eastern Conference First Round,Cleveland Cavaliers,Boston Celtics,4-0,0.988
+2015,2014-15,Eastern Conference First Round,Chicago Bulls,Milwaukee Bucks,4-2,0.821
+2015,2014-15,Eastern Conference First Round,Atlanta Hawks,Brooklyn Nets,4-2,0.652
+2015,2014-15,Western Conference Semifinals,Houston Rockets,Los Angeles Clippers,4-3,0.394
+2015,2014-15,Western Conference Semifinals,Golden State Warriors,Memphis Grizzlies,4-2,0.677
+2015,2014-15,Eastern Conference Semifinals,Cleveland Cavaliers,Chicago Bulls,4-2,0.854
+2015,2014-15,Eastern Conference Semifinals,Atlanta Hawks,Washington Wizards,4-2,0.572
+2015,2014-15,Western Conference Finals,Golden State Warriors,Houston Rockets,4-1,0.564
+2015,2014-15,Eastern Conference Finals,Cleveland Cavaliers,Atlanta Hawks,4-0,0.831
+2015,2014-15,Finals,Golden State Warriors,Cleveland Cavaliers,4-2,0.405
+2016,2015-16,Western Conference First Round,San Antonio Spurs,Memphis Grizzlies,4-0,0.795
+2016,2015-16,Western Conference First Round,Portland Trail Blazers,Los Angeles Clippers,4-2,0.092
+2016,2015-16,Western Conference First Round,Oklahoma City Thunder,Dallas Mavericks,4-1,0.755
+2016,2015-16,Western Conference First Round,Golden State Warriors,Houston Rockets,4-1,0.74
+2016,2015-16,Eastern Conference First Round,Toronto Raptors,Indiana Pacers,4-3,0.763
+2016,2015-16,Eastern Conference First Round,Miami Heat,Charlotte Hornets,4-3,0.539
+2016,2015-16,Eastern Conference First Round,Cleveland Cavaliers,Detroit Pistons,4-0,0.897
+2016,2015-16,Eastern Conference First Round,Atlanta Hawks,Boston Celtics,4-2,0.697
+2016,2015-16,Western Conference Semifinals,Oklahoma City Thunder,San Antonio Spurs,4-2,0.434
+2016,2015-16,Western Conference Semifinals,Golden State Warriors,Portland Trail Blazers,4-1,0.97
+2016,2015-16,Eastern Conference Semifinals,Toronto Raptors,Miami Heat,4-3,0.6
+2016,2015-16,Eastern Conference Semifinals,Cleveland Cavaliers,Atlanta Hawks,4-0,0.643
+2016,2015-16,Western Conference Finals,Golden State Warriors,Oklahoma City Thunder,4-3,0.724
+2016,2015-16,Eastern Conference Finals,Cleveland Cavaliers,Toronto Raptors,4-2,0.767
+2016,2015-16,Finals,Cleveland Cavaliers,Golden State Warriors,4-3,0.327
+2017,2016-17,Western Conference First Round,Utah Jazz,Los Angeles Clippers,4-3,0.584
+2017,2016-17,Western Conference First Round,San Antonio Spurs,Memphis Grizzlies,4-2,0.872
+2017,2016-17,Western Conference First Round,Houston Rockets,Oklahoma City Thunder,4-1,0.481
+2017,2016-17,Western Conference First Round,Golden State Warriors,Portland Trail Blazers,4-0,0.815
+2017,2016-17,Eastern Conference First Round,Washington Wizards,Atlanta Hawks,4-2,0.479
+2017,2016-17,Eastern Conference First Round,Toronto Raptors,Milwaukee Bucks,4-2,0.7
+2017,2016-17,Eastern Conference First Round,Cleveland Cavaliers,Indiana Pacers,4-0,0.852
+2017,2016-17,Eastern Conference First Round,Boston Celtics,Chicago Bulls,4-2,0.697
+2017,2016-17,Western Conference Semifinals,San Antonio Spurs,Houston Rockets,4-2,0.754
+2017,2016-17,Western Conference Semifinals,Golden State Warriors,Utah Jazz,4-0,0.765
+2017,2016-17,Eastern Conference Semifinals,Cleveland Cavaliers,Toronto Raptors,4-0,0.72
+2017,2016-17,Eastern Conference Semifinals,Boston Celtics,Washington Wizards,4-3,0.783
+2017,2016-17,Western Conference Finals,Golden State Warriors,San Antonio Spurs,4-0,0.614
+2017,2016-17,Eastern Conference Finals,Cleveland Cavaliers,Boston Celtics,4-1,0.551
+2017,2016-17,Finals,Golden State Warriors,Cleveland Cavaliers,4-1,0.695
+2018,2017-18,Western Conference First Round,Utah Jazz,Oklahoma City Thunder,4-2,0.243
+2018,2017-18,Western Conference First Round,New Orleans Pelicans,Portland Trail Blazers,4-0,0.699
+2018,2017-18,Western Conference First Round,Houston Rockets,Minnesota Timberwolves,4-1,0.772
+2018,2017-18,Western Conference First Round,Golden State Warriors,San Antonio Spurs,4-1,0.873
+2018,2017-18,Eastern Conference First Round,Toronto Raptors,Washington Wizards,4-2,0.564
+2018,2017-18,Eastern Conference First Round,Philadelphia 76ers,Miami Heat,4-1,0.522
+2018,2017-18,Eastern Conference First Round,Cleveland Cavaliers,Indiana Pacers,4-3,0.912
+2018,2017-18,Eastern Conference First Round,Boston Celtics,Milwaukee Bucks,4-3,0.124
+2018,2017-18,Western Conference Semifinals,Houston Rockets,Utah Jazz,4-1,0.837
+2018,2017-18,Western Conference Semifinals,Golden State Warriors,New Orleans Pelicans,4-1,0.821
+2018,2017-18,Eastern Conference Semifinals,Cleveland Cavaliers,Toronto Raptors,4-0,0.648
+2018,2017-18,Eastern Conference Semifinals,Boston Celtics,Philadelphia 76ers,4-1,0.221
+2018,2017-18,Western Conference Finals,Golden State Warriors,Houston Rockets,4-3,0.59
+2018,2017-18,Eastern Conference Finals,Cleveland Cavaliers,Boston Celtics,4-3,0.937
+2018,2017-18,Finals,Golden State Warriors,Cleveland Cavaliers,4-0,0.735
+2019,2018-19,Western Conference First Round,Portland Trail Blazers,Oklahoma City Thunder,4-1,0.396
+2019,2018-19,Western Conference First Round,Houston Rockets,Utah Jazz,4-1,0.446
+2019,2018-19,Western Conference First Round,Golden State Warriors,Los Angeles Clippers,4-2,0.97
+2019,2018-19,Western Conference First Round,Denver Nuggets,San Antonio Spurs,4-3,0.71
+2019,2018-19,Eastern Conference First Round,Toronto Raptors,Orlando Magic,4-1,0.937
+2019,2018-19,Eastern Conference First Round,Philadelphia 76ers,Brooklyn Nets,4-1,0.894
+2019,2018-19,Eastern Conference First Round,Milwaukee Bucks,Detroit Pistons,4-0,0.718
+2019,2018-19,Eastern Conference First Round,Boston Celtics,Indiana Pacers,4-0,0.669
+2019,2018-19,Western Conference Semifinals,Portland Trail Blazers,Denver Nuggets,4-3,0.279
+2019,2018-19,Western Conference Semifinals,Golden State Warriors,Houston Rockets,4-2,0.756
+2019,2018-19,Eastern Conference Semifinals,Toronto Raptors,Philadelphia 76ers,4-3,0.593
+2019,2018-19,Eastern Conference Semifinals,Milwaukee Bucks,Boston Celtics,4-1,0.541
+2019,2018-19,Western Conference Finals,Golden State Warriors,Portland Trail Blazers,4-0,0.876
+2019,2018-19,Eastern Conference Finals,Toronto Raptors,Milwaukee Bucks,4-2,0.673
+2019,2018-19,Finals,Toronto Raptors,Golden State Warriors,4-2,0.396
+2020,2019-20,Western Conference First Round,Los Angeles Lakers,Portland Trail Blazers,4-1,0.907
+2020,2019-20,Western Conference First Round,Los Angeles Clippers,Dallas Mavericks,4-2,0.7
+2020,2019-20,Western Conference First Round,Houston Rockets,Oklahoma City Thunder,4-3,0.736
+2020,2019-20,Western Conference First Round,Denver Nuggets,Utah Jazz,4-3,0.545
+2020,2019-20,Eastern Conference First Round,Toronto Raptors,Brooklyn Nets,4-0,0.59
+2020,2019-20,Eastern Conference First Round,Milwaukee Bucks,Orlando Magic,4-1,0.715
+2020,2019-20,Eastern Conference First Round,Miami Heat,Indiana Pacers,4-0,0.396
+2020,2019-20,Eastern Conference First Round,Boston Celtics,Philadelphia 76ers,4-0,0.304
+2020,2019-20,Western Conference Semifinals,Los Angeles Lakers,Houston Rockets,4-1,0.599
+2020,2019-20,Western Conference Semifinals,Denver Nuggets,Los Angeles Clippers,4-3,0.493
+2020,2019-20,Eastern Conference Semifinals,Miami Heat,Milwaukee Bucks,4-1,0.144
+2020,2019-20,Eastern Conference Semifinals,Boston Celtics,Toronto Raptors,4-3,0.505
+2020,2019-20,Western Conference Finals,Los Angeles Lakers,Denver Nuggets,4-1,0.59
+2020,2019-20,Eastern Conference Finals,Miami Heat,Boston Celtics,4-2,0.286
+2020,2019-20,Finals,Los Angeles Lakers,Miami Heat,4-2,0.89
+2021,2020-21,Western Conference First Round,Utah Jazz,Memphis Grizzlies,4-1,0.68
+2021,2020-21,Western Conference First Round,Phoenix Suns,Los Angeles Lakers,4-2,0.466
+2021,2020-21,Western Conference First Round,Los Angeles Clippers,Dallas Mavericks,4-3,0.561
+2021,2020-21,Western Conference First Round,Denver Nuggets,Portland Trail Blazers,4-2,0.506
+2021,2020-21,Eastern Conference First Round,Philadelphia 76ers,Washington Wizards,4-1,0.859
+2021,2020-21,Eastern Conference First Round,Milwaukee Bucks,Miami Heat,4-0,0.735
+2021,2020-21,Eastern Conference First Round,Brooklyn Nets,Boston Celtics,4-1,0.607
+2021,2020-21,Eastern Conference First Round,Atlanta Hawks,New York Knicks,4-1,0.611
+2021,2020-21,Western Conference Semifinals,Phoenix Suns,Denver Nuggets,4-0,0.548
+2021,2020-21,Western Conference Semifinals,Los Angeles Clippers,Utah Jazz,4-2,0.556
+2021,2020-21,Eastern Conference Semifinals,Milwaukee Bucks,Brooklyn Nets,4-3,0.568
+2021,2020-21,Eastern Conference Semifinals,Atlanta Hawks,Philadelphia 76ers,4-3,0.175
+2021,2020-21,Western Conference Finals,Phoenix Suns,Los Angeles Clippers,4-2,0.425
+2021,2020-21,Eastern Conference Finals,Milwaukee Bucks,Atlanta Hawks,4-2,0.892
+2021,2020-21,Finals,Milwaukee Bucks,Phoenix Suns,4-2,0.621
+2022,2021-22,Western Conference First Round,Phoenix Suns,New Orleans Pelicans,4-2,0.877
+2022,2021-22,Western Conference First Round,Memphis Grizzlies,Minnesota Timberwolves,4-2,0.65
+2022,2021-22,Western Conference First Round,Golden State Warriors,Denver Nuggets,4-1,0.549
+2022,2021-22,Western Conference First Round,Dallas Mavericks,Utah Jazz,4-2,0.447
+2022,2021-22,Eastern Conference First Round,Philadelphia 76ers,Toronto Raptors,4-2,0.89
+2022,2021-22,Eastern Conference First Round,Milwaukee Bucks,Chicago Bulls,4-1,0.742
+2022,2021-22,Eastern Conference First Round,Miami Heat,Atlanta Hawks,4-1,0.461
+2022,2021-22,Eastern Conference First Round,Boston Celtics,Brooklyn Nets,4-0,0.644
+2022,2021-22,Western Conference Semifinals,Golden State Warriors,Memphis Grizzlies,4-2,0.576
+2022,2021-22,Western Conference Semifinals,Dallas Mavericks,Phoenix Suns,4-3,0.374
+2022,2021-22,Eastern Conference Semifinals,Miami Heat,Philadelphia 76ers,4-2,0.31
+2022,2021-22,Eastern Conference Semifinals,Boston Celtics,Milwaukee Bucks,4-3,0.522
+2022,2021-22,Western Conference Finals,Golden State Warriors,Dallas Mavericks,4-1,0.51
+2022,2021-22,Eastern Conference Finals,Boston Celtics,Miami Heat,4-3,0.621
+2022,2021-22,Finals,Golden State Warriors,Boston Celtics,4-2,0.406
+2023,2022-23,Western Conference First Round,Phoenix Suns,Los Angeles Clippers,4-1,0.631
+2023,2022-23,Western Conference First Round,Los Angeles Lakers,Memphis Grizzlies,4-2,0.245
+2023,2022-23,Western Conference First Round,Golden State Warriors,Sacramento Kings,4-3,0.844
+2023,2022-23,Western Conference First Round,Denver Nuggets,Minnesota Timberwolves,4-1,0.379
+2023,2022-23,Eastern Conference First Round,Philadelphia 76ers,Brooklyn Nets,4-0,0.7
+2023,2022-23,Eastern Conference First Round,New York Knicks,Cleveland Cavaliers,4-1,0.458
+2023,2022-23,Eastern Conference First Round,Miami Heat,Milwaukee Bucks,4-1,0.524
+2023,2022-23,Eastern Conference First Round,Boston Celtics,Atlanta Hawks,4-2,0.802
+2023,2022-23,Western Conference Semifinals,Los Angeles Lakers,Golden State Warriors,4-2,0.2
+2023,2022-23,Western Conference Semifinals,Denver Nuggets,Phoenix Suns,4-2,0.463
+2023,2022-23,Eastern Conference Semifinals,Miami Heat,New York Knicks,4-2,0.611
+2023,2022-23,Eastern Conference Semifinals,Boston Celtics,Philadelphia 76ers,4-3,0.577
+2023,2022-23,Western Conference Finals,Denver Nuggets,Los Angeles Lakers,4-0,0.699
+2023,2022-23,Eastern Conference Finals,Miami Heat,Boston Celtics,4-3,0.324
+2023,2022-23,Finals,Denver Nuggets,Miami Heat,4-1,0.355
+2024,2023-24,Western Conference First Round,Oklahoma City Thunder,New Orleans Pelicans,4-0,0.391
+2024,2023-24,Western Conference First Round,Minnesota Timberwolves,Phoenix Suns,4-0,0.642
+2024,2023-24,Western Conference First Round,Denver Nuggets,Los Angeles Lakers,4-1,0.669
+2024,2023-24,Western Conference First Round,Dallas Mavericks,Los Angeles Clippers,4-2,0.551
+2024,2023-24,Eastern Conference First Round,New York Knicks,Philadelphia 76ers,4-2,0.464
+2024,2023-24,Eastern Conference First Round,Indiana Pacers,Milwaukee Bucks,4-2,0.315
+2024,2023-24,Eastern Conference First Round,Cleveland Cavaliers,Orlando Magic,4-3,0.698
+2024,2023-24,Eastern Conference First Round,Boston Celtics,Miami Heat,4-1,0.872
+2024,2023-24,Western Conference Semifinals,Minnesota Timberwolves,Denver Nuggets,4-3,0.476
+2024,2023-24,Western Conference Semifinals,Dallas Mavericks,Oklahoma City Thunder,4-2,0.639
+2024,2023-24,Eastern Conference Semifinals,Indiana Pacers,New York Knicks,4-3,0.371
+2024,2023-24,Eastern Conference Semifinals,Boston Celtics,Cleveland Cavaliers,4-1,0.807
+2024,2023-24,Western Conference Finals,Dallas Mavericks,Minnesota Timberwolves,4-1,0.375
+2024,2023-24,Eastern Conference Finals,Boston Celtics,Indiana Pacers,4-0,0.846
+2024,2023-24,Finals,Boston Celtics,Dallas Mavericks,4-1,0.781
+2025,2024-25,Western Conference First Round,Oklahoma City Thunder,Memphis Grizzlies,4-0,0.846
+2025,2024-25,Western Conference First Round,Minnesota Timberwolves,Los Angeles Lakers,4-1,0.723
+2025,2024-25,Western Conference First Round,Golden State Warriors,Houston Rockets,4-3,0.584
+2025,2024-25,Western Conference First Round,Denver Nuggets,Los Angeles Clippers,4-3,0.68
+2025,2024-25,Eastern Conference First Round,New York Knicks,Detroit Pistons,4-2,0.888
+2025,2024-25,Eastern Conference First Round,Indiana Pacers,Milwaukee Bucks,4-1,0.495
+2025,2024-25,Eastern Conference First Round,Cleveland Cavaliers,Miami Heat,4-0,0.691
+2025,2024-25,Eastern Conference First Round,Boston Celtics,Orlando Magic,4-1,0.923
+2025,2024-25,Western Conference Semifinals,Oklahoma City Thunder,Denver Nuggets,4-3,0.797
+2025,2024-25,Western Conference Semifinals,Minnesota Timberwolves,Golden State Warriors,4-1,0.623
+2025,2024-25,Eastern Conference Semifinals,New York Knicks,Boston Celtics,4-2,0.193
+2025,2024-25,Eastern Conference Semifinals,Indiana Pacers,Cleveland Cavaliers,4-1,0.396
+2025,2024-25,Western Conference Finals,Oklahoma City Thunder,Minnesota Timberwolves,4-1,0.652
+2025,2024-25,Eastern Conference Finals,Indiana Pacers,New York Knicks,4-2,0.393
+2025,2024-25,Finals,Oklahoma City Thunder,Indiana Pacers,4-3,0.819
+2026,2025-26,Western Conference First Round,San Antonio Spurs,Portland Trail Blazers,4-1,0.707
+2026,2025-26,Western Conference First Round,Oklahoma City Thunder,Phoenix Suns,4-0,0.989
+2026,2025-26,Western Conference First Round,Minnesota Timberwolves,Denver Nuggets,4-2,0.58
+2026,2025-26,Western Conference First Round,Los Angeles Lakers,Houston Rockets,4-2,0.337
+2026,2025-26,Eastern Conference First Round,Philadelphia 76ers,Boston Celtics,4-3,0.187
+2026,2025-26,Eastern Conference First Round,New York Knicks,Atlanta Hawks,4-2,0.489
+2026,2025-26,Eastern Conference First Round,Detroit Pistons,Orlando Magic,4-3,0.379
+2026,2025-26,Eastern Conference First Round,Cleveland Cavaliers,Toronto Raptors,4-3,0.766
+2026,2025-26,Western Conference Semifinals,San Antonio Spurs,Minnesota Timberwolves,4-2,0.253
+2026,2025-26,Western Conference Semifinals,Oklahoma City Thunder,Los Angeles Lakers,4-0,0.88
+2026,2025-26,Eastern Conference Semifinals,New York Knicks,Philadelphia 76ers,4-0,0.844
+2026,2025-26,Eastern Conference Semifinals,Cleveland Cavaliers,Detroit Pistons,4-3,0.796
+2026,2025-26,Western Conference Finals,San Antonio Spurs,Oklahoma City Thunder,4-3,0.072
+2026,2025-26,Eastern Conference Finals,New York Knicks,Cleveland Cavaliers,4-0,0.336
+2026,2025-26,Finals,New York Knicks,San Antonio Spurs,4-1,0.588

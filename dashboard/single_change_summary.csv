@@ -1,0 +1,5 @@
+group,kind,all_star,events,d_wins,d_mov,d_off,d_def
+Other key player arrives,arrived,False,190,4.62,1.51,0.92,0.59
+All-Star arrives,arrived,True,19,7.71,2.52,1.5,1.02
+Other key player leaves,left,False,155,-1.87,-0.82,-0.17,-0.65
+All-Star leaves,left,True,31,-11.97,-4.65,-2.03,-2.61

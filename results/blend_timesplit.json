@@ -1,0 +1,26 @@
+{
+ "deepsets": {
+  "MAE_wins82": 5.93,
+  "RMSE_wins82": 7.39,
+  "R2_winpct": 0.629,
+  "n": 240,
+  "MAE_mov": 2.56,
+  "spearman_within_season": 0.769
+ },
+ "settransformer": {
+  "MAE_wins82": 6.2,
+  "RMSE_wins82": 7.64,
+  "R2_winpct": 0.604,
+  "n": 240,
+  "MAE_mov": 2.66,
+  "spearman_within_season": 0.757
+ },
+ "blend": {
+  "MAE_wins82": 6.01,
+  "RMSE_wins82": 7.43,
+  "R2_winpct": 0.625,
+  "n": 240,
+  "MAE_mov": 2.59,
+  "spearman_within_season": 0.768
+ }
+}

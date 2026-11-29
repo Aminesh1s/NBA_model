@@ -1,0 +1,13 @@
+network,net,test,inputs,mae_wins,rmse_wins,rank_corr,teams,vs_net1,vs_net1_se
+Network 1 (player stats),1,All seasons 1978-2026 (10-fold CV),Forecast (last season stats),5.831,7.347,0.791,1358,,
+Network 1 (player stats),1,Held-out 2019-2026,Forecast (last season stats),5.999,7.431,0.765,240,,
+Network 1 (player stats),1,Held-out 2019-2026,Same-season stats,2.51,3.152,0.951,240,,
+Network 2 (+ star network),2,All seasons 1978-2026 (10-fold CV),Forecast (last season stats),5.749,7.239,0.796,1358,-0.082,0.043
+Network 2 (+ star network),2,Held-out 2019-2026,Forecast (last season stats),5.849,7.277,0.789,240,-0.15,0.081
+Network 2 (+ star network),2,Held-out 2019-2026,Same-season stats,2.428,3.003,0.953,240,-0.081,0.045
+Network 3 (+ roster-change ratings),3,All seasons 1978-2026 (10-fold CV),Forecast (last season stats),5.75,7.255,0.8,1358,-0.081,0.045
+Network 3 (+ roster-change ratings),3,Held-out 2019-2026,Forecast (last season stats),5.798,7.223,0.78,240,-0.201,0.083
+Network 3 (+ roster-change ratings),3,Held-out 2019-2026,Same-season stats,2.505,3.132,0.953,240,-0.005,0.037
+Network 4 (+ both),4,All seasons 1978-2026 (10-fold CV),Forecast (last season stats),5.73,7.259,0.799,1358,-0.101,0.048
+Network 4 (+ both),4,Held-out 2019-2026,Forecast (last season stats),5.671,7.072,0.789,240,-0.328,0.092
+Network 4 (+ both),4,Held-out 2019-2026,Same-season stats,2.49,3.074,0.956,240,-0.02,0.046

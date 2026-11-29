@@ -1,0 +1,9 @@
+model,series,series_correct,series_logloss,brier,champion_hits,seasons,avg_prob_on_champion,playoff_rank_corr
+Margin + record only (playoff time),711,72.7,0.521,0.1742,21,49,28.5,0.653
+Linear playoff model (playoff time),711,75.0,0.51,0.1699,24,49,32.3,0.636
+Playoff network (playoff time),711,74.0,0.514,0.1715,23,49,30.0,0.628
+Playoff ensemble (playoff time),711,74.8,0.51,0.1702,24,49,31.2,0.635
+Margin + record only (preseason),711,70.5,0.57,0.1937,17,49,18.1,0.545
+Linear playoff model (preseason),711,70.2,0.559,0.1896,22,49,27.9,0.543
+Playoff network (preseason),711,71.0,0.559,0.1892,17,49,24.2,0.548
+Playoff ensemble (preseason),711,71.2,0.557,0.1886,18,49,26.1,0.548

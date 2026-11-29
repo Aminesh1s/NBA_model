@@ -1,0 +1,5 @@
+kind,all_star,events,d_wins,d_mov,d_off,d_def
+arrived,False,190,4.62,1.51,0.92,0.59
+arrived,True,19,7.71,2.52,1.5,1.02
+left,False,155,-1.87,-0.82,-0.17,-0.65
+left,True,31,-11.97,-4.65,-2.03,-2.61

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--color-fg:#222;--color-fg-muted:#666;--color-bg:#fff;--color-panel:#fafafa;--color-border-line:#ddd;--color-bad:#c00;
+--cds-gap-xs:4px;--cds-gap-sm:8px;--cds-gap-md:12px;--cds-gap-lg:16px;--cds-gap-xl:24px;--cds-pad-md:10px;--cds-pad-lg:16px;--cds-radius:8px;
+--cds-font-size-caption:12px;--cds-font-size-body:15px;--cds-font-size-heading:18px;--cds-font-size-title:28px;--cds-font-weight-medium:600;
+--cds-chart-grid:#eee;--cds-chart-axis:#bbb;--cds-chart-reference:#999;--cds-chart-muted:#ccc;--cds-text-secondary:#666;--cds-surface-popover:#fff;--cds-border:#ccc;--cds-shadow-popover:0 2px 6px rgba(0,0,0,.2)}
+body{font-family:sans-serif;padding:16px}
+.dash-skeleton{background:#eee;color:transparent}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+</head><body><div id="dash-root"></div>
+<script>
+// minimal stand-in for the dashboard runtime, for a local render test
+const errors = [];
+window.addEventListener('error', (e) => errors.push(String(e.message)));
+const files = { all_seasons: 'all_seasons.json', model_comparison: 'model_comparison.csv', network_comparison: 'network_comparison.csv',
+  single_change_summary: 'single_change_summary.csv', allstar_ranking: 'allstar_ranking.csv', forecast_2027: 'forecast_2027.csv', player_impact_2027: 'player_impact_2027.csv', playoff_odds_2027: 'playoff_odds_2027.csv', playoff_backtest: 'playoff_backtest.csv', playoff_seasons: 'playoff_seasons.csv', finals_backtest: 'finals_backtest.csv', finals_seasons: 'finals_seasons.csv', finals_today_2027: 'finals_today_2027.csv' };
+const store = {}, calcs = {}, draws = {};
+function parseCSV(t) {
+  const lines = t.trim().split(/\r?\n/); const cols = lines[0].split(',');
+  return lines.slice(1).map((l) => { const v = l.split(','); const o = {}; cols.forEach((c, i) => o[c] = v[i] === '' ? null : v[i]); return o; });
+}
+window.dash = {
+  colors: ['#2a6fdb', '#e08a1e', '#3aa76d', '#c94f7c'],
+  data(id) {
+    if (calcs[id]) { const c = calcs[id]; const ins = c.inputs.map((i) => store[i]); if (ins.some((x) => !x)) return { status: 'loading', data: null };
+      try { return { status: 'ok', data: c.fn(...ins) }; } catch (e) { errors.push('calc ' + id + ': ' + e.message); return { status: 'error', data: null }; } }
+    return store[id] ? { status: 'ok', data: store[id] } : { status: 'loading', data: [] };
+  },
+  calc(id, spec) { calcs[id] = spec; },
+  draw(name, fn) {
+    if (fn) { draws[name] = fn; return; }
+    document.querySelectorAll(`[data-draw="${name}"]`).forEach((el) => { try { draws[name](el); } catch (e) { errors.push('draw ' + name + ': ' + e.message); } });
+  },
+  onData(fn) { fn(); }, params: () => ({}), setParams() {}, setLink() {},
+};
+(async () => {
+  for (const [id, f] of Object.entries(files)) {
+    const t = await fetch(f).then((r) => r.text());
+    store[id] = f.endsWith('.json') ? JSON.parse(t).rows : parseCSV(t);
+  }
+  const html = await fetch('index.html').then((r) => r.text());
+  const root = document.getElementById('dash-root');
+  root.innerHTML = html.replace(/<script>[\s\S]*?<\/script>/g, '');
+  for (const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g)) {
+    try { new Function(m[1])(); } catch (e) { errors.push('script: ' + e.message); }
+  }
+  Object.keys(draws).forEach((n) => dash.draw(n));
+  window.testErrors = errors;
+})();
+</script></body></html>

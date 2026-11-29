@@ -1,0 +1,50 @@
+season_end,season,champion,runner_up,pick,pick_prob,champion_prob,champion_pick_rank,correct
+1978,1977-78,Washington Bullets,Seattle SuperSonics,Portland Trail Blazers,43.0,1.0,8,No
+1979,1978-79,Seattle SuperSonics,Washington Bullets,Washington Bullets,32.4,19.2,2,No
+1980,1979-80,Los Angeles Lakers,Philadelphia 76ers,Boston Celtics,47.7,22.7,2,No
+1981,1980-81,Boston Celtics,Houston Rockets,Philadelphia 76ers,23.4,22.5,2,No
+1982,1981-82,Los Angeles Lakers,Philadelphia 76ers,Boston Celtics,38.6,24.1,2,No
+1983,1982-83,Philadelphia 76ers,Los Angeles Lakers,Philadelphia 76ers,51.1,51.1,1,Yes
+1984,1983-84,Boston Celtics,Los Angeles Lakers,Boston Celtics,48.9,48.9,1,Yes
+1985,1984-85,Los Angeles Lakers,Boston Celtics,Los Angeles Lakers,39.4,39.4,1,Yes
+1986,1985-86,Boston Celtics,Houston Rockets,Boston Celtics,47.0,47.0,1,Yes
+1987,1986-87,Los Angeles Lakers,Boston Celtics,Los Angeles Lakers,55.1,55.1,1,Yes
+1988,1987-88,Los Angeles Lakers,Detroit Pistons,Los Angeles Lakers,34.7,34.7,1,Yes
+1989,1988-89,Detroit Pistons,Los Angeles Lakers,Detroit Pistons,33.3,33.3,1,Yes
+1990,1989-90,Detroit Pistons,Portland Trail Blazers,Los Angeles Lakers,30.4,21.7,2,No
+1991,1990-91,Chicago Bulls,Los Angeles Lakers,Chicago Bulls,41.0,41.0,1,Yes
+1992,1991-92,Chicago Bulls,Portland Trail Blazers,Chicago Bulls,52.2,52.2,1,Yes
+1993,1992-93,Chicago Bulls,Phoenix Suns,Phoenix Suns,31.2,14.1,3,No
+1994,1993-94,Houston Rockets,New York Knicks,Seattle SuperSonics,40.6,8.7,4,No
+1995,1994-95,Houston Rockets,Orlando Magic,Utah Jazz,23.4,0.3,11,No
+1996,1995-96,Chicago Bulls,Seattle SuperSonics,Chicago Bulls,69.9,69.9,1,Yes
+1997,1996-97,Chicago Bulls,Utah Jazz,Chicago Bulls,49.0,49.0,1,Yes
+1998,1997-98,Chicago Bulls,Utah Jazz,Chicago Bulls,27.5,27.5,1,Yes
+1999,1998-99,San Antonio Spurs,New York Knicks,San Antonio Spurs,32.5,32.5,1,Yes
+2000,1999-00,Los Angeles Lakers,Indiana Pacers,Los Angeles Lakers,47.4,47.4,1,Yes
+2001,2000-01,Los Angeles Lakers,Philadelphia 76ers,San Antonio Spurs,43.5,3.7,7,No
+2002,2001-02,Los Angeles Lakers,New Jersey Nets,Sacramento Kings,32.1,18.0,2,No
+2003,2002-03,San Antonio Spurs,New Jersey Nets,Dallas Mavericks,30.2,22.1,2,No
+2004,2003-04,Detroit Pistons,Los Angeles Lakers,Indiana Pacers,37.5,12.5,4,No
+2005,2004-05,San Antonio Spurs,Detroit Pistons,Miami Heat,28.2,25.3,2,No
+2006,2005-06,Miami Heat,Dallas Mavericks,Detroit Pistons,41.5,5.3,5,No
+2007,2006-07,San Antonio Spurs,Cleveland Cavaliers,Dallas Mavericks,43.6,14.0,3,No
+2008,2007-08,Boston Celtics,Los Angeles Lakers,Boston Celtics,58.2,58.2,1,Yes
+2009,2008-09,Los Angeles Lakers,Orlando Magic,Cleveland Cavaliers,40.9,28.9,2,No
+2010,2009-10,Los Angeles Lakers,Boston Celtics,Cleveland Cavaliers,31.5,9.7,3,No
+2011,2010-11,Dallas Mavericks,Miami Heat,Chicago Bulls,28.7,4.2,7,No
+2012,2011-12,Miami Heat,Oklahoma City Thunder,Chicago Bulls,33.8,15.0,4,No
+2013,2012-13,Miami Heat,San Antonio Spurs,Miami Heat,47.2,47.2,1,Yes
+2014,2013-14,San Antonio Spurs,Miami Heat,San Antonio Spurs,31.9,31.9,1,Yes
+2015,2014-15,Golden State Warriors,Cleveland Cavaliers,Golden State Warriors,56.4,56.4,1,Yes
+2016,2015-16,Cleveland Cavaliers,Golden State Warriors,Golden State Warriors,53.0,7.8,3,No
+2017,2016-17,Golden State Warriors,Cleveland Cavaliers,Golden State Warriors,62.9,62.9,1,Yes
+2018,2017-18,Golden State Warriors,Cleveland Cavaliers,Houston Rockets,42.9,12.4,3,No
+2019,2018-19,Toronto Raptors,Golden State Warriors,Milwaukee Bucks,36.3,20.0,2,No
+2020,2019-20,Los Angeles Lakers,Miami Heat,Milwaukee Bucks,44.8,18.5,2,No
+2021,2020-21,Milwaukee Bucks,Phoenix Suns,Utah Jazz,42.4,11.7,3,No
+2022,2021-22,Golden State Warriors,Boston Celtics,Phoenix Suns,38.0,8.8,5,No
+2023,2022-23,Denver Nuggets,Miami Heat,Boston Celtics,28.6,13.2,3,No
+2024,2023-24,Boston Celtics,Dallas Mavericks,Boston Celtics,61.5,61.5,1,Yes
+2025,2024-25,Oklahoma City Thunder,Indiana Pacers,Oklahoma City Thunder,57.4,57.4,1,Yes
+2026,2025-26,New York Knicks,San Antonio Spurs,Oklahoma City Thunder,41.2,4.1,5,No
